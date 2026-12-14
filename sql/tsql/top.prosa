@@ -1,0 +1,5 @@
+language TSQLTop
+
+import "../shared/count"
+node WithTies = WithKeyword TiesKeyword
+root Top = TopKeyword "(" count.Count->count ")" (WithTies->ties)?

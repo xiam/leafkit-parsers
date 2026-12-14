@@ -1,0 +1,26 @@
+{
+  "prefix": "prosa",
+  "imports": {
+    "sql": "github.com/xiam/leafkit-parsers/sql"
+  },
+  "operands": {
+    "BracketToken": {
+      "kind": "token",
+      "rule": "sql.Token(BracketNameToken)"
+    },
+    "BareName": {
+      "kind": "token",
+      "rule": "sql.Token(sql.NameToken)"
+    },
+    "QuotedName": {
+      "kind": "token",
+      "rule": "sql.Token(sql.QuotedNameToken)"
+    }
+  },
+  "rules": {
+    "Name": {
+      "slot": "\"name\"",
+      "kind": "sql.NameKind"
+    }
+  }
+}

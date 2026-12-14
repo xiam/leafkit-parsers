@@ -1,0 +1,6 @@
+node FunctionCall = {
+    CallName->name "("
+    ((FunctionCall | Scalar)->arguments
+        ("," (FunctionCall | Scalar)->arguments)*)?
+    ")"
+}

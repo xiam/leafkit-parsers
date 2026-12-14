@@ -1,0 +1,3 @@
+language TSQLName
+
+root Name = BracketToken | BareName | QuotedName

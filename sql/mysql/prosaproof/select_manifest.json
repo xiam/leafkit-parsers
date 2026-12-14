@@ -1,0 +1,13 @@
+{
+  "roots": [
+    "select_stmt",
+    "insert_stmt",
+    "update_stmt",
+    "delete_stmt",
+    "create_table_stmt",
+    "begin_stmt",
+    "commit",
+    "rollback"
+  ],
+  "choicePolicy": "longest"
+}

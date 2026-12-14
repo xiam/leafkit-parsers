@@ -1,0 +1,5 @@
+// Mechanical CPython v3.12.3 grammar proof entry point.
+// Imports the mechanically generated python_proof_gen.prosa fragment.
+import "python_proof_gen.prosa" as py
+
+node PythonFile = py.file

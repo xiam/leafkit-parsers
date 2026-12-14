@@ -1,0 +1,21 @@
+// Static ByteScan numeric classification rules for package prosaproof.
+// Generated with `prosa generate-go -lexical-only` so num_rules_gen.go
+// contains pure ByteScan matchers with zero LeafKit or regexp imports.
+
+class HexDigit = "0"-"9" | "a"-"f" | "A"-"F"
+class OctDigit = "0"-"7"
+class BinDigit = "0"-"1"
+class DecDigit = "0"-"9"
+
+pattern HexDigits = HexDigit+ ("_" HexDigit+)*
+pattern OctDigits = OctDigit+ ("_" OctDigit+)*
+pattern BinDigits = BinDigit+ ("_" BinDigit+)*
+pattern DecDigits = DecDigit+ ("_" DecDigit+)*
+pattern DecExponent = ("e" | "E") ("+" | "-")? DecDigits
+
+token PGHexInt = "0" ("x" | "X") "_"? HexDigits
+token PGOctInt = "0" ("o" | "O") "_"? OctDigits
+token PGBinInt = "0" ("b" | "B") "_"? BinDigits
+token PGDecInt = DecDigits
+token PGDecMantissa = DecDigits ("." DecDigits?)? | "." DecDigits
+token PGDecFloat = (DecDigits "." DecDigits? | "." DecDigits) DecExponent? | DecDigits DecExponent

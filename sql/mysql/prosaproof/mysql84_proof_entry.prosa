@@ -1,0 +1,12 @@
+import "mysql84_proof_gen.prosa" as mysql84
+
+node MySQL84Stmt = {
+    mysql84.select_stmt
+    | mysql84.insert_stmt
+    | mysql84.update_stmt
+    | mysql84.delete_stmt
+    | mysql84.create_table_stmt
+    | mysql84.begin_stmt
+    | mysql84.commit
+    | mysql84.rollback
+}

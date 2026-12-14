@@ -1,0 +1,364 @@
+{
+  "prefix": "prosaDialect",
+  "imports": {
+    "sql": "github.com/xiam/leafkit-parsers/sql"
+  },
+  "operands": {
+    "Arithmetic": {
+      "kind": "node",
+      "rule": "p.Ref(\"arithmetic\")"
+    },
+    "NotKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"NOT\")"
+    },
+    "BetweenKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"BETWEEN\")"
+    },
+    "AndKeyword": {
+      "kind": "token",
+      "rule": "sql.Token(sql.Keyword(\"AND\"))"
+    },
+    "DistinctKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(sql.Keyword(\"DISTINCT\"))"
+    },
+    "OnKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(sql.Keyword(\"ON\"))"
+    },
+    "Expression": {
+      "kind": "node",
+      "rule": "p.Ref(\"expression\")"
+    },
+    "ExpressionListOp": {
+      "kind": "node",
+      "rule": "prosaDialectExpressionList()"
+    },
+    "InheritedModifiers": {
+      "kind": "node",
+      "rule": "modifiers"
+    },
+    "DollarString": {
+      "kind": "token",
+      "rule": "sql.Token(DollarStringToken)"
+    },
+    "QuotedString": {
+      "kind": "token",
+      "rule": "sql.Token(QuotedStringToken)"
+    },
+    "InheritedOperand": {
+      "kind": "node",
+      "rule": "operand"
+    },
+    "FunctionCall": {
+      "kind": "node",
+      "rule": "p.Ref(\"prosaFunctionCall\")"
+    },
+    "Name": {
+      "kind": "node",
+      "rule": "p.Ref(\"name\")"
+    },
+    "InheritedProjection": {
+      "kind": "node",
+      "rule": "projection"
+    },
+    "DollarNameTok": {
+      "kind": "token",
+      "rule": "sql.Token(DollarNameToken)"
+    },
+    "InheritedName": {
+      "kind": "node",
+      "rule": "name"
+    },
+    "Number": {
+      "kind": "token",
+      "rule": "sql.Token(sql.NumberToken)"
+    },
+    "LimitKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(LimitToken)"
+    },
+    "OffsetKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"OFFSET\")"
+    },
+    "RowKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"ROW\")"
+    },
+    "RowsKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"ROWS\")"
+    },
+    "FetchKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"FETCH\")"
+    },
+    "FirstKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"FIRST\")"
+    },
+    "NextKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"NEXT\")"
+    },
+    "OnlyKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"ONLY\")"
+    }
+  },
+  "literals": {
+    "(": "sql.Skip(sql.Symbol(\"(\"))",
+    ",": "sql.Skip(sql.Symbol(\",\"))",
+    ")": "sql.Skip(sql.Symbol(\")\"))",
+    "AS": "sql.Skip(sql.Keyword(\"AS\"))"
+  },
+  "rules": {
+    "../shared/count.prosa#Count": {
+      "slot": "\"limit-count\"",
+      "kind": "sql.NumberKind",
+      "exactToken": "Number",
+      "guard": "validPostgresCount"
+    },
+    "OffsetCount": {
+      "slot": "\"limit-offset\"",
+      "kind": "sql.NumberKind",
+      "exactToken": "Number",
+      "guard": "validPostgresCount"
+    },
+    "NotOperator": {
+      "slot": "\"not\"",
+      "kind": "sql.OperatorKind",
+      "exactToken": "NotKeyword"
+    },
+    "BetweenOperator": {
+      "slot": "\"operator\"",
+      "kind": "sql.OperatorKind",
+      "exactToken": "BetweenKeyword"
+    },
+    "AndSeparator": {
+      "slot": "\"separator\"",
+      "kind": "sql.OperatorKind",
+      "exactToken": "AndKeyword"
+    },
+    "Between": {
+      "slot": "\"between\"",
+      "kind": "BetweenKind",
+      "fields": {
+        "value": {
+          "operand": "Arithmetic",
+          "shape": "required"
+        },
+        "not": {
+          "operand": "NotOperator",
+          "shape": "optional"
+        },
+        "operator": {
+          "operand": "BetweenOperator",
+          "shape": "required"
+        },
+        "lower": {
+          "operand": "Arithmetic",
+          "shape": "required"
+        },
+        "separator": {
+          "operand": "AndSeparator",
+          "shape": "required"
+        },
+        "upper": {
+          "operand": "Arithmetic",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "Arithmetic",
+        "NotOperator",
+        "BetweenOperator",
+        "AndSeparator"
+      ]
+    },
+    "ExpressionList": {},
+    "DistinctOn": {
+      "slot": "\"distinct-on\"",
+      "kind": "DistinctOnKind",
+      "fields": {
+        "expressions": {
+          "operand": "ExpressionListOp",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "ExpressionListOp"
+      ]
+    },
+    "Modifiers": {
+      "lookahead": 2,
+      "parameters": [
+        {
+          "name": "modifiers",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "modifiers"
+      ]
+    },
+    "PostgresString": {
+      "slot": "\"postgres-string\"",
+      "kind": "sql.StringKind"
+    },
+    "Operand": {
+      "parameters": [
+        {
+          "name": "operand",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "operand"
+      ]
+    },
+    "FunctionProjection": {
+      "slot": "\"function-projection\"",
+      "kind": "sql.ProjectionKind",
+      "fields": {
+        "expression": {
+          "operand": "FunctionCall",
+          "shape": "required"
+        },
+        "alias": {
+          "operand": "Name",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "FunctionCall",
+        "Name"
+      ]
+    },
+    "Projection": {
+      "lookahead": 2,
+      "parameters": [
+        {
+          "name": "projection",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "projection"
+      ]
+    },
+    "DollarName": {
+      "slot": "\"dollar-name\"",
+      "kind": "sql.NameKind",
+      "exactToken": "DollarNameTok"
+    },
+    "NameRule": {
+      "parameters": [
+        {
+          "name": "name",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "name"
+      ]
+    },
+    "StandaloneOffset": {
+      "slot": "\"offset\"",
+      "kind": "OffsetKind",
+      "fields": {
+        "value": {
+          "operand": "OffsetCount",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "OffsetCount"
+      ]
+    },
+    "LimitCountOnly": {
+      "slot": "\"limit\"",
+      "kind": "LimitKind",
+      "fields": {
+        "count": {
+          "operand": "../shared/count.prosa#Count",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "../shared/count.prosa#Count"
+      ]
+    },
+    "NestedSuffix": {},
+    "Limit": {
+      "slot": "\"limit\"",
+      "kind": "LimitKind",
+      "fields": {
+        "count": {
+          "operand": "../shared/count.prosa#Count",
+          "shape": "required"
+        },
+        "offset": {
+          "operand": "OffsetCount",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "../shared/count.prosa#Count",
+        "OffsetCount"
+      ]
+    },
+    "FetchOption": {
+      "slot": "\"option\"",
+      "kind": "sql.NameKind"
+    },
+    "Fetch": {
+      "slot": "\"fetch\"",
+      "kind": "FetchKind",
+      "fields": {
+        "option": {
+          "operand": "FetchOption",
+          "shape": "required"
+        },
+        "count": {
+          "operand": "../shared/count.prosa#Count",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "FetchOption",
+        "../shared/count.prosa#Count"
+      ]
+    },
+    "Suffix": {},
+    "Dialect": {
+      "parameters": [
+        {
+          "name": "modifiers",
+          "type": "p.Rule"
+        },
+        {
+          "name": "operand",
+          "type": "p.Rule"
+        },
+        {
+          "name": "projection",
+          "type": "p.Rule"
+        },
+        {
+          "name": "name",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "modifiers",
+        "operand",
+        "projection",
+        "name"
+      ]
+    }
+  }
+}

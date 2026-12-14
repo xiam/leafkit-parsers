@@ -1,0 +1,3455 @@
+{
+  "operands": {
+    "ACCOUNT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ACCOUNT_SYM\"))",
+      "pattern": "p.Kind(\"ACCOUNT_SYM\")"
+    },
+    "ACTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ACTION\"))",
+      "pattern": "p.Kind(\"ACTION\")"
+    },
+    "ACTIVE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ACTIVE_SYM\"))",
+      "pattern": "p.Kind(\"ACTIVE_SYM\")"
+    },
+    "ADDDATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ADDDATE_SYM\"))",
+      "pattern": "p.Kind(\"ADDDATE_SYM\")"
+    },
+    "ADMIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ADMIN_SYM\"))",
+      "pattern": "p.Kind(\"ADMIN_SYM\")"
+    },
+    "AFTER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AFTER_SYM\"))",
+      "pattern": "p.Kind(\"AFTER_SYM\")"
+    },
+    "AGAINST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AGAINST\"))",
+      "pattern": "p.Kind(\"AGAINST\")"
+    },
+    "AGGREGATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AGGREGATE_SYM\"))",
+      "pattern": "p.Kind(\"AGGREGATE_SYM\")"
+    },
+    "ALGORITHM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ALGORITHM_SYM\"))",
+      "pattern": "p.Kind(\"ALGORITHM_SYM\")"
+    },
+    "ALL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ALL\"))",
+      "pattern": "p.Kind(\"ALL\")"
+    },
+    "ALWAYS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ALWAYS_SYM\"))",
+      "pattern": "p.Kind(\"ALWAYS_SYM\")"
+    },
+    "AND_AND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AND_AND_SYM\"))",
+      "pattern": "p.Kind(\"AND_AND_SYM\")"
+    },
+    "AND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AND_SYM\"))",
+      "pattern": "p.Kind(\"AND_SYM\")"
+    },
+    "ANY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ANY_SYM\"))",
+      "pattern": "p.Kind(\"ANY_SYM\")"
+    },
+    "ARRAY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ARRAY_SYM\"))",
+      "pattern": "p.Kind(\"ARRAY_SYM\")"
+    },
+    "AS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AS\"))",
+      "pattern": "p.Kind(\"AS\")"
+    },
+    "ASC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASC\"))",
+      "pattern": "p.Kind(\"ASC\")"
+    },
+    "ASCII_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASCII_SYM\"))",
+      "pattern": "p.Kind(\"ASCII_SYM\")"
+    },
+    "ASSIGN_GTIDS_TO_ANONYMOUS_TRANSACTIONS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASSIGN_GTIDS_TO_ANONYMOUS_TRANSACTIONS_SYM\"))",
+      "pattern": "p.Kind(\"ASSIGN_GTIDS_TO_ANONYMOUS_TRANSACTIONS_SYM\")"
+    },
+    "ATTRIBUTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ATTRIBUTE_SYM\"))",
+      "pattern": "p.Kind(\"ATTRIBUTE_SYM\")"
+    },
+    "AT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AT_SYM\"))",
+      "pattern": "p.Kind(\"AT_SYM\")"
+    },
+    "AUTHENTICATION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AUTHENTICATION_SYM\"))",
+      "pattern": "p.Kind(\"AUTHENTICATION_SYM\")"
+    },
+    "AUTOEXTEND_SIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AUTOEXTEND_SIZE_SYM\"))",
+      "pattern": "p.Kind(\"AUTOEXTEND_SIZE_SYM\")"
+    },
+    "AUTO_INC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AUTO_INC\"))",
+      "pattern": "p.Kind(\"AUTO_INC\")"
+    },
+    "AUTO_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AUTO_SYM\"))",
+      "pattern": "p.Kind(\"AUTO_SYM\")"
+    },
+    "AVG_ROW_LENGTH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AVG_ROW_LENGTH\"))",
+      "pattern": "p.Kind(\"AVG_ROW_LENGTH\")"
+    },
+    "AVG_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AVG_SYM\"))",
+      "pattern": "p.Kind(\"AVG_SYM\")"
+    },
+    "BACKUP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BACKUP_SYM\"))",
+      "pattern": "p.Kind(\"BACKUP_SYM\")"
+    },
+    "BEGIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BEGIN_SYM\"))",
+      "pattern": "p.Kind(\"BEGIN_SYM\")"
+    },
+    "BERNOULLI_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BERNOULLI_SYM\"))",
+      "pattern": "p.Kind(\"BERNOULLI_SYM\")"
+    },
+    "BETWEEN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BETWEEN_SYM\"))",
+      "pattern": "p.Kind(\"BETWEEN_SYM\")"
+    },
+    "BIGINT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIGINT_SYM\"))",
+      "pattern": "p.Kind(\"BIGINT_SYM\")"
+    },
+    "BINARY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BINARY_SYM\"))",
+      "pattern": "p.Kind(\"BINARY_SYM\")"
+    },
+    "BINLOG_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BINLOG_SYM\"))",
+      "pattern": "p.Kind(\"BINLOG_SYM\")"
+    },
+    "BIN_NUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIN_NUM\"))",
+      "pattern": "p.Kind(\"BIN_NUM\")"
+    },
+    "BIT_AND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIT_AND_SYM\"))",
+      "pattern": "p.Kind(\"BIT_AND_SYM\")"
+    },
+    "BIT_OR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIT_OR_SYM\"))",
+      "pattern": "p.Kind(\"BIT_OR_SYM\")"
+    },
+    "BIT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIT_SYM\"))",
+      "pattern": "p.Kind(\"BIT_SYM\")"
+    },
+    "BIT_XOR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIT_XOR_SYM\"))",
+      "pattern": "p.Kind(\"BIT_XOR_SYM\")"
+    },
+    "BLOB_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BLOB_SYM\"))",
+      "pattern": "p.Kind(\"BLOB_SYM\")"
+    },
+    "BLOCK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BLOCK_SYM\"))",
+      "pattern": "p.Kind(\"BLOCK_SYM\")"
+    },
+    "BOOLEAN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BOOLEAN_SYM\"))",
+      "pattern": "p.Kind(\"BOOLEAN_SYM\")"
+    },
+    "BOOL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BOOL_SYM\"))",
+      "pattern": "p.Kind(\"BOOL_SYM\")"
+    },
+    "BOTH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BOTH\"))",
+      "pattern": "p.Kind(\"BOTH\")"
+    },
+    "BTREE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BTREE_SYM\"))",
+      "pattern": "p.Kind(\"BTREE_SYM\")"
+    },
+    "BUCKETS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BUCKETS_SYM\"))",
+      "pattern": "p.Kind(\"BUCKETS_SYM\")"
+    },
+    "BULK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BULK_SYM\"))",
+      "pattern": "p.Kind(\"BULK_SYM\")"
+    },
+    "BY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BY\"))",
+      "pattern": "p.Kind(\"BY\")"
+    },
+    "BYTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BYTE_SYM\"))",
+      "pattern": "p.Kind(\"BYTE_SYM\")"
+    },
+    "CACHE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CACHE_SYM\"))",
+      "pattern": "p.Kind(\"CACHE_SYM\")"
+    },
+    "CASCADE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CASCADE\"))",
+      "pattern": "p.Kind(\"CASCADE\")"
+    },
+    "CASCADED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CASCADED\"))",
+      "pattern": "p.Kind(\"CASCADED\")"
+    },
+    "CASE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CASE_SYM\"))",
+      "pattern": "p.Kind(\"CASE_SYM\")"
+    },
+    "CAST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CAST_SYM\"))",
+      "pattern": "p.Kind(\"CAST_SYM\")"
+    },
+    "CATALOG_NAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CATALOG_NAME_SYM\"))",
+      "pattern": "p.Kind(\"CATALOG_NAME_SYM\")"
+    },
+    "CHAIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHAIN_SYM\"))",
+      "pattern": "p.Kind(\"CHAIN_SYM\")"
+    },
+    "CHALLENGE_RESPONSE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHALLENGE_RESPONSE_SYM\"))",
+      "pattern": "p.Kind(\"CHALLENGE_RESPONSE_SYM\")"
+    },
+    "CHANGED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHANGED\"))",
+      "pattern": "p.Kind(\"CHANGED\")"
+    },
+    "CHANNEL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHANNEL_SYM\"))",
+      "pattern": "p.Kind(\"CHANNEL_SYM\")"
+    },
+    "CHARSET": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHARSET\"))",
+      "pattern": "p.Kind(\"CHARSET\")"
+    },
+    "CHAR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHAR_SYM\"))",
+      "pattern": "p.Kind(\"CHAR_SYM\")"
+    },
+    "CHECKSUM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHECKSUM_SYM\"))",
+      "pattern": "p.Kind(\"CHECKSUM_SYM\")"
+    },
+    "CHECK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHECK_SYM\"))",
+      "pattern": "p.Kind(\"CHECK_SYM\")"
+    },
+    "CIPHER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CIPHER_SYM\"))",
+      "pattern": "p.Kind(\"CIPHER_SYM\")"
+    },
+    "CLASS_ORIGIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CLASS_ORIGIN_SYM\"))",
+      "pattern": "p.Kind(\"CLASS_ORIGIN_SYM\")"
+    },
+    "CLIENT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CLIENT_SYM\"))",
+      "pattern": "p.Kind(\"CLIENT_SYM\")"
+    },
+    "CLONE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CLONE_SYM\"))",
+      "pattern": "p.Kind(\"CLONE_SYM\")"
+    },
+    "CLOSE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CLOSE_SYM\"))",
+      "pattern": "p.Kind(\"CLOSE_SYM\")"
+    },
+    "COALESCE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COALESCE\"))",
+      "pattern": "p.Kind(\"COALESCE\")"
+    },
+    "CODE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CODE_SYM\"))",
+      "pattern": "p.Kind(\"CODE_SYM\")"
+    },
+    "COLLATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLLATE_SYM\"))",
+      "pattern": "p.Kind(\"COLLATE_SYM\")"
+    },
+    "COLLATION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLLATION_SYM\"))",
+      "pattern": "p.Kind(\"COLLATION_SYM\")"
+    },
+    "COLUMNS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLUMNS\"))",
+      "pattern": "p.Kind(\"COLUMNS\")"
+    },
+    "COLUMN_FORMAT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLUMN_FORMAT_SYM\"))",
+      "pattern": "p.Kind(\"COLUMN_FORMAT_SYM\")"
+    },
+    "COLUMN_NAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLUMN_NAME_SYM\"))",
+      "pattern": "p.Kind(\"COLUMN_NAME_SYM\")"
+    },
+    "COMMENT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMMENT_SYM\"))",
+      "pattern": "p.Kind(\"COMMENT_SYM\")"
+    },
+    "COMMITTED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMMITTED_SYM\"))",
+      "pattern": "p.Kind(\"COMMITTED_SYM\")"
+    },
+    "COMMIT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMMIT_SYM\"))",
+      "pattern": "p.Kind(\"COMMIT_SYM\")"
+    },
+    "COMPACT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMPACT_SYM\"))",
+      "pattern": "p.Kind(\"COMPACT_SYM\")"
+    },
+    "COMPLETION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMPLETION_SYM\"))",
+      "pattern": "p.Kind(\"COMPLETION_SYM\")"
+    },
+    "COMPONENT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMPONENT_SYM\"))",
+      "pattern": "p.Kind(\"COMPONENT_SYM\")"
+    },
+    "COMPRESSED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMPRESSED_SYM\"))",
+      "pattern": "p.Kind(\"COMPRESSED_SYM\")"
+    },
+    "COMPRESSION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMPRESSION_SYM\"))",
+      "pattern": "p.Kind(\"COMPRESSION_SYM\")"
+    },
+    "CONCURRENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONCURRENT\"))",
+      "pattern": "p.Kind(\"CONCURRENT\")"
+    },
+    "CONNECTION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONNECTION_SYM\"))",
+      "pattern": "p.Kind(\"CONNECTION_SYM\")"
+    },
+    "CONSISTENT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONSISTENT_SYM\"))",
+      "pattern": "p.Kind(\"CONSISTENT_SYM\")"
+    },
+    "CONSTRAINT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONSTRAINT\"))",
+      "pattern": "p.Kind(\"CONSTRAINT\")"
+    },
+    "CONSTRAINT_CATALOG_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONSTRAINT_CATALOG_SYM\"))",
+      "pattern": "p.Kind(\"CONSTRAINT_CATALOG_SYM\")"
+    },
+    "CONSTRAINT_NAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONSTRAINT_NAME_SYM\"))",
+      "pattern": "p.Kind(\"CONSTRAINT_NAME_SYM\")"
+    },
+    "CONSTRAINT_SCHEMA_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONSTRAINT_SCHEMA_SYM\"))",
+      "pattern": "p.Kind(\"CONSTRAINT_SCHEMA_SYM\")"
+    },
+    "CONTAINS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONTAINS_SYM\"))",
+      "pattern": "p.Kind(\"CONTAINS_SYM\")"
+    },
+    "CONTEXT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONTEXT_SYM\"))",
+      "pattern": "p.Kind(\"CONTEXT_SYM\")"
+    },
+    "CONVERT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONVERT_SYM\"))",
+      "pattern": "p.Kind(\"CONVERT_SYM\")"
+    },
+    "COUNT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COUNT_SYM\"))",
+      "pattern": "p.Kind(\"COUNT_SYM\")"
+    },
+    "CPU_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CPU_SYM\"))",
+      "pattern": "p.Kind(\"CPU_SYM\")"
+    },
+    "CREATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CREATE\"))",
+      "pattern": "p.Kind(\"CREATE\")"
+    },
+    "CROSS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CROSS\"))",
+      "pattern": "p.Kind(\"CROSS\")"
+    },
+    "CUBE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CUBE_SYM\"))",
+      "pattern": "p.Kind(\"CUBE_SYM\")"
+    },
+    "CUME_DIST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CUME_DIST_SYM\"))",
+      "pattern": "p.Kind(\"CUME_DIST_SYM\")"
+    },
+    "CURDATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURDATE\"))",
+      "pattern": "p.Kind(\"CURDATE\")"
+    },
+    "CURRENT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_SYM\"))",
+      "pattern": "p.Kind(\"CURRENT_SYM\")"
+    },
+    "CURRENT_USER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_USER\"))",
+      "pattern": "p.Kind(\"CURRENT_USER\")"
+    },
+    "CURSOR_NAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURSOR_NAME_SYM\"))",
+      "pattern": "p.Kind(\"CURSOR_NAME_SYM\")"
+    },
+    "CURTIME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURTIME\"))",
+      "pattern": "p.Kind(\"CURTIME\")"
+    },
+    "DATABASE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATABASE\"))",
+      "pattern": "p.Kind(\"DATABASE\")"
+    },
+    "DATAFILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATAFILE_SYM\"))",
+      "pattern": "p.Kind(\"DATAFILE_SYM\")"
+    },
+    "DATA_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATA_SYM\"))",
+      "pattern": "p.Kind(\"DATA_SYM\")"
+    },
+    "DATETIME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATETIME_SYM\"))",
+      "pattern": "p.Kind(\"DATETIME_SYM\")"
+    },
+    "DATE_ADD_INTERVAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATE_ADD_INTERVAL\"))",
+      "pattern": "p.Kind(\"DATE_ADD_INTERVAL\")"
+    },
+    "DATE_SUB_INTERVAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATE_SUB_INTERVAL\"))",
+      "pattern": "p.Kind(\"DATE_SUB_INTERVAL\")"
+    },
+    "DATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATE_SYM\"))",
+      "pattern": "p.Kind(\"DATE_SYM\")"
+    },
+    "DAY_HOUR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DAY_HOUR_SYM\"))",
+      "pattern": "p.Kind(\"DAY_HOUR_SYM\")"
+    },
+    "DAY_MICROSECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DAY_MICROSECOND_SYM\"))",
+      "pattern": "p.Kind(\"DAY_MICROSECOND_SYM\")"
+    },
+    "DAY_MINUTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DAY_MINUTE_SYM\"))",
+      "pattern": "p.Kind(\"DAY_MINUTE_SYM\")"
+    },
+    "DAY_SECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DAY_SECOND_SYM\"))",
+      "pattern": "p.Kind(\"DAY_SECOND_SYM\")"
+    },
+    "DAY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DAY_SYM\"))",
+      "pattern": "p.Kind(\"DAY_SYM\")"
+    },
+    "DEALLOCATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEALLOCATE_SYM\"))",
+      "pattern": "p.Kind(\"DEALLOCATE_SYM\")"
+    },
+    "DECIMAL_NUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DECIMAL_NUM\"))",
+      "pattern": "p.Kind(\"DECIMAL_NUM\")"
+    },
+    "DECIMAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DECIMAL_SYM\"))",
+      "pattern": "p.Kind(\"DECIMAL_SYM\")"
+    },
+    "DEFAULT_AUTH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFAULT_AUTH_SYM\"))",
+      "pattern": "p.Kind(\"DEFAULT_AUTH_SYM\")"
+    },
+    "DEFAULT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFAULT_SYM\"))",
+      "pattern": "p.Kind(\"DEFAULT_SYM\")"
+    },
+    "DEFINER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFINER_SYM\"))",
+      "pattern": "p.Kind(\"DEFINER_SYM\")"
+    },
+    "DEFINITION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFINITION_SYM\"))",
+      "pattern": "p.Kind(\"DEFINITION_SYM\")"
+    },
+    "DELAYED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DELAYED_SYM\"))",
+      "pattern": "p.Kind(\"DELAYED_SYM\")"
+    },
+    "DELAY_KEY_WRITE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DELAY_KEY_WRITE_SYM\"))",
+      "pattern": "p.Kind(\"DELAY_KEY_WRITE_SYM\")"
+    },
+    "DELETE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DELETE_SYM\"))",
+      "pattern": "p.Kind(\"DELETE_SYM\")"
+    },
+    "DENSE_RANK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DENSE_RANK_SYM\"))",
+      "pattern": "p.Kind(\"DENSE_RANK_SYM\")"
+    },
+    "DESC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DESC\"))",
+      "pattern": "p.Kind(\"DESC\")"
+    },
+    "DESCRIPTION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DESCRIPTION_SYM\"))",
+      "pattern": "p.Kind(\"DESCRIPTION_SYM\")"
+    },
+    "DIAGNOSTICS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DIAGNOSTICS_SYM\"))",
+      "pattern": "p.Kind(\"DIAGNOSTICS_SYM\")"
+    },
+    "DIRECTORY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DIRECTORY_SYM\"))",
+      "pattern": "p.Kind(\"DIRECTORY_SYM\")"
+    },
+    "DISABLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DISABLE_SYM\"))",
+      "pattern": "p.Kind(\"DISABLE_SYM\")"
+    },
+    "DISCARD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DISCARD_SYM\"))",
+      "pattern": "p.Kind(\"DISCARD_SYM\")"
+    },
+    "DISK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DISK_SYM\"))",
+      "pattern": "p.Kind(\"DISK_SYM\")"
+    },
+    "DISTINCT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DISTINCT\"))",
+      "pattern": "p.Kind(\"DISTINCT\")"
+    },
+    "DIV_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DIV_SYM\"))",
+      "pattern": "p.Kind(\"DIV_SYM\")"
+    },
+    "DOUBLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DOUBLE_SYM\"))",
+      "pattern": "p.Kind(\"DOUBLE_SYM\")"
+    },
+    "DO_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DO_SYM\"))",
+      "pattern": "p.Kind(\"DO_SYM\")"
+    },
+    "DUAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DUAL_SYM\"))",
+      "pattern": "p.Kind(\"DUAL_SYM\")"
+    },
+    "DUMPFILE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DUMPFILE\"))",
+      "pattern": "p.Kind(\"DUMPFILE\")"
+    },
+    "DUPLICATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DUPLICATE_SYM\"))",
+      "pattern": "p.Kind(\"DUPLICATE_SYM\")"
+    },
+    "DYNAMIC_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DYNAMIC_SYM\"))",
+      "pattern": "p.Kind(\"DYNAMIC_SYM\")"
+    },
+    "ELSE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ELSE\"))",
+      "pattern": "p.Kind(\"ELSE\")"
+    },
+    "EMPTY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EMPTY_SYM\"))",
+      "pattern": "p.Kind(\"EMPTY_SYM\")"
+    },
+    "ENABLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENABLE_SYM\"))",
+      "pattern": "p.Kind(\"ENABLE_SYM\")"
+    },
+    "ENCLOSED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENCLOSED\"))",
+      "pattern": "p.Kind(\"ENCLOSED\")"
+    },
+    "ENCRYPTION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENCRYPTION_SYM\"))",
+      "pattern": "p.Kind(\"ENCRYPTION_SYM\")"
+    },
+    "END": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"END\"))",
+      "pattern": "p.Kind(\"END\")"
+    },
+    "ENDS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENDS_SYM\"))",
+      "pattern": "p.Kind(\"ENDS_SYM\")"
+    },
+    "ENFORCED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENFORCED_SYM\"))",
+      "pattern": "p.Kind(\"ENFORCED_SYM\")"
+    },
+    "ENGINES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENGINES_SYM\"))",
+      "pattern": "p.Kind(\"ENGINES_SYM\")"
+    },
+    "ENGINE_ATTRIBUTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENGINE_ATTRIBUTE_SYM\"))",
+      "pattern": "p.Kind(\"ENGINE_ATTRIBUTE_SYM\")"
+    },
+    "ENGINE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENGINE_SYM\"))",
+      "pattern": "p.Kind(\"ENGINE_SYM\")"
+    },
+    "ENUM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENUM_SYM\"))",
+      "pattern": "p.Kind(\"ENUM_SYM\")"
+    },
+    "EQ": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EQ\"))",
+      "pattern": "p.Kind(\"EQ\")"
+    },
+    "EQUAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EQUAL_SYM\"))",
+      "pattern": "p.Kind(\"EQUAL_SYM\")"
+    },
+    "ERRORS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ERRORS\"))",
+      "pattern": "p.Kind(\"ERRORS\")"
+    },
+    "ERROR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ERROR_SYM\"))",
+      "pattern": "p.Kind(\"ERROR_SYM\")"
+    },
+    "ESCAPED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ESCAPED\"))",
+      "pattern": "p.Kind(\"ESCAPED\")"
+    },
+    "ESCAPE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ESCAPE_SYM\"))",
+      "pattern": "p.Kind(\"ESCAPE_SYM\")"
+    },
+    "EVENTS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EVENTS_SYM\"))",
+      "pattern": "p.Kind(\"EVENTS_SYM\")"
+    },
+    "EVENT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EVENT_SYM\"))",
+      "pattern": "p.Kind(\"EVENT_SYM\")"
+    },
+    "EVERY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EVERY_SYM\"))",
+      "pattern": "p.Kind(\"EVERY_SYM\")"
+    },
+    "EXCEPT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXCEPT_SYM\"))",
+      "pattern": "p.Kind(\"EXCEPT_SYM\")"
+    },
+    "EXCHANGE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXCHANGE_SYM\"))",
+      "pattern": "p.Kind(\"EXCHANGE_SYM\")"
+    },
+    "EXCLUDE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXCLUDE_SYM\"))",
+      "pattern": "p.Kind(\"EXCLUDE_SYM\")"
+    },
+    "EXECUTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXECUTE_SYM\"))",
+      "pattern": "p.Kind(\"EXECUTE_SYM\")"
+    },
+    "EXISTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXISTS\"))",
+      "pattern": "p.Kind(\"EXISTS\")"
+    },
+    "EXPANSION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXPANSION_SYM\"))",
+      "pattern": "p.Kind(\"EXPANSION_SYM\")"
+    },
+    "EXPIRE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXPIRE_SYM\"))",
+      "pattern": "p.Kind(\"EXPIRE_SYM\")"
+    },
+    "EXPORT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXPORT_SYM\"))",
+      "pattern": "p.Kind(\"EXPORT_SYM\")"
+    },
+    "EXTENDED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXTENDED_SYM\"))",
+      "pattern": "p.Kind(\"EXTENDED_SYM\")"
+    },
+    "EXTENT_SIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXTENT_SIZE_SYM\"))",
+      "pattern": "p.Kind(\"EXTENT_SIZE_SYM\")"
+    },
+    "EXTRACT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXTRACT_SYM\"))",
+      "pattern": "p.Kind(\"EXTRACT_SYM\")"
+    },
+    "FACTOR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FACTOR_SYM\"))",
+      "pattern": "p.Kind(\"FACTOR_SYM\")"
+    },
+    "FAILED_LOGIN_ATTEMPTS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FAILED_LOGIN_ATTEMPTS_SYM\"))",
+      "pattern": "p.Kind(\"FAILED_LOGIN_ATTEMPTS_SYM\")"
+    },
+    "FALSE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FALSE_SYM\"))",
+      "pattern": "p.Kind(\"FALSE_SYM\")"
+    },
+    "FAST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FAST_SYM\"))",
+      "pattern": "p.Kind(\"FAST_SYM\")"
+    },
+    "FAULTS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FAULTS_SYM\"))",
+      "pattern": "p.Kind(\"FAULTS_SYM\")"
+    },
+    "FILE_BLOCK_SIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FILE_BLOCK_SIZE_SYM\"))",
+      "pattern": "p.Kind(\"FILE_BLOCK_SIZE_SYM\")"
+    },
+    "FILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FILE_SYM\"))",
+      "pattern": "p.Kind(\"FILE_SYM\")"
+    },
+    "FILTER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FILTER_SYM\"))",
+      "pattern": "p.Kind(\"FILTER_SYM\")"
+    },
+    "FINISH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FINISH_SYM\"))",
+      "pattern": "p.Kind(\"FINISH_SYM\")"
+    },
+    "FIRST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FIRST_SYM\"))",
+      "pattern": "p.Kind(\"FIRST_SYM\")"
+    },
+    "FIRST_VALUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FIRST_VALUE_SYM\"))",
+      "pattern": "p.Kind(\"FIRST_VALUE_SYM\")"
+    },
+    "FIXED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FIXED_SYM\"))",
+      "pattern": "p.Kind(\"FIXED_SYM\")"
+    },
+    "FLOAT_NUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FLOAT_NUM\"))",
+      "pattern": "p.Kind(\"FLOAT_NUM\")"
+    },
+    "FLOAT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FLOAT_SYM\"))",
+      "pattern": "p.Kind(\"FLOAT_SYM\")"
+    },
+    "FLUSH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FLUSH_SYM\"))",
+      "pattern": "p.Kind(\"FLUSH_SYM\")"
+    },
+    "FOLLOWING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOLLOWING_SYM\"))",
+      "pattern": "p.Kind(\"FOLLOWING_SYM\")"
+    },
+    "FOLLOWS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOLLOWS_SYM\"))",
+      "pattern": "p.Kind(\"FOLLOWS_SYM\")"
+    },
+    "FORCE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FORCE_SYM\"))",
+      "pattern": "p.Kind(\"FORCE_SYM\")"
+    },
+    "FOREIGN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOREIGN\"))",
+      "pattern": "p.Kind(\"FOREIGN\")"
+    },
+    "FORMAT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FORMAT_SYM\"))",
+      "pattern": "p.Kind(\"FORMAT_SYM\")"
+    },
+    "FOR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOR_SYM\"))",
+      "pattern": "p.Kind(\"FOR_SYM\")"
+    },
+    "FOUND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOUND_SYM\"))",
+      "pattern": "p.Kind(\"FOUND_SYM\")"
+    },
+    "FROM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FROM\"))",
+      "pattern": "p.Kind(\"FROM\")"
+    },
+    "FULL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FULL\"))",
+      "pattern": "p.Kind(\"FULL\")"
+    },
+    "FULLTEXT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FULLTEXT_SYM\"))",
+      "pattern": "p.Kind(\"FULLTEXT_SYM\")"
+    },
+    "GE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GE\"))",
+      "pattern": "p.Kind(\"GE\")"
+    },
+    "GENERAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GENERAL\"))",
+      "pattern": "p.Kind(\"GENERAL\")"
+    },
+    "GENERATED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GENERATED\"))",
+      "pattern": "p.Kind(\"GENERATED\")"
+    },
+    "GENERATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GENERATE_SYM\"))",
+      "pattern": "p.Kind(\"GENERATE_SYM\")"
+    },
+    "GEOMETRYCOLLECTION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GEOMETRYCOLLECTION_SYM\"))",
+      "pattern": "p.Kind(\"GEOMETRYCOLLECTION_SYM\")"
+    },
+    "GEOMETRY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GEOMETRY_SYM\"))",
+      "pattern": "p.Kind(\"GEOMETRY_SYM\")"
+    },
+    "GET_FORMAT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GET_FORMAT\"))",
+      "pattern": "p.Kind(\"GET_FORMAT\")"
+    },
+    "GET_SOURCE_PUBLIC_KEY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GET_SOURCE_PUBLIC_KEY_SYM\"))",
+      "pattern": "p.Kind(\"GET_SOURCE_PUBLIC_KEY_SYM\")"
+    },
+    "GLOBAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GLOBAL_SYM\"))",
+      "pattern": "p.Kind(\"GLOBAL_SYM\")"
+    },
+    "GRANTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GRANTS\"))",
+      "pattern": "p.Kind(\"GRANTS\")"
+    },
+    "GROUPING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUPING_SYM\"))",
+      "pattern": "p.Kind(\"GROUPING_SYM\")"
+    },
+    "GROUPS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUPS_SYM\"))",
+      "pattern": "p.Kind(\"GROUPS_SYM\")"
+    },
+    "GROUP_CONCAT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUP_CONCAT_SYM\"))",
+      "pattern": "p.Kind(\"GROUP_CONCAT_SYM\")"
+    },
+    "GROUP_REPLICATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUP_REPLICATION\"))",
+      "pattern": "p.Kind(\"GROUP_REPLICATION\")"
+    },
+    "GROUP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUP_SYM\"))",
+      "pattern": "p.Kind(\"GROUP_SYM\")"
+    },
+    "GTIDS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GTIDS_SYM\"))",
+      "pattern": "p.Kind(\"GTIDS_SYM\")"
+    },
+    "GTID_ONLY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GTID_ONLY_SYM\"))",
+      "pattern": "p.Kind(\"GTID_ONLY_SYM\")"
+    },
+    "GT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GT_SYM\"))",
+      "pattern": "p.Kind(\"GT_SYM\")"
+    },
+    "HANDLER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HANDLER_SYM\"))",
+      "pattern": "p.Kind(\"HANDLER_SYM\")"
+    },
+    "HASH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HASH_SYM\"))",
+      "pattern": "p.Kind(\"HASH_SYM\")"
+    },
+    "HAVING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HAVING\"))",
+      "pattern": "p.Kind(\"HAVING\")"
+    },
+    "HELP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HELP_SYM\"))",
+      "pattern": "p.Kind(\"HELP_SYM\")"
+    },
+    "HEX_NUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HEX_NUM\"))",
+      "pattern": "p.Kind(\"HEX_NUM\")"
+    },
+    "HIGH_PRIORITY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HIGH_PRIORITY\"))",
+      "pattern": "p.Kind(\"HIGH_PRIORITY\")"
+    },
+    "HISTOGRAM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HISTOGRAM_SYM\"))",
+      "pattern": "p.Kind(\"HISTOGRAM_SYM\")"
+    },
+    "HISTORY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HISTORY_SYM\"))",
+      "pattern": "p.Kind(\"HISTORY_SYM\")"
+    },
+    "HOSTS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOSTS_SYM\"))",
+      "pattern": "p.Kind(\"HOSTS_SYM\")"
+    },
+    "HOST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOST_SYM\"))",
+      "pattern": "p.Kind(\"HOST_SYM\")"
+    },
+    "HOUR_MICROSECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOUR_MICROSECOND_SYM\"))",
+      "pattern": "p.Kind(\"HOUR_MICROSECOND_SYM\")"
+    },
+    "HOUR_MINUTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOUR_MINUTE_SYM\"))",
+      "pattern": "p.Kind(\"HOUR_MINUTE_SYM\")"
+    },
+    "HOUR_SECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOUR_SECOND_SYM\"))",
+      "pattern": "p.Kind(\"HOUR_SECOND_SYM\")"
+    },
+    "HOUR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOUR_SYM\"))",
+      "pattern": "p.Kind(\"HOUR_SYM\")"
+    },
+    "IDENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IDENT\"))",
+      "pattern": "p.Kind(\"IDENT\")"
+    },
+    "IDENTIFIED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IDENTIFIED_SYM\"))",
+      "pattern": "p.Kind(\"IDENTIFIED_SYM\")"
+    },
+    "IDENT_QUOTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IDENT_QUOTED\"))",
+      "pattern": "p.Kind(\"IDENT_QUOTED\")"
+    },
+    "IF": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IF\"))",
+      "pattern": "p.Kind(\"IF\")"
+    },
+    "IGNORE_SERVER_IDS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IGNORE_SERVER_IDS_SYM\"))",
+      "pattern": "p.Kind(\"IGNORE_SERVER_IDS_SYM\")"
+    },
+    "IGNORE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IGNORE_SYM\"))",
+      "pattern": "p.Kind(\"IGNORE_SYM\")"
+    },
+    "IMPORT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IMPORT\"))",
+      "pattern": "p.Kind(\"IMPORT\")"
+    },
+    "INACTIVE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INACTIVE_SYM\"))",
+      "pattern": "p.Kind(\"INACTIVE_SYM\")"
+    },
+    "INDEXES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INDEXES\"))",
+      "pattern": "p.Kind(\"INDEXES\")"
+    },
+    "INDEX_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INDEX_SYM\"))",
+      "pattern": "p.Kind(\"INDEX_SYM\")"
+    },
+    "INITIAL_SIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INITIAL_SIZE_SYM\"))",
+      "pattern": "p.Kind(\"INITIAL_SIZE_SYM\")"
+    },
+    "INITIAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INITIAL_SYM\"))",
+      "pattern": "p.Kind(\"INITIAL_SYM\")"
+    },
+    "INITIATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INITIATE_SYM\"))",
+      "pattern": "p.Kind(\"INITIATE_SYM\")"
+    },
+    "INNER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INNER_SYM\"))",
+      "pattern": "p.Kind(\"INNER_SYM\")"
+    },
+    "INSERT_METHOD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INSERT_METHOD\"))",
+      "pattern": "p.Kind(\"INSERT_METHOD\")"
+    },
+    "INSERT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INSERT_SYM\"))",
+      "pattern": "p.Kind(\"INSERT_SYM\")"
+    },
+    "INSTALL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INSTALL_SYM\"))",
+      "pattern": "p.Kind(\"INSTALL_SYM\")"
+    },
+    "INSTANCE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INSTANCE_SYM\"))",
+      "pattern": "p.Kind(\"INSTANCE_SYM\")"
+    },
+    "INTERSECT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INTERSECT_SYM\"))",
+      "pattern": "p.Kind(\"INTERSECT_SYM\")"
+    },
+    "INTERVAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INTERVAL_SYM\"))",
+      "pattern": "p.Kind(\"INTERVAL_SYM\")"
+    },
+    "INTO": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INTO\"))",
+      "pattern": "p.Kind(\"INTO\")"
+    },
+    "INT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INT_SYM\"))",
+      "pattern": "p.Kind(\"INT_SYM\")"
+    },
+    "INVISIBLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INVISIBLE_SYM\"))",
+      "pattern": "p.Kind(\"INVISIBLE_SYM\")"
+    },
+    "INVOKER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INVOKER_SYM\"))",
+      "pattern": "p.Kind(\"INVOKER_SYM\")"
+    },
+    "IN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IN_SYM\"))",
+      "pattern": "p.Kind(\"IN_SYM\")"
+    },
+    "IO_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IO_SYM\"))",
+      "pattern": "p.Kind(\"IO_SYM\")"
+    },
+    "IPC_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IPC_SYM\"))",
+      "pattern": "p.Kind(\"IPC_SYM\")"
+    },
+    "IS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IS\"))",
+      "pattern": "p.Kind(\"IS\")"
+    },
+    "ISOLATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ISOLATION\"))",
+      "pattern": "p.Kind(\"ISOLATION\")"
+    },
+    "ISSUER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ISSUER_SYM\"))",
+      "pattern": "p.Kind(\"ISSUER_SYM\")"
+    },
+    "JOIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JOIN_SYM\"))",
+      "pattern": "p.Kind(\"JOIN_SYM\")"
+    },
+    "JSON_ARRAYAGG": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_ARRAYAGG\"))",
+      "pattern": "p.Kind(\"JSON_ARRAYAGG\")"
+    },
+    "JSON_OBJECTAGG": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_OBJECTAGG\"))",
+      "pattern": "p.Kind(\"JSON_OBJECTAGG\")"
+    },
+    "JSON_SEPARATOR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_SEPARATOR_SYM\"))",
+      "pattern": "p.Kind(\"JSON_SEPARATOR_SYM\")"
+    },
+    "JSON_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_SYM\"))",
+      "pattern": "p.Kind(\"JSON_SYM\")"
+    },
+    "JSON_TABLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_TABLE_SYM\"))",
+      "pattern": "p.Kind(\"JSON_TABLE_SYM\")"
+    },
+    "JSON_UNQUOTED_SEPARATOR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_UNQUOTED_SEPARATOR_SYM\"))",
+      "pattern": "p.Kind(\"JSON_UNQUOTED_SEPARATOR_SYM\")"
+    },
+    "JSON_VALUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_VALUE_SYM\"))",
+      "pattern": "p.Kind(\"JSON_VALUE_SYM\")"
+    },
+    "KEYRING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"KEYRING_SYM\"))",
+      "pattern": "p.Kind(\"KEYRING_SYM\")"
+    },
+    "KEY_BLOCK_SIZE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"KEY_BLOCK_SIZE\"))",
+      "pattern": "p.Kind(\"KEY_BLOCK_SIZE\")"
+    },
+    "KEY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"KEY_SYM\"))",
+      "pattern": "p.Kind(\"KEY_SYM\")"
+    },
+    "LAG_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LAG_SYM\"))",
+      "pattern": "p.Kind(\"LAG_SYM\")"
+    },
+    "LANGUAGE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LANGUAGE_SYM\"))",
+      "pattern": "p.Kind(\"LANGUAGE_SYM\")"
+    },
+    "LAST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LAST_SYM\"))",
+      "pattern": "p.Kind(\"LAST_SYM\")"
+    },
+    "LAST_VALUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LAST_VALUE_SYM\"))",
+      "pattern": "p.Kind(\"LAST_VALUE_SYM\")"
+    },
+    "LATERAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LATERAL_SYM\"))",
+      "pattern": "p.Kind(\"LATERAL_SYM\")"
+    },
+    "LE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LE\"))",
+      "pattern": "p.Kind(\"LE\")"
+    },
+    "LEADING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEADING\"))",
+      "pattern": "p.Kind(\"LEADING\")"
+    },
+    "LEAD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEAD_SYM\"))",
+      "pattern": "p.Kind(\"LEAD_SYM\")"
+    },
+    "LEAVES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEAVES\"))",
+      "pattern": "p.Kind(\"LEAVES\")"
+    },
+    "LEFT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEFT\"))",
+      "pattern": "p.Kind(\"LEFT\")"
+    },
+    "LESS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LESS_SYM\"))",
+      "pattern": "p.Kind(\"LESS_SYM\")"
+    },
+    "LEVEL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEVEL_SYM\"))",
+      "pattern": "p.Kind(\"LEVEL_SYM\")"
+    },
+    "LEX_HOSTNAME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEX_HOSTNAME\"))",
+      "pattern": "p.Kind(\"LEX_HOSTNAME\")"
+    },
+    "LIKE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LIKE\"))",
+      "pattern": "p.Kind(\"LIKE\")"
+    },
+    "LIMIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LIMIT\"))",
+      "pattern": "p.Kind(\"LIMIT\")"
+    },
+    "LINEAR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LINEAR_SYM\"))",
+      "pattern": "p.Kind(\"LINEAR_SYM\")"
+    },
+    "LINES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LINES\"))",
+      "pattern": "p.Kind(\"LINES\")"
+    },
+    "LINESTRING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LINESTRING_SYM\"))",
+      "pattern": "p.Kind(\"LINESTRING_SYM\")"
+    },
+    "LIST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LIST_SYM\"))",
+      "pattern": "p.Kind(\"LIST_SYM\")"
+    },
+    "LOCAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCAL_SYM\"))",
+      "pattern": "p.Kind(\"LOCAL_SYM\")"
+    },
+    "LOCKED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCKED_SYM\"))",
+      "pattern": "p.Kind(\"LOCKED_SYM\")"
+    },
+    "LOCKS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCKS_SYM\"))",
+      "pattern": "p.Kind(\"LOCKS_SYM\")"
+    },
+    "LOCK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCK_SYM\"))",
+      "pattern": "p.Kind(\"LOCK_SYM\")"
+    },
+    "LOGFILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOGFILE_SYM\"))",
+      "pattern": "p.Kind(\"LOGFILE_SYM\")"
+    },
+    "LOGS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOGS_SYM\"))",
+      "pattern": "p.Kind(\"LOGS_SYM\")"
+    },
+    "LOG_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOG_SYM\"))",
+      "pattern": "p.Kind(\"LOG_SYM\")"
+    },
+    "LONGBLOB_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LONGBLOB_SYM\"))",
+      "pattern": "p.Kind(\"LONGBLOB_SYM\")"
+    },
+    "LONGTEXT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LONGTEXT_SYM\"))",
+      "pattern": "p.Kind(\"LONGTEXT_SYM\")"
+    },
+    "LONG_NUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LONG_NUM\"))",
+      "pattern": "p.Kind(\"LONG_NUM\")"
+    },
+    "LONG_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LONG_SYM\"))",
+      "pattern": "p.Kind(\"LONG_SYM\")"
+    },
+    "LOW_PRIORITY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOW_PRIORITY\"))",
+      "pattern": "p.Kind(\"LOW_PRIORITY\")"
+    },
+    "LT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LT\"))",
+      "pattern": "p.Kind(\"LT\")"
+    },
+    "MASTER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MASTER_SYM\"))",
+      "pattern": "p.Kind(\"MASTER_SYM\")"
+    },
+    "MATCH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MATCH\"))",
+      "pattern": "p.Kind(\"MATCH\")"
+    },
+    "MAX_CONNECTIONS_PER_HOUR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_CONNECTIONS_PER_HOUR\"))",
+      "pattern": "p.Kind(\"MAX_CONNECTIONS_PER_HOUR\")"
+    },
+    "MAX_QUERIES_PER_HOUR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_QUERIES_PER_HOUR\"))",
+      "pattern": "p.Kind(\"MAX_QUERIES_PER_HOUR\")"
+    },
+    "MAX_ROWS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_ROWS\"))",
+      "pattern": "p.Kind(\"MAX_ROWS\")"
+    },
+    "MAX_SIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_SIZE_SYM\"))",
+      "pattern": "p.Kind(\"MAX_SIZE_SYM\")"
+    },
+    "MAX_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_SYM\"))",
+      "pattern": "p.Kind(\"MAX_SYM\")"
+    },
+    "MAX_UPDATES_PER_HOUR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_UPDATES_PER_HOUR\"))",
+      "pattern": "p.Kind(\"MAX_UPDATES_PER_HOUR\")"
+    },
+    "MAX_USER_CONNECTIONS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_USER_CONNECTIONS_SYM\"))",
+      "pattern": "p.Kind(\"MAX_USER_CONNECTIONS_SYM\")"
+    },
+    "MAX_VALUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAX_VALUE_SYM\"))",
+      "pattern": "p.Kind(\"MAX_VALUE_SYM\")"
+    },
+    "MEDIUMBLOB_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MEDIUMBLOB_SYM\"))",
+      "pattern": "p.Kind(\"MEDIUMBLOB_SYM\")"
+    },
+    "MEDIUMINT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MEDIUMINT_SYM\"))",
+      "pattern": "p.Kind(\"MEDIUMINT_SYM\")"
+    },
+    "MEDIUMTEXT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MEDIUMTEXT_SYM\"))",
+      "pattern": "p.Kind(\"MEDIUMTEXT_SYM\")"
+    },
+    "MEDIUM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MEDIUM_SYM\"))",
+      "pattern": "p.Kind(\"MEDIUM_SYM\")"
+    },
+    "MEMBER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MEMBER_SYM\"))",
+      "pattern": "p.Kind(\"MEMBER_SYM\")"
+    },
+    "MEMORY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MEMORY_SYM\"))",
+      "pattern": "p.Kind(\"MEMORY_SYM\")"
+    },
+    "MERGE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MERGE_SYM\"))",
+      "pattern": "p.Kind(\"MERGE_SYM\")"
+    },
+    "MESSAGE_TEXT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MESSAGE_TEXT_SYM\"))",
+      "pattern": "p.Kind(\"MESSAGE_TEXT_SYM\")"
+    },
+    "MICROSECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MICROSECOND_SYM\"))",
+      "pattern": "p.Kind(\"MICROSECOND_SYM\")"
+    },
+    "MIGRATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MIGRATE_SYM\"))",
+      "pattern": "p.Kind(\"MIGRATE_SYM\")"
+    },
+    "MINUTE_MICROSECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MINUTE_MICROSECOND_SYM\"))",
+      "pattern": "p.Kind(\"MINUTE_MICROSECOND_SYM\")"
+    },
+    "MINUTE_SECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MINUTE_SECOND_SYM\"))",
+      "pattern": "p.Kind(\"MINUTE_SECOND_SYM\")"
+    },
+    "MINUTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MINUTE_SYM\"))",
+      "pattern": "p.Kind(\"MINUTE_SYM\")"
+    },
+    "MIN_ROWS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MIN_ROWS\"))",
+      "pattern": "p.Kind(\"MIN_ROWS\")"
+    },
+    "MIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MIN_SYM\"))",
+      "pattern": "p.Kind(\"MIN_SYM\")"
+    },
+    "MODE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MODE_SYM\"))",
+      "pattern": "p.Kind(\"MODE_SYM\")"
+    },
+    "MODIFY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MODIFY_SYM\"))",
+      "pattern": "p.Kind(\"MODIFY_SYM\")"
+    },
+    "MOD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MOD_SYM\"))",
+      "pattern": "p.Kind(\"MOD_SYM\")"
+    },
+    "MONTH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MONTH_SYM\"))",
+      "pattern": "p.Kind(\"MONTH_SYM\")"
+    },
+    "MULTILINESTRING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MULTILINESTRING_SYM\"))",
+      "pattern": "p.Kind(\"MULTILINESTRING_SYM\")"
+    },
+    "MULTIPOINT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MULTIPOINT_SYM\"))",
+      "pattern": "p.Kind(\"MULTIPOINT_SYM\")"
+    },
+    "MULTIPOLYGON_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MULTIPOLYGON_SYM\"))",
+      "pattern": "p.Kind(\"MULTIPOLYGON_SYM\")"
+    },
+    "MUTEX_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MUTEX_SYM\"))",
+      "pattern": "p.Kind(\"MUTEX_SYM\")"
+    },
+    "MYSQL_ERRNO_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MYSQL_ERRNO_SYM\"))",
+      "pattern": "p.Kind(\"MYSQL_ERRNO_SYM\")"
+    },
+    "NAMES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NAMES_SYM\"))",
+      "pattern": "p.Kind(\"NAMES_SYM\")"
+    },
+    "NAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NAME_SYM\"))",
+      "pattern": "p.Kind(\"NAME_SYM\")"
+    },
+    "NATIONAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NATIONAL_SYM\"))",
+      "pattern": "p.Kind(\"NATIONAL_SYM\")"
+    },
+    "NATURAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NATURAL\"))",
+      "pattern": "p.Kind(\"NATURAL\")"
+    },
+    "NCHAR_STRING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NCHAR_STRING\"))",
+      "pattern": "p.Kind(\"NCHAR_STRING\")"
+    },
+    "NCHAR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NCHAR_SYM\"))",
+      "pattern": "p.Kind(\"NCHAR_SYM\")"
+    },
+    "NDBCLUSTER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NDBCLUSTER_SYM\"))",
+      "pattern": "p.Kind(\"NDBCLUSTER_SYM\")"
+    },
+    "NE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NE\"))",
+      "pattern": "p.Kind(\"NE\")"
+    },
+    "NESTED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NESTED_SYM\"))",
+      "pattern": "p.Kind(\"NESTED_SYM\")"
+    },
+    "NETWORK_NAMESPACE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NETWORK_NAMESPACE_SYM\"))",
+      "pattern": "p.Kind(\"NETWORK_NAMESPACE_SYM\")"
+    },
+    "NEVER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NEVER_SYM\"))",
+      "pattern": "p.Kind(\"NEVER_SYM\")"
+    },
+    "NEW_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NEW_SYM\"))",
+      "pattern": "p.Kind(\"NEW_SYM\")"
+    },
+    "NEXT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NEXT_SYM\"))",
+      "pattern": "p.Kind(\"NEXT_SYM\")"
+    },
+    "NODEGROUP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NODEGROUP_SYM\"))",
+      "pattern": "p.Kind(\"NODEGROUP_SYM\")"
+    },
+    "NONE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NONE_SYM\"))",
+      "pattern": "p.Kind(\"NONE_SYM\")"
+    },
+    "NOT2_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOT2_SYM\"))",
+      "pattern": "p.Kind(\"NOT2_SYM\")"
+    },
+    "NOT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOT_SYM\"))",
+      "pattern": "p.Kind(\"NOT_SYM\")"
+    },
+    "NOWAIT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOWAIT_SYM\"))",
+      "pattern": "p.Kind(\"NOWAIT_SYM\")"
+    },
+    "NOW_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOW_SYM\"))",
+      "pattern": "p.Kind(\"NOW_SYM\")"
+    },
+    "NO_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NO_SYM\"))",
+      "pattern": "p.Kind(\"NO_SYM\")"
+    },
+    "NO_WAIT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NO_WAIT_SYM\"))",
+      "pattern": "p.Kind(\"NO_WAIT_SYM\")"
+    },
+    "NTH_VALUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NTH_VALUE_SYM\"))",
+      "pattern": "p.Kind(\"NTH_VALUE_SYM\")"
+    },
+    "NTILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NTILE_SYM\"))",
+      "pattern": "p.Kind(\"NTILE_SYM\")"
+    },
+    "NULLS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NULLS_SYM\"))",
+      "pattern": "p.Kind(\"NULLS_SYM\")"
+    },
+    "NULL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NULL_SYM\"))",
+      "pattern": "p.Kind(\"NULL_SYM\")"
+    },
+    "NUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NUM\"))",
+      "pattern": "p.Kind(\"NUM\")"
+    },
+    "NUMBER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NUMBER_SYM\"))",
+      "pattern": "p.Kind(\"NUMBER_SYM\")"
+    },
+    "NUMERIC_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NUMERIC_SYM\"))",
+      "pattern": "p.Kind(\"NUMERIC_SYM\")"
+    },
+    "NVARCHAR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NVARCHAR_SYM\"))",
+      "pattern": "p.Kind(\"NVARCHAR_SYM\")"
+    },
+    "OFFSET_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OFFSET_SYM\"))",
+      "pattern": "p.Kind(\"OFFSET_SYM\")"
+    },
+    "OFF_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OFF_SYM\"))",
+      "pattern": "p.Kind(\"OFF_SYM\")"
+    },
+    "OF_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OF_SYM\"))",
+      "pattern": "p.Kind(\"OF_SYM\")"
+    },
+    "OJ_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OJ_SYM\"))",
+      "pattern": "p.Kind(\"OJ_SYM\")"
+    },
+    "OLD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OLD_SYM\"))",
+      "pattern": "p.Kind(\"OLD_SYM\")"
+    },
+    "ONE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ONE_SYM\"))",
+      "pattern": "p.Kind(\"ONE_SYM\")"
+    },
+    "ONLY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ONLY_SYM\"))",
+      "pattern": "p.Kind(\"ONLY_SYM\")"
+    },
+    "ON_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ON_SYM\"))",
+      "pattern": "p.Kind(\"ON_SYM\")"
+    },
+    "OPEN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OPEN_SYM\"))",
+      "pattern": "p.Kind(\"OPEN_SYM\")"
+    },
+    "OPTIONALLY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OPTIONALLY\"))",
+      "pattern": "p.Kind(\"OPTIONALLY\")"
+    },
+    "OPTIONAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OPTIONAL_SYM\"))",
+      "pattern": "p.Kind(\"OPTIONAL_SYM\")"
+    },
+    "OPTIONS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OPTIONS_SYM\"))",
+      "pattern": "p.Kind(\"OPTIONS_SYM\")"
+    },
+    "OR2_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OR2_SYM\"))",
+      "pattern": "p.Kind(\"OR2_SYM\")"
+    },
+    "ORDER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ORDER_SYM\"))",
+      "pattern": "p.Kind(\"ORDER_SYM\")"
+    },
+    "ORDINALITY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ORDINALITY_SYM\"))",
+      "pattern": "p.Kind(\"ORDINALITY_SYM\")"
+    },
+    "ORGANIZATION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ORGANIZATION_SYM\"))",
+      "pattern": "p.Kind(\"ORGANIZATION_SYM\")"
+    },
+    "OR_OR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OR_OR_SYM\"))",
+      "pattern": "p.Kind(\"OR_OR_SYM\")"
+    },
+    "OR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OR_SYM\"))",
+      "pattern": "p.Kind(\"OR_SYM\")"
+    },
+    "OTHERS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OTHERS_SYM\"))",
+      "pattern": "p.Kind(\"OTHERS_SYM\")"
+    },
+    "OUTER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OUTER_SYM\"))",
+      "pattern": "p.Kind(\"OUTER_SYM\")"
+    },
+    "OUTFILE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OUTFILE\"))",
+      "pattern": "p.Kind(\"OUTFILE\")"
+    },
+    "OVER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OVER_SYM\"))",
+      "pattern": "p.Kind(\"OVER_SYM\")"
+    },
+    "OWNER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OWNER_SYM\"))",
+      "pattern": "p.Kind(\"OWNER_SYM\")"
+    },
+    "PACK_KEYS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PACK_KEYS_SYM\"))",
+      "pattern": "p.Kind(\"PACK_KEYS_SYM\")"
+    },
+    "PAGE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PAGE_SYM\"))",
+      "pattern": "p.Kind(\"PAGE_SYM\")"
+    },
+    "PARAM_MARKER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARAM_MARKER\"))",
+      "pattern": "p.Kind(\"PARAM_MARKER\")"
+    },
+    "PARSER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARSER_SYM\"))",
+      "pattern": "p.Kind(\"PARSER_SYM\")"
+    },
+    "PARSE_TREE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARSE_TREE_SYM\"))",
+      "pattern": "p.Kind(\"PARSE_TREE_SYM\")"
+    },
+    "PARTIAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARTIAL\"))",
+      "pattern": "p.Kind(\"PARTIAL\")"
+    },
+    "PARTITIONING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARTITIONING_SYM\"))",
+      "pattern": "p.Kind(\"PARTITIONING_SYM\")"
+    },
+    "PARTITIONS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARTITIONS_SYM\"))",
+      "pattern": "p.Kind(\"PARTITIONS_SYM\")"
+    },
+    "PARTITION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARTITION_SYM\"))",
+      "pattern": "p.Kind(\"PARTITION_SYM\")"
+    },
+    "PASSWORD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PASSWORD\"))",
+      "pattern": "p.Kind(\"PASSWORD\")"
+    },
+    "PASSWORD_LOCK_TIME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PASSWORD_LOCK_TIME_SYM\"))",
+      "pattern": "p.Kind(\"PASSWORD_LOCK_TIME_SYM\")"
+    },
+    "PATH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PATH_SYM\"))",
+      "pattern": "p.Kind(\"PATH_SYM\")"
+    },
+    "PERCENT_RANK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PERCENT_RANK_SYM\"))",
+      "pattern": "p.Kind(\"PERCENT_RANK_SYM\")"
+    },
+    "PERSIST_ONLY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PERSIST_ONLY_SYM\"))",
+      "pattern": "p.Kind(\"PERSIST_ONLY_SYM\")"
+    },
+    "PERSIST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PERSIST_SYM\"))",
+      "pattern": "p.Kind(\"PERSIST_SYM\")"
+    },
+    "PHASE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PHASE_SYM\"))",
+      "pattern": "p.Kind(\"PHASE_SYM\")"
+    },
+    "PLUGINS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PLUGINS_SYM\"))",
+      "pattern": "p.Kind(\"PLUGINS_SYM\")"
+    },
+    "PLUGIN_DIR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PLUGIN_DIR_SYM\"))",
+      "pattern": "p.Kind(\"PLUGIN_DIR_SYM\")"
+    },
+    "PLUGIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PLUGIN_SYM\"))",
+      "pattern": "p.Kind(\"PLUGIN_SYM\")"
+    },
+    "POINT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"POINT_SYM\"))",
+      "pattern": "p.Kind(\"POINT_SYM\")"
+    },
+    "POLYGON_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"POLYGON_SYM\"))",
+      "pattern": "p.Kind(\"POLYGON_SYM\")"
+    },
+    "PORT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PORT_SYM\"))",
+      "pattern": "p.Kind(\"PORT_SYM\")"
+    },
+    "POSITION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"POSITION_SYM\"))",
+      "pattern": "p.Kind(\"POSITION_SYM\")"
+    },
+    "PRECEDES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRECEDES_SYM\"))",
+      "pattern": "p.Kind(\"PRECEDES_SYM\")"
+    },
+    "PRECEDING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRECEDING_SYM\"))",
+      "pattern": "p.Kind(\"PRECEDING_SYM\")"
+    },
+    "PRECISION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRECISION\"))",
+      "pattern": "p.Kind(\"PRECISION\")"
+    },
+    "PREPARE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PREPARE_SYM\"))",
+      "pattern": "p.Kind(\"PREPARE_SYM\")"
+    },
+    "PRESERVE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRESERVE_SYM\"))",
+      "pattern": "p.Kind(\"PRESERVE_SYM\")"
+    },
+    "PREV_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PREV_SYM\"))",
+      "pattern": "p.Kind(\"PREV_SYM\")"
+    },
+    "PRIMARY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRIMARY_SYM\"))",
+      "pattern": "p.Kind(\"PRIMARY_SYM\")"
+    },
+    "PRIVILEGES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRIVILEGES\"))",
+      "pattern": "p.Kind(\"PRIVILEGES\")"
+    },
+    "PRIVILEGE_CHECKS_USER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRIVILEGE_CHECKS_USER_SYM\"))",
+      "pattern": "p.Kind(\"PRIVILEGE_CHECKS_USER_SYM\")"
+    },
+    "PROCESS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROCESS\"))",
+      "pattern": "p.Kind(\"PROCESS\")"
+    },
+    "PROCESSLIST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROCESSLIST_SYM\"))",
+      "pattern": "p.Kind(\"PROCESSLIST_SYM\")"
+    },
+    "PROFILES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROFILES_SYM\"))",
+      "pattern": "p.Kind(\"PROFILES_SYM\")"
+    },
+    "PROFILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROFILE_SYM\"))",
+      "pattern": "p.Kind(\"PROFILE_SYM\")"
+    },
+    "PROXY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROXY_SYM\"))",
+      "pattern": "p.Kind(\"PROXY_SYM\")"
+    },
+    "QUALIFY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"QUALIFY_SYM\"))",
+      "pattern": "p.Kind(\"QUALIFY_SYM\")"
+    },
+    "QUARTER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"QUARTER_SYM\"))",
+      "pattern": "p.Kind(\"QUARTER_SYM\")"
+    },
+    "QUERY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"QUERY_SYM\"))",
+      "pattern": "p.Kind(\"QUERY_SYM\")"
+    },
+    "QUICK": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"QUICK\"))",
+      "pattern": "p.Kind(\"QUICK\")"
+    },
+    "RANDOM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RANDOM_SYM\"))",
+      "pattern": "p.Kind(\"RANDOM_SYM\")"
+    },
+    "RANGE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RANGE_SYM\"))",
+      "pattern": "p.Kind(\"RANGE_SYM\")"
+    },
+    "RANK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RANK_SYM\"))",
+      "pattern": "p.Kind(\"RANK_SYM\")"
+    },
+    "READ_ONLY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"READ_ONLY_SYM\"))",
+      "pattern": "p.Kind(\"READ_ONLY_SYM\")"
+    },
+    "REAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REAL_SYM\"))",
+      "pattern": "p.Kind(\"REAL_SYM\")"
+    },
+    "REBUILD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REBUILD_SYM\"))",
+      "pattern": "p.Kind(\"REBUILD_SYM\")"
+    },
+    "RECOVER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RECOVER_SYM\"))",
+      "pattern": "p.Kind(\"RECOVER_SYM\")"
+    },
+    "RECURSIVE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RECURSIVE_SYM\"))",
+      "pattern": "p.Kind(\"RECURSIVE_SYM\")"
+    },
+    "REDO_BUFFER_SIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REDO_BUFFER_SIZE_SYM\"))",
+      "pattern": "p.Kind(\"REDO_BUFFER_SIZE_SYM\")"
+    },
+    "REDUNDANT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REDUNDANT_SYM\"))",
+      "pattern": "p.Kind(\"REDUNDANT_SYM\")"
+    },
+    "REFERENCES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REFERENCES\"))",
+      "pattern": "p.Kind(\"REFERENCES\")"
+    },
+    "REFERENCE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REFERENCE_SYM\"))",
+      "pattern": "p.Kind(\"REFERENCE_SYM\")"
+    },
+    "REGEXP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REGEXP\"))",
+      "pattern": "p.Kind(\"REGEXP\")"
+    },
+    "REGISTRATION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REGISTRATION_SYM\"))",
+      "pattern": "p.Kind(\"REGISTRATION_SYM\")"
+    },
+    "RELAY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELAY\"))",
+      "pattern": "p.Kind(\"RELAY\")"
+    },
+    "RELAYLOG_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELAYLOG_SYM\"))",
+      "pattern": "p.Kind(\"RELAYLOG_SYM\")"
+    },
+    "RELAY_LOG_FILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELAY_LOG_FILE_SYM\"))",
+      "pattern": "p.Kind(\"RELAY_LOG_FILE_SYM\")"
+    },
+    "RELAY_LOG_POS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELAY_LOG_POS_SYM\"))",
+      "pattern": "p.Kind(\"RELAY_LOG_POS_SYM\")"
+    },
+    "RELAY_THREAD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELAY_THREAD\"))",
+      "pattern": "p.Kind(\"RELAY_THREAD\")"
+    },
+    "RELEASE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELEASE_SYM\"))",
+      "pattern": "p.Kind(\"RELEASE_SYM\")"
+    },
+    "RELOAD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELOAD\"))",
+      "pattern": "p.Kind(\"RELOAD\")"
+    },
+    "REMOVE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REMOVE_SYM\"))",
+      "pattern": "p.Kind(\"REMOVE_SYM\")"
+    },
+    "REORGANIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REORGANIZE_SYM\"))",
+      "pattern": "p.Kind(\"REORGANIZE_SYM\")"
+    },
+    "REPAIR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPAIR\"))",
+      "pattern": "p.Kind(\"REPAIR\")"
+    },
+    "REPEATABLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPEATABLE_SYM\"))",
+      "pattern": "p.Kind(\"REPEATABLE_SYM\")"
+    },
+    "REPEAT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPEAT_SYM\"))",
+      "pattern": "p.Kind(\"REPEAT_SYM\")"
+    },
+    "REPLACE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLACE_SYM\"))",
+      "pattern": "p.Kind(\"REPLACE_SYM\")"
+    },
+    "REPLICAS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICAS_SYM\"))",
+      "pattern": "p.Kind(\"REPLICAS_SYM\")"
+    },
+    "REPLICATE_DO_DB": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATE_DO_DB\"))",
+      "pattern": "p.Kind(\"REPLICATE_DO_DB\")"
+    },
+    "REPLICATE_DO_TABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATE_DO_TABLE\"))",
+      "pattern": "p.Kind(\"REPLICATE_DO_TABLE\")"
+    },
+    "REPLICATE_IGNORE_DB": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATE_IGNORE_DB\"))",
+      "pattern": "p.Kind(\"REPLICATE_IGNORE_DB\")"
+    },
+    "REPLICATE_IGNORE_TABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATE_IGNORE_TABLE\"))",
+      "pattern": "p.Kind(\"REPLICATE_IGNORE_TABLE\")"
+    },
+    "REPLICATE_REWRITE_DB": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATE_REWRITE_DB\"))",
+      "pattern": "p.Kind(\"REPLICATE_REWRITE_DB\")"
+    },
+    "REPLICATE_WILD_DO_TABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATE_WILD_DO_TABLE\"))",
+      "pattern": "p.Kind(\"REPLICATE_WILD_DO_TABLE\")"
+    },
+    "REPLICATE_WILD_IGNORE_TABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATE_WILD_IGNORE_TABLE\"))",
+      "pattern": "p.Kind(\"REPLICATE_WILD_IGNORE_TABLE\")"
+    },
+    "REPLICATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICATION\"))",
+      "pattern": "p.Kind(\"REPLICATION\")"
+    },
+    "REPLICA_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICA_SYM\"))",
+      "pattern": "p.Kind(\"REPLICA_SYM\")"
+    },
+    "REQUIRE_ROW_FORMAT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REQUIRE_ROW_FORMAT_SYM\"))",
+      "pattern": "p.Kind(\"REQUIRE_ROW_FORMAT_SYM\")"
+    },
+    "REQUIRE_TABLE_PRIMARY_KEY_CHECK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REQUIRE_TABLE_PRIMARY_KEY_CHECK_SYM\"))",
+      "pattern": "p.Kind(\"REQUIRE_TABLE_PRIMARY_KEY_CHECK_SYM\")"
+    },
+    "RESET_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESET_SYM\"))",
+      "pattern": "p.Kind(\"RESET_SYM\")"
+    },
+    "RESOURCES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESOURCES\"))",
+      "pattern": "p.Kind(\"RESOURCES\")"
+    },
+    "RESOURCE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESOURCE_SYM\"))",
+      "pattern": "p.Kind(\"RESOURCE_SYM\")"
+    },
+    "RESPECT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESPECT_SYM\"))",
+      "pattern": "p.Kind(\"RESPECT_SYM\")"
+    },
+    "RESTART_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESTART_SYM\"))",
+      "pattern": "p.Kind(\"RESTART_SYM\")"
+    },
+    "RESTORE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESTORE_SYM\"))",
+      "pattern": "p.Kind(\"RESTORE_SYM\")"
+    },
+    "RESTRICT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESTRICT\"))",
+      "pattern": "p.Kind(\"RESTRICT\")"
+    },
+    "RESUME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESUME_SYM\"))",
+      "pattern": "p.Kind(\"RESUME_SYM\")"
+    },
+    "RETAIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RETAIN_SYM\"))",
+      "pattern": "p.Kind(\"RETAIN_SYM\")"
+    },
+    "RETURNED_SQLSTATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RETURNED_SQLSTATE_SYM\"))",
+      "pattern": "p.Kind(\"RETURNED_SQLSTATE_SYM\")"
+    },
+    "RETURNING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RETURNING_SYM\"))",
+      "pattern": "p.Kind(\"RETURNING_SYM\")"
+    },
+    "RETURNS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RETURNS_SYM\"))",
+      "pattern": "p.Kind(\"RETURNS_SYM\")"
+    },
+    "REUSE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REUSE_SYM\"))",
+      "pattern": "p.Kind(\"REUSE_SYM\")"
+    },
+    "REVERSE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REVERSE_SYM\"))",
+      "pattern": "p.Kind(\"REVERSE_SYM\")"
+    },
+    "RIGHT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RIGHT\"))",
+      "pattern": "p.Kind(\"RIGHT\")"
+    },
+    "ROLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROLE_SYM\"))",
+      "pattern": "p.Kind(\"ROLE_SYM\")"
+    },
+    "ROLLBACK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROLLBACK_SYM\"))",
+      "pattern": "p.Kind(\"ROLLBACK_SYM\")"
+    },
+    "ROLLUP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROLLUP_SYM\"))",
+      "pattern": "p.Kind(\"ROLLUP_SYM\")"
+    },
+    "ROTATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROTATE_SYM\"))",
+      "pattern": "p.Kind(\"ROTATE_SYM\")"
+    },
+    "ROUTINE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROUTINE_SYM\"))",
+      "pattern": "p.Kind(\"ROUTINE_SYM\")"
+    },
+    "ROWS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROWS_SYM\"))",
+      "pattern": "p.Kind(\"ROWS_SYM\")"
+    },
+    "ROW_COUNT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROW_COUNT_SYM\"))",
+      "pattern": "p.Kind(\"ROW_COUNT_SYM\")"
+    },
+    "ROW_FORMAT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROW_FORMAT_SYM\"))",
+      "pattern": "p.Kind(\"ROW_FORMAT_SYM\")"
+    },
+    "ROW_NUMBER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROW_NUMBER_SYM\"))",
+      "pattern": "p.Kind(\"ROW_NUMBER_SYM\")"
+    },
+    "ROW_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROW_SYM\"))",
+      "pattern": "p.Kind(\"ROW_SYM\")"
+    },
+    "RTREE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RTREE_SYM\"))",
+      "pattern": "p.Kind(\"RTREE_SYM\")"
+    },
+    "S3_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"S3_SYM\"))",
+      "pattern": "p.Kind(\"S3_SYM\")"
+    },
+    "SAVEPOINT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SAVEPOINT_SYM\"))",
+      "pattern": "p.Kind(\"SAVEPOINT_SYM\")"
+    },
+    "SCHEDULE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SCHEDULE_SYM\"))",
+      "pattern": "p.Kind(\"SCHEDULE_SYM\")"
+    },
+    "SCHEMA_NAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SCHEMA_NAME_SYM\"))",
+      "pattern": "p.Kind(\"SCHEMA_NAME_SYM\")"
+    },
+    "SECONDARY_ENGINE_ATTRIBUTE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECONDARY_ENGINE_ATTRIBUTE_SYM\"))",
+      "pattern": "p.Kind(\"SECONDARY_ENGINE_ATTRIBUTE_SYM\")"
+    },
+    "SECONDARY_ENGINE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECONDARY_ENGINE_SYM\"))",
+      "pattern": "p.Kind(\"SECONDARY_ENGINE_SYM\")"
+    },
+    "SECONDARY_LOAD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECONDARY_LOAD_SYM\"))",
+      "pattern": "p.Kind(\"SECONDARY_LOAD_SYM\")"
+    },
+    "SECONDARY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECONDARY_SYM\"))",
+      "pattern": "p.Kind(\"SECONDARY_SYM\")"
+    },
+    "SECONDARY_UNLOAD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECONDARY_UNLOAD_SYM\"))",
+      "pattern": "p.Kind(\"SECONDARY_UNLOAD_SYM\")"
+    },
+    "SECOND_MICROSECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECOND_MICROSECOND_SYM\"))",
+      "pattern": "p.Kind(\"SECOND_MICROSECOND_SYM\")"
+    },
+    "SECOND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECOND_SYM\"))",
+      "pattern": "p.Kind(\"SECOND_SYM\")"
+    },
+    "SECURITY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECURITY_SYM\"))",
+      "pattern": "p.Kind(\"SECURITY_SYM\")"
+    },
+    "SELECT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SELECT_SYM\"))",
+      "pattern": "p.Kind(\"SELECT_SYM\")"
+    },
+    "SEPARATOR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SEPARATOR_SYM\"))",
+      "pattern": "p.Kind(\"SEPARATOR_SYM\")"
+    },
+    "SERIALIZABLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SERIALIZABLE_SYM\"))",
+      "pattern": "p.Kind(\"SERIALIZABLE_SYM\")"
+    },
+    "SERIAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SERIAL_SYM\"))",
+      "pattern": "p.Kind(\"SERIAL_SYM\")"
+    },
+    "SERVER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SERVER_SYM\"))",
+      "pattern": "p.Kind(\"SERVER_SYM\")"
+    },
+    "SESSION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SESSION_SYM\"))",
+      "pattern": "p.Kind(\"SESSION_SYM\")"
+    },
+    "SET_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SET_SYM\"))",
+      "pattern": "p.Kind(\"SET_SYM\")"
+    },
+    "SET_VAR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SET_VAR\"))",
+      "pattern": "p.Kind(\"SET_VAR\")"
+    },
+    "SHARE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SHARE_SYM\"))",
+      "pattern": "p.Kind(\"SHARE_SYM\")"
+    },
+    "SHIFT_LEFT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SHIFT_LEFT\"))",
+      "pattern": "p.Kind(\"SHIFT_LEFT\")"
+    },
+    "SHIFT_RIGHT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SHIFT_RIGHT\"))",
+      "pattern": "p.Kind(\"SHIFT_RIGHT\")"
+    },
+    "SHUTDOWN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SHUTDOWN\"))",
+      "pattern": "p.Kind(\"SHUTDOWN\")"
+    },
+    "SIGNED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SIGNED_SYM\"))",
+      "pattern": "p.Kind(\"SIGNED_SYM\")"
+    },
+    "SIMPLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SIMPLE_SYM\"))",
+      "pattern": "p.Kind(\"SIMPLE_SYM\")"
+    },
+    "SKIP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SKIP_SYM\"))",
+      "pattern": "p.Kind(\"SKIP_SYM\")"
+    },
+    "SLAVE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SLAVE\"))",
+      "pattern": "p.Kind(\"SLAVE\")"
+    },
+    "SLOW": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SLOW\"))",
+      "pattern": "p.Kind(\"SLOW\")"
+    },
+    "SMALLINT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SMALLINT_SYM\"))",
+      "pattern": "p.Kind(\"SMALLINT_SYM\")"
+    },
+    "SNAPSHOT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SNAPSHOT_SYM\"))",
+      "pattern": "p.Kind(\"SNAPSHOT_SYM\")"
+    },
+    "SOCKET_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOCKET_SYM\"))",
+      "pattern": "p.Kind(\"SOCKET_SYM\")"
+    },
+    "SONAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SONAME_SYM\"))",
+      "pattern": "p.Kind(\"SONAME_SYM\")"
+    },
+    "SOUNDS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOUNDS_SYM\"))",
+      "pattern": "p.Kind(\"SOUNDS_SYM\")"
+    },
+    "SOURCE_AUTO_POSITION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_AUTO_POSITION_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_AUTO_POSITION_SYM\")"
+    },
+    "SOURCE_BIND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_BIND_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_BIND_SYM\")"
+    },
+    "SOURCE_COMPRESSION_ALGORITHM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_COMPRESSION_ALGORITHM_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_COMPRESSION_ALGORITHM_SYM\")"
+    },
+    "SOURCE_CONNECTION_AUTO_FAILOVER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_CONNECTION_AUTO_FAILOVER_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_CONNECTION_AUTO_FAILOVER_SYM\")"
+    },
+    "SOURCE_CONNECT_RETRY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_CONNECT_RETRY_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_CONNECT_RETRY_SYM\")"
+    },
+    "SOURCE_DELAY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_DELAY_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_DELAY_SYM\")"
+    },
+    "SOURCE_HEARTBEAT_PERIOD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_HEARTBEAT_PERIOD_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_HEARTBEAT_PERIOD_SYM\")"
+    },
+    "SOURCE_HOST_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_HOST_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_HOST_SYM\")"
+    },
+    "SOURCE_LOG_FILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_LOG_FILE_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_LOG_FILE_SYM\")"
+    },
+    "SOURCE_LOG_POS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_LOG_POS_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_LOG_POS_SYM\")"
+    },
+    "SOURCE_PASSWORD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_PASSWORD_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_PASSWORD_SYM\")"
+    },
+    "SOURCE_PORT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_PORT_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_PORT_SYM\")"
+    },
+    "SOURCE_PUBLIC_KEY_PATH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_PUBLIC_KEY_PATH_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_PUBLIC_KEY_PATH_SYM\")"
+    },
+    "SOURCE_RETRY_COUNT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_RETRY_COUNT_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_RETRY_COUNT_SYM\")"
+    },
+    "SOURCE_SSL_CAPATH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_CAPATH_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_CAPATH_SYM\")"
+    },
+    "SOURCE_SSL_CA_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_CA_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_CA_SYM\")"
+    },
+    "SOURCE_SSL_CERT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_CERT_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_CERT_SYM\")"
+    },
+    "SOURCE_SSL_CIPHER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_CIPHER_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_CIPHER_SYM\")"
+    },
+    "SOURCE_SSL_CRLPATH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_CRLPATH_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_CRLPATH_SYM\")"
+    },
+    "SOURCE_SSL_CRL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_CRL_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_CRL_SYM\")"
+    },
+    "SOURCE_SSL_KEY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_KEY_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_KEY_SYM\")"
+    },
+    "SOURCE_SSL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_SYM\")"
+    },
+    "SOURCE_SSL_VERIFY_SERVER_CERT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SSL_VERIFY_SERVER_CERT_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SSL_VERIFY_SERVER_CERT_SYM\")"
+    },
+    "SOURCE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_SYM\")"
+    },
+    "SOURCE_TLS_CIPHERSUITES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_TLS_CIPHERSUITES_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_TLS_CIPHERSUITES_SYM\")"
+    },
+    "SOURCE_TLS_VERSION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_TLS_VERSION_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_TLS_VERSION_SYM\")"
+    },
+    "SOURCE_USER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_USER_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_USER_SYM\")"
+    },
+    "SOURCE_ZSTD_COMPRESSION_LEVEL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE_ZSTD_COMPRESSION_LEVEL_SYM\"))",
+      "pattern": "p.Kind(\"SOURCE_ZSTD_COMPRESSION_LEVEL_SYM\")"
+    },
+    "SPATIAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SPATIAL_SYM\"))",
+      "pattern": "p.Kind(\"SPATIAL_SYM\")"
+    },
+    "SQL_AFTER_GTIDS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_AFTER_GTIDS\"))",
+      "pattern": "p.Kind(\"SQL_AFTER_GTIDS\")"
+    },
+    "SQL_AFTER_MTS_GAPS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_AFTER_MTS_GAPS\"))",
+      "pattern": "p.Kind(\"SQL_AFTER_MTS_GAPS\")"
+    },
+    "SQL_BEFORE_GTIDS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_BEFORE_GTIDS\"))",
+      "pattern": "p.Kind(\"SQL_BEFORE_GTIDS\")"
+    },
+    "SQL_BIG_RESULT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_BIG_RESULT\"))",
+      "pattern": "p.Kind(\"SQL_BIG_RESULT\")"
+    },
+    "SQL_BUFFER_RESULT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_BUFFER_RESULT\"))",
+      "pattern": "p.Kind(\"SQL_BUFFER_RESULT\")"
+    },
+    "SQL_CALC_FOUND_ROWS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_CALC_FOUND_ROWS\"))",
+      "pattern": "p.Kind(\"SQL_CALC_FOUND_ROWS\")"
+    },
+    "SQL_NO_CACHE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_NO_CACHE_SYM\"))",
+      "pattern": "p.Kind(\"SQL_NO_CACHE_SYM\")"
+    },
+    "SQL_SMALL_RESULT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_SMALL_RESULT\"))",
+      "pattern": "p.Kind(\"SQL_SMALL_RESULT\")"
+    },
+    "SQL_THREAD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_THREAD\"))",
+      "pattern": "p.Kind(\"SQL_THREAD\")"
+    },
+    "SRID_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SRID_SYM\"))",
+      "pattern": "p.Kind(\"SRID_SYM\")"
+    },
+    "STACKED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STACKED_SYM\"))",
+      "pattern": "p.Kind(\"STACKED_SYM\")"
+    },
+    "STARTING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STARTING\"))",
+      "pattern": "p.Kind(\"STARTING\")"
+    },
+    "STARTS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STARTS_SYM\"))",
+      "pattern": "p.Kind(\"STARTS_SYM\")"
+    },
+    "START_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"START_SYM\"))",
+      "pattern": "p.Kind(\"START_SYM\")"
+    },
+    "STATS_AUTO_RECALC_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STATS_AUTO_RECALC_SYM\"))",
+      "pattern": "p.Kind(\"STATS_AUTO_RECALC_SYM\")"
+    },
+    "STATS_PERSISTENT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STATS_PERSISTENT_SYM\"))",
+      "pattern": "p.Kind(\"STATS_PERSISTENT_SYM\")"
+    },
+    "STATS_SAMPLE_PAGES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STATS_SAMPLE_PAGES_SYM\"))",
+      "pattern": "p.Kind(\"STATS_SAMPLE_PAGES_SYM\")"
+    },
+    "STATUS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STATUS_SYM\"))",
+      "pattern": "p.Kind(\"STATUS_SYM\")"
+    },
+    "STDDEV_SAMP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STDDEV_SAMP_SYM\"))",
+      "pattern": "p.Kind(\"STDDEV_SAMP_SYM\")"
+    },
+    "STD_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STD_SYM\"))",
+      "pattern": "p.Kind(\"STD_SYM\")"
+    },
+    "STOP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STOP_SYM\"))",
+      "pattern": "p.Kind(\"STOP_SYM\")"
+    },
+    "STORAGE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STORAGE_SYM\"))",
+      "pattern": "p.Kind(\"STORAGE_SYM\")"
+    },
+    "STORED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STORED_SYM\"))",
+      "pattern": "p.Kind(\"STORED_SYM\")"
+    },
+    "STRAIGHT_JOIN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STRAIGHT_JOIN\"))",
+      "pattern": "p.Kind(\"STRAIGHT_JOIN\")"
+    },
+    "STREAM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STREAM_SYM\"))",
+      "pattern": "p.Kind(\"STREAM_SYM\")"
+    },
+    "STRING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STRING_SYM\"))",
+      "pattern": "p.Kind(\"STRING_SYM\")"
+    },
+    "ST_COLLECT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ST_COLLECT_SYM\"))",
+      "pattern": "p.Kind(\"ST_COLLECT_SYM\")"
+    },
+    "SUBCLASS_ORIGIN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBCLASS_ORIGIN_SYM\"))",
+      "pattern": "p.Kind(\"SUBCLASS_ORIGIN_SYM\")"
+    },
+    "SUBDATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBDATE_SYM\"))",
+      "pattern": "p.Kind(\"SUBDATE_SYM\")"
+    },
+    "SUBJECT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBJECT_SYM\"))",
+      "pattern": "p.Kind(\"SUBJECT_SYM\")"
+    },
+    "SUBPARTITIONS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBPARTITIONS_SYM\"))",
+      "pattern": "p.Kind(\"SUBPARTITIONS_SYM\")"
+    },
+    "SUBPARTITION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBPARTITION_SYM\"))",
+      "pattern": "p.Kind(\"SUBPARTITION_SYM\")"
+    },
+    "SUBSTRING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBSTRING\"))",
+      "pattern": "p.Kind(\"SUBSTRING\")"
+    },
+    "SUM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUM_SYM\"))",
+      "pattern": "p.Kind(\"SUM_SYM\")"
+    },
+    "SUPER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUPER_SYM\"))",
+      "pattern": "p.Kind(\"SUPER_SYM\")"
+    },
+    "SUSPEND_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUSPEND_SYM\"))",
+      "pattern": "p.Kind(\"SUSPEND_SYM\")"
+    },
+    "SWAPS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SWAPS_SYM\"))",
+      "pattern": "p.Kind(\"SWAPS_SYM\")"
+    },
+    "SWITCHES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SWITCHES_SYM\"))",
+      "pattern": "p.Kind(\"SWITCHES_SYM\")"
+    },
+    "SYSDATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SYSDATE\"))",
+      "pattern": "p.Kind(\"SYSDATE\")"
+    },
+    "SYSTEM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SYSTEM_SYM\"))",
+      "pattern": "p.Kind(\"SYSTEM_SYM\")"
+    },
+    "TABLES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLES\"))",
+      "pattern": "p.Kind(\"TABLES\")"
+    },
+    "TABLESAMPLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLESAMPLE_SYM\"))",
+      "pattern": "p.Kind(\"TABLESAMPLE_SYM\")"
+    },
+    "TABLESPACE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLESPACE_SYM\"))",
+      "pattern": "p.Kind(\"TABLESPACE_SYM\")"
+    },
+    "TABLE_CHECKSUM_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLE_CHECKSUM_SYM\"))",
+      "pattern": "p.Kind(\"TABLE_CHECKSUM_SYM\")"
+    },
+    "TABLE_NAME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLE_NAME_SYM\"))",
+      "pattern": "p.Kind(\"TABLE_NAME_SYM\")"
+    },
+    "TABLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLE_SYM\"))",
+      "pattern": "p.Kind(\"TABLE_SYM\")"
+    },
+    "TEMPORARY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEMPORARY\"))",
+      "pattern": "p.Kind(\"TEMPORARY\")"
+    },
+    "TEMPTABLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEMPTABLE_SYM\"))",
+      "pattern": "p.Kind(\"TEMPTABLE_SYM\")"
+    },
+    "TERMINATED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TERMINATED\"))",
+      "pattern": "p.Kind(\"TERMINATED\")"
+    },
+    "TEXT_STRING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEXT_STRING\"))",
+      "pattern": "p.Kind(\"TEXT_STRING\")"
+    },
+    "TEXT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEXT_SYM\"))",
+      "pattern": "p.Kind(\"TEXT_SYM\")"
+    },
+    "THAN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"THAN_SYM\"))",
+      "pattern": "p.Kind(\"THAN_SYM\")"
+    },
+    "THEN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"THEN_SYM\"))",
+      "pattern": "p.Kind(\"THEN_SYM\")"
+    },
+    "THREAD_PRIORITY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"THREAD_PRIORITY_SYM\"))",
+      "pattern": "p.Kind(\"THREAD_PRIORITY_SYM\")"
+    },
+    "TIES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIES_SYM\"))",
+      "pattern": "p.Kind(\"TIES_SYM\")"
+    },
+    "TIMESTAMP_ADD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIMESTAMP_ADD\"))",
+      "pattern": "p.Kind(\"TIMESTAMP_ADD\")"
+    },
+    "TIMESTAMP_DIFF": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIMESTAMP_DIFF\"))",
+      "pattern": "p.Kind(\"TIMESTAMP_DIFF\")"
+    },
+    "TIMESTAMP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIMESTAMP_SYM\"))",
+      "pattern": "p.Kind(\"TIMESTAMP_SYM\")"
+    },
+    "TIME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIME_SYM\"))",
+      "pattern": "p.Kind(\"TIME_SYM\")"
+    },
+    "TINYBLOB_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TINYBLOB_SYM\"))",
+      "pattern": "p.Kind(\"TINYBLOB_SYM\")"
+    },
+    "TINYINT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TINYINT_SYM\"))",
+      "pattern": "p.Kind(\"TINYINT_SYM\")"
+    },
+    "TINYTEXT_SYN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TINYTEXT_SYN\"))",
+      "pattern": "p.Kind(\"TINYTEXT_SYN\")"
+    },
+    "TLS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TLS_SYM\"))",
+      "pattern": "p.Kind(\"TLS_SYM\")"
+    },
+    "TO_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TO_SYM\"))",
+      "pattern": "p.Kind(\"TO_SYM\")"
+    },
+    "TRAILING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRAILING\"))",
+      "pattern": "p.Kind(\"TRAILING\")"
+    },
+    "TRANSACTION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRANSACTION_SYM\"))",
+      "pattern": "p.Kind(\"TRANSACTION_SYM\")"
+    },
+    "TRIGGERS_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRIGGERS_SYM\"))",
+      "pattern": "p.Kind(\"TRIGGERS_SYM\")"
+    },
+    "TRIM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRIM\"))",
+      "pattern": "p.Kind(\"TRIM\")"
+    },
+    "TRUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRUE_SYM\"))",
+      "pattern": "p.Kind(\"TRUE_SYM\")"
+    },
+    "TRUNCATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRUNCATE_SYM\"))",
+      "pattern": "p.Kind(\"TRUNCATE_SYM\")"
+    },
+    "TYPES_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TYPES_SYM\"))",
+      "pattern": "p.Kind(\"TYPES_SYM\")"
+    },
+    "TYPE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TYPE_SYM\"))",
+      "pattern": "p.Kind(\"TYPE_SYM\")"
+    },
+    "ULONGLONG_NUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ULONGLONG_NUM\"))",
+      "pattern": "p.Kind(\"ULONGLONG_NUM\")"
+    },
+    "UNBOUNDED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNBOUNDED_SYM\"))",
+      "pattern": "p.Kind(\"UNBOUNDED_SYM\")"
+    },
+    "UNCOMMITTED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNCOMMITTED_SYM\"))",
+      "pattern": "p.Kind(\"UNCOMMITTED_SYM\")"
+    },
+    "UNDEFINED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNDEFINED_SYM\"))",
+      "pattern": "p.Kind(\"UNDEFINED_SYM\")"
+    },
+    "UNDERSCORE_CHARSET": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNDERSCORE_CHARSET\"))",
+      "pattern": "p.Kind(\"UNDERSCORE_CHARSET\")"
+    },
+    "UNDOFILE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNDOFILE_SYM\"))",
+      "pattern": "p.Kind(\"UNDOFILE_SYM\")"
+    },
+    "UNDO_BUFFER_SIZE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNDO_BUFFER_SIZE_SYM\"))",
+      "pattern": "p.Kind(\"UNDO_BUFFER_SIZE_SYM\")"
+    },
+    "UNICODE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNICODE_SYM\"))",
+      "pattern": "p.Kind(\"UNICODE_SYM\")"
+    },
+    "UNINSTALL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNINSTALL_SYM\"))",
+      "pattern": "p.Kind(\"UNINSTALL_SYM\")"
+    },
+    "UNION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNION_SYM\"))",
+      "pattern": "p.Kind(\"UNION_SYM\")"
+    },
+    "UNIQUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNIQUE_SYM\"))",
+      "pattern": "p.Kind(\"UNIQUE_SYM\")"
+    },
+    "UNKNOWN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNKNOWN_SYM\"))",
+      "pattern": "p.Kind(\"UNKNOWN_SYM\")"
+    },
+    "UNREGISTER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNREGISTER_SYM\"))",
+      "pattern": "p.Kind(\"UNREGISTER_SYM\")"
+    },
+    "UNSIGNED_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNSIGNED_SYM\"))",
+      "pattern": "p.Kind(\"UNSIGNED_SYM\")"
+    },
+    "UNTIL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNTIL_SYM\"))",
+      "pattern": "p.Kind(\"UNTIL_SYM\")"
+    },
+    "UPDATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UPDATE_SYM\"))",
+      "pattern": "p.Kind(\"UPDATE_SYM\")"
+    },
+    "UPGRADE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UPGRADE_SYM\"))",
+      "pattern": "p.Kind(\"UPGRADE_SYM\")"
+    },
+    "URL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"URL_SYM\"))",
+      "pattern": "p.Kind(\"URL_SYM\")"
+    },
+    "USER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"USER\"))",
+      "pattern": "p.Kind(\"USER\")"
+    },
+    "USE_FRM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"USE_FRM\"))",
+      "pattern": "p.Kind(\"USE_FRM\")"
+    },
+    "USE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"USE_SYM\"))",
+      "pattern": "p.Kind(\"USE_SYM\")"
+    },
+    "USING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"USING\"))",
+      "pattern": "p.Kind(\"USING\")"
+    },
+    "UTC_DATE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UTC_DATE_SYM\"))",
+      "pattern": "p.Kind(\"UTC_DATE_SYM\")"
+    },
+    "UTC_TIMESTAMP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UTC_TIMESTAMP_SYM\"))",
+      "pattern": "p.Kind(\"UTC_TIMESTAMP_SYM\")"
+    },
+    "UTC_TIME_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UTC_TIME_SYM\"))",
+      "pattern": "p.Kind(\"UTC_TIME_SYM\")"
+    },
+    "VALIDATION_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALIDATION_SYM\"))",
+      "pattern": "p.Kind(\"VALIDATION_SYM\")"
+    },
+    "VALUES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALUES\"))",
+      "pattern": "p.Kind(\"VALUES\")"
+    },
+    "VALUE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALUE_SYM\"))",
+      "pattern": "p.Kind(\"VALUE_SYM\")"
+    },
+    "VARBINARY_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARBINARY_SYM\"))",
+      "pattern": "p.Kind(\"VARBINARY_SYM\")"
+    },
+    "VARCHAR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARCHAR_SYM\"))",
+      "pattern": "p.Kind(\"VARCHAR_SYM\")"
+    },
+    "VARIABLES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARIABLES\"))",
+      "pattern": "p.Kind(\"VARIABLES\")"
+    },
+    "VARIANCE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARIANCE_SYM\"))",
+      "pattern": "p.Kind(\"VARIANCE_SYM\")"
+    },
+    "VARYING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARYING\"))",
+      "pattern": "p.Kind(\"VARYING\")"
+    },
+    "VAR_SAMP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VAR_SAMP_SYM\"))",
+      "pattern": "p.Kind(\"VAR_SAMP_SYM\")"
+    },
+    "VCPU_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VCPU_SYM\"))",
+      "pattern": "p.Kind(\"VCPU_SYM\")"
+    },
+    "VIEW_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VIEW_SYM\"))",
+      "pattern": "p.Kind(\"VIEW_SYM\")"
+    },
+    "VIRTUAL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VIRTUAL_SYM\"))",
+      "pattern": "p.Kind(\"VIRTUAL_SYM\")"
+    },
+    "VISIBLE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VISIBLE_SYM\"))",
+      "pattern": "p.Kind(\"VISIBLE_SYM\")"
+    },
+    "WAIT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WAIT_SYM\"))",
+      "pattern": "p.Kind(\"WAIT_SYM\")"
+    },
+    "WARNINGS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WARNINGS\"))",
+      "pattern": "p.Kind(\"WARNINGS\")"
+    },
+    "WEEK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WEEK_SYM\"))",
+      "pattern": "p.Kind(\"WEEK_SYM\")"
+    },
+    "WEIGHT_STRING_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WEIGHT_STRING_SYM\"))",
+      "pattern": "p.Kind(\"WEIGHT_STRING_SYM\")"
+    },
+    "WHEN_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WHEN_SYM\"))",
+      "pattern": "p.Kind(\"WHEN_SYM\")"
+    },
+    "WHERE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WHERE\"))",
+      "pattern": "p.Kind(\"WHERE\")"
+    },
+    "WINDOW_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WINDOW_SYM\"))",
+      "pattern": "p.Kind(\"WINDOW_SYM\")"
+    },
+    "WITH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITH\"))",
+      "pattern": "p.Kind(\"WITH\")"
+    },
+    "WITHOUT_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITHOUT_SYM\"))",
+      "pattern": "p.Kind(\"WITHOUT_SYM\")"
+    },
+    "WITH_ROLLUP_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITH_ROLLUP_SYM\"))",
+      "pattern": "p.Kind(\"WITH_ROLLUP_SYM\")"
+    },
+    "WORK_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WORK_SYM\"))",
+      "pattern": "p.Kind(\"WORK_SYM\")"
+    },
+    "WRAPPER_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WRAPPER_SYM\"))",
+      "pattern": "p.Kind(\"WRAPPER_SYM\")"
+    },
+    "X509_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"X509_SYM\"))",
+      "pattern": "p.Kind(\"X509_SYM\")"
+    },
+    "XA_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XA_SYM\"))",
+      "pattern": "p.Kind(\"XA_SYM\")"
+    },
+    "XID_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XID_SYM\"))",
+      "pattern": "p.Kind(\"XID_SYM\")"
+    },
+    "XML_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XML_SYM\"))",
+      "pattern": "p.Kind(\"XML_SYM\")"
+    },
+    "XOR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XOR\"))",
+      "pattern": "p.Kind(\"XOR\")"
+    },
+    "YEAR_MONTH_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"YEAR_MONTH_SYM\"))",
+      "pattern": "p.Kind(\"YEAR_MONTH_SYM\")"
+    },
+    "YEAR_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"YEAR_SYM\"))",
+      "pattern": "p.Kind(\"YEAR_SYM\")"
+    },
+    "ZEROFILL_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ZEROFILL_SYM\"))",
+      "pattern": "p.Kind(\"ZEROFILL_SYM\")"
+    },
+    "ZONE_SYM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ZONE_SYM\"))",
+      "pattern": "p.Kind(\"ZONE_SYM\")"
+    }
+  },
+  "defaultRules": {}
+}

@@ -1,0 +1,898 @@
+{
+  "prefix": "prosa",
+  "operands": {
+    "NameTok": {
+      "kind": "token",
+      "rule": "Token(NameToken)"
+    },
+    "QuotedNameTok": {
+      "kind": "token",
+      "rule": "Token(QuotedNameToken)"
+    },
+    "StringTok": {
+      "kind": "token",
+      "rule": "Token(StringToken)"
+    },
+    "NumberTok": {
+      "kind": "token",
+      "rule": "Token(NumberToken)"
+    },
+    "DistinctTok": {
+      "kind": "token",
+      "rule": "Token(Keyword(\"DISTINCT\"))"
+    },
+    "LParenTok": {
+      "kind": "token",
+      "rule": "Token(Symbol(\"(\"))"
+    },
+    "RParenTok": {
+      "kind": "token",
+      "rule": "Token(Symbol(\")\"))"
+    },
+    "WithKw": {
+      "kind": "token",
+      "rule": "p.Drop(contextualKeyword(\"WITH\"))"
+    },
+    "IsKw": {
+      "kind": "token",
+      "rule": "contextualKeyword(\"IS\")"
+    },
+    "NotKw": {
+      "kind": "token",
+      "rule": "contextualKeyword(\"NOT\")"
+    },
+    "NullKw": {
+      "kind": "token",
+      "rule": "contextualKeyword(\"NULL\")"
+    },
+    "AllKw": {
+      "kind": "token",
+      "rule": "contextualKeyword(\"ALL\")"
+    },
+    "NameRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"name\")"
+    },
+    "IdentifierRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"identifier\")"
+    },
+    "ExpressionRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"expression\")"
+    },
+    "ArithmeticRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"arithmetic\")"
+    },
+    "ModifiersRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"modifiers\")"
+    },
+    "ProjectionRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"projection\")"
+    },
+    "ProjectionOnlyRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"projection-only\")"
+    },
+    "TableRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"table\")"
+    },
+    "ComparisonRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"comparison\")"
+    },
+    "WhereRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"where\")"
+    },
+    "OrderRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"order\")"
+    },
+    "SuffixRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"suffix\")"
+    },
+    "NestedSuffixRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"nested-suffix\")"
+    },
+    "NestedSelectRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"nested-select\")"
+    },
+    "SetGroupQueryRef": {
+      "kind": "node",
+      "rule": "p.Ref(\"set-group-query\")"
+    },
+    "Joins": {
+      "kind": "node",
+      "rule": "p.Many(p.Ref(\"join\"))"
+    },
+    "NameListOp": {
+      "kind": "node",
+      "rule": "prosaNameList()"
+    },
+    "CTEListOp": {
+      "kind": "node",
+      "rule": "prosaCTEList()"
+    },
+    "ProjectionListOp": {
+      "kind": "node",
+      "rule": "prosaProjectionList()"
+    },
+    "ProjectionOnlyListOp": {
+      "kind": "node",
+      "rule": "prosaProjectionOnlyList()"
+    },
+    "OrderListOp": {
+      "kind": "node",
+      "rule": "prosaOrderList()"
+    },
+    "NotLParen": {
+      "kind": "node",
+      "rule": "p.Not(p.Kind(Symbol(\"(\")))"
+    },
+    "AtSelect": {
+      "kind": "node",
+      "rule": "p.At(p.Kind(Keyword(\"SELECT\")))"
+    },
+    "AtRParen": {
+      "kind": "node",
+      "rule": "p.At(p.Kind(Symbol(\")\")))"
+    },
+    "ProjValue": {
+      "kind": "node",
+      "rule": "projValue"
+    },
+    "SelectValue": {
+      "kind": "node",
+      "rule": "selectValue"
+    },
+    "RightValue": {
+      "kind": "node",
+      "rule": "rightValue"
+    },
+    "FromRule": {
+      "kind": "node",
+      "rule": "fromRule"
+    },
+    "EndRule": {
+      "kind": "node",
+      "rule": "endRule"
+    }
+  },
+  "literals": {
+    "SELECT": "kw(\"SELECT\")",
+    "FROM": "kw(\"FROM\")",
+    "WHERE": "kw(\"WHERE\")",
+    "ORDER": "kw(\"ORDER\")",
+    "BY": "kw(\"BY\")",
+    "AS": "kw(\"AS\")",
+    "DISTINCT": "kw(\"DISTINCT\")",
+    "INNER": "kw(\"INNER\")",
+    "JOIN": "kw(\"JOIN\")",
+    "ON": "kw(\"ON\")",
+    "ASC": "Token(Keyword(\"ASC\"))",
+    "DESC": "Token(Keyword(\"DESC\"))",
+    ".": "sym(\".\")",
+    ",": "sym(\",\")",
+    "(": "sym(\"(\")",
+    ")": "sym(\")\")",
+    "*": "sym(\"*\")",
+    "=": "Token(Symbol(\"=\"))",
+    "<>": "Token(Symbol(\"<>\"))",
+    "!=": "Token(Symbol(\"!=\"))",
+    "<=": "Token(Symbol(\"<=\"))",
+    ">=": "Token(Symbol(\">=\"))",
+    "<": "Token(Symbol(\"<\"))",
+    ">": "Token(Symbol(\">\"))"
+  },
+  "rules": {
+    "Core": {},
+    "Name": {
+      "slot": "string(NameKind)",
+      "kind": "NameKind"
+    },
+    "Identifier": {
+      "slot": "string(IdentifierKind)",
+      "kind": "IdentifierKind"
+    },
+    "StringLiteral": {
+      "slot": "string(StringKind)",
+      "kind": "StringKind",
+      "exactToken": "StringTok"
+    },
+    "NumberLiteral": {
+      "slot": "string(NumberKind)",
+      "kind": "NumberKind",
+      "exactToken": "NumberTok"
+    },
+    "Operand": {},
+    "Distinct": {
+      "slot": "string(DistinctKind)",
+      "kind": "DistinctKind"
+    },
+    "Modifiers": {},
+    "Star": {
+      "slot": "string(StarKind)",
+      "kind": "StarKind"
+    },
+    "ProjectionOnly": {
+      "slot": "string(ProjectionKind)",
+      "kind": "ProjectionKind",
+      "parameters": [
+        {
+          "name": "projValue",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()"
+      ],
+      "fields": {
+        "expression": {
+          "operand": "ProjValue",
+          "shape": "required"
+        },
+        "alias": {
+          "operand": "NameRef",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "ProjValue",
+        "NameRef"
+      ]
+    },
+    "Projection": {
+      "slot": "string(ProjectionKind)",
+      "kind": "ProjectionKind",
+      "parameters": [
+        {
+          "name": "projValue",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()"
+      ],
+      "fields": {
+        "expression": {
+          "shape": "required"
+        },
+        "alias": {
+          "operand": "NameRef",
+          "shape": "optional"
+        }
+      },
+      "fieldOperands": {
+        "expression": [
+          "Star",
+          "ProjValue"
+        ]
+      },
+      "requireDirectCaptures": [
+        "Star",
+        "ProjValue",
+        "NameRef"
+      ]
+    },
+    "Table": {
+      "slot": "string(TableKind)",
+      "kind": "TableKind",
+      "fields": {
+        "name": {
+          "operand": "IdentifierRef",
+          "shape": "required"
+        },
+        "alias": {
+          "operand": "NameRef",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "IdentifierRef",
+        "NameRef"
+      ]
+    },
+    "ComparisonOp": {
+      "slot": "string(OperatorKind)",
+      "kind": "OperatorKind"
+    },
+    "Comparison": {
+      "slot": "string(ComparisonKind)",
+      "kind": "ComparisonKind",
+      "parameters": [
+        {
+          "name": "selectValue",
+          "type": "p.Rule"
+        },
+        {
+          "name": "rightValue",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()",
+        "p.Seq()"
+      ],
+      "fields": {
+        "left": {
+          "operand": "SelectValue",
+          "shape": "required"
+        },
+        "operator": {
+          "operand": "ComparisonOp",
+          "shape": "required"
+        },
+        "right": {
+          "operand": "RightValue",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "SelectValue",
+        "ComparisonOp",
+        "RightValue"
+      ]
+    },
+    "Join": {
+      "slot": "string(JoinKind)",
+      "kind": "JoinKind",
+      "fields": {
+        "table": {
+          "operand": "TableRef",
+          "shape": "required"
+        },
+        "condition": {
+          "operand": "ComparisonRef",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "TableRef",
+        "ComparisonRef"
+      ]
+    },
+    "Direction": {
+      "slot": "string(DirectionKind)",
+      "kind": "DirectionKind"
+    },
+    "Order": {
+      "slot": "string(OrderKind)",
+      "kind": "OrderKind",
+      "fields": {
+        "expression": {
+          "operand": "ExpressionRef",
+          "shape": "required"
+        },
+        "direction": {
+          "operand": "Direction",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "ExpressionRef",
+        "Direction"
+      ]
+    },
+    "Group": {
+      "slot": "string(GroupKind)",
+      "kind": "GroupKind",
+      "parameters": [
+        {
+          "name": "selectValue",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()"
+      ],
+      "fields": {
+        "expression": {
+          "operand": "SelectValue",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "SelectValue"
+      ]
+    },
+    "ScalarSubquery": {
+      "slot": "string(ScalarSubqueryKind)",
+      "kind": "ScalarSubqueryKind",
+      "fields": {
+        "query": {
+          "operand": "NestedSelectRef",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "NestedSelectRef"
+      ]
+    },
+    "DerivedTable": {
+      "slot": "string(DerivedTableKind)",
+      "kind": "DerivedTableKind",
+      "fields": {
+        "query": {
+          "operand": "NestedSelectRef",
+          "shape": "required"
+        },
+        "alias": {
+          "operand": "NameRef",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "NestedSelectRef",
+        "NameRef"
+      ]
+    },
+    "NameList": {},
+    "CTEList": {},
+    "ProjectionList": {},
+    "ProjectionOnlyList": {},
+    "OrderList": {},
+    "CTE": {
+      "slot": "string(CTEKind)",
+      "kind": "CTEKind",
+      "fields": {
+        "name": {
+          "operand": "NameRef",
+          "shape": "required"
+        },
+        "columns": {
+          "operand": "NameListOp",
+          "shape": "optional"
+        },
+        "query": {
+          "operand": "NestedSelectRef",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "NameRef",
+        "NameListOp",
+        "NestedSelectRef"
+      ]
+    },
+    "WithClause": {
+      "slot": "string(WithClauseKind)",
+      "kind": "WithClauseKind",
+      "fields": {
+        "entries": {
+          "operand": "CTEListOp",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "CTEListOp"
+      ]
+    },
+    "PredicateGroup": {
+      "slot": "string(PredicateGroupKind)",
+      "kind": "PredicateGroupKind",
+      "fields": {
+        "predicate": {
+          "operand": "WhereRef",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "WhereRef"
+      ]
+    },
+    "IsOp": {
+      "slot": "string(OperatorKind)",
+      "kind": "OperatorKind",
+      "exactToken": "IsKw"
+    },
+    "NotOp": {
+      "slot": "string(OperatorKind)",
+      "kind": "OperatorKind",
+      "exactToken": "NotKw"
+    },
+    "NullOp": {
+      "slot": "string(OperatorKind)",
+      "kind": "OperatorKind",
+      "exactToken": "NullKw"
+    },
+    "NullTest": {
+      "slot": "string(NullTestKind)",
+      "kind": "NullTestKind",
+      "fields": {
+        "operand": {
+          "operand": "ArithmeticRef",
+          "shape": "required"
+        },
+        "operator": {
+          "operand": "IsOp",
+          "shape": "required"
+        },
+        "not": {
+          "operand": "NotOp",
+          "shape": "optional"
+        },
+        "null": {
+          "operand": "NullOp",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "ArithmeticRef",
+        "IsOp",
+        "NotOp",
+        "NullOp"
+      ]
+    },
+    "ParenthesizedNullTest": {
+      "slot": "string(NullTestKind)",
+      "kind": "NullTestKind",
+      "fields": {
+        "operand": {
+          "operand": "ArithmeticRef",
+          "shape": "required"
+        },
+        "operator": {
+          "operand": "IsOp",
+          "shape": "required"
+        },
+        "not": {
+          "operand": "NotOp",
+          "shape": "optional"
+        },
+        "null": {
+          "operand": "NullOp",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "ArithmeticRef",
+        "IsOp",
+        "NotOp",
+        "NullOp"
+      ]
+    },
+    "SetModifier": {
+      "slot": "string(SetModifierKind)",
+      "kind": "SetModifierKind"
+    },
+    "SetOpenDelimiter": {
+      "slot": "string(SetDelimiterKind)",
+      "kind": "SetDelimiterKind",
+      "exactToken": "LParenTok"
+    },
+    "SetCloseDelimiter": {
+      "slot": "string(SetDelimiterKind)",
+      "kind": "SetDelimiterKind",
+      "exactToken": "RParenTok"
+    },
+    "SetGroup": {
+      "slot": "string(SetGroupKind)",
+      "kind": "SetGroupKind",
+      "fields": {
+        "open": {
+          "operand": "SetOpenDelimiter",
+          "shape": "required"
+        },
+        "query": {
+          "operand": "SetGroupQueryRef",
+          "shape": "required"
+        },
+        "close": {
+          "operand": "SetCloseDelimiter",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "SetOpenDelimiter",
+        "SetGroupQueryRef",
+        "SetCloseDelimiter"
+      ]
+    },
+    "SelectStatement": {
+      "slot": "string(SelectKind)",
+      "kind": "SelectKind",
+      "parameters": [
+        {
+          "name": "fromRule",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()"
+      ],
+      "fields": {
+        "modifiers": {
+          "operand": "ModifiersRef",
+          "shape": "required"
+        },
+        "projections": {
+          "operand": "ProjectionListOp",
+          "shape": "required"
+        },
+        "from": {
+          "operand": "FromRule",
+          "shape": "required"
+        },
+        "joins": {
+          "operand": "Joins",
+          "shape": "required"
+        },
+        "where": {
+          "operand": "WhereRef",
+          "shape": "optional"
+        },
+        "order": {
+          "operand": "OrderListOp",
+          "shape": "optional"
+        },
+        "suffix": {
+          "operand": "SuffixRef",
+          "shape": "required"
+        }
+      },
+      "requireDirectCaptures": [
+        "ModifiersRef",
+        "ProjectionListOp",
+        "FromRule",
+        "Joins",
+        "WhereRef",
+        "OrderListOp",
+        "SuffixRef"
+      ]
+    },
+    "SelectProjectionOnly": {
+      "slot": "string(SelectKind)",
+      "kind": "SelectKind",
+      "choicePolicy": "longest",
+      "parameters": [
+        {
+          "name": "fromRule",
+          "type": "p.Rule"
+        },
+        {
+          "name": "endRule",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()",
+        "p.Seq()"
+      ],
+      "fields": {
+        "modifiers": {
+          "operand": "ModifiersRef",
+          "shape": "optional"
+        },
+        "projections": {
+          "shape": "required"
+        },
+        "from": {
+          "operand": "FromRule",
+          "shape": "optional"
+        },
+        "joins": {
+          "operand": "Joins",
+          "shape": "optional"
+        },
+        "where": {
+          "operand": "WhereRef",
+          "shape": "optional"
+        },
+        "order": {
+          "operand": "OrderListOp",
+          "shape": "optional"
+        },
+        "suffix": {
+          "operand": "SuffixRef",
+          "shape": "optional"
+        }
+      },
+      "fieldOperands": {
+        "projections": [
+          "ProjectionListOp",
+          "ProjectionOnlyListOp"
+        ]
+      },
+      "requireDirectCaptures": [
+        "ModifiersRef",
+        "ProjectionListOp",
+        "ProjectionOnlyListOp",
+        "FromRule",
+        "Joins",
+        "WhereRef",
+        "OrderListOp",
+        "SuffixRef"
+      ]
+    },
+    "SelectWithCTE": {
+      "slot": "string(SelectKind)",
+      "kind": "SelectKind",
+      "choicePolicy": "longest",
+      "parameters": [
+        {
+          "name": "fromRule",
+          "type": "p.Rule"
+        },
+        {
+          "name": "endRule",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()",
+        "p.Seq()"
+      ],
+      "fields": {
+        "with": {
+          "operand": "WithClause",
+          "shape": "optional"
+        },
+        "modifiers": {
+          "operand": "ModifiersRef",
+          "shape": "optional"
+        },
+        "projections": {
+          "shape": "required"
+        },
+        "from": {
+          "operand": "FromRule",
+          "shape": "optional"
+        },
+        "joins": {
+          "operand": "Joins",
+          "shape": "optional"
+        },
+        "where": {
+          "operand": "WhereRef",
+          "shape": "optional"
+        },
+        "order": {
+          "operand": "OrderListOp",
+          "shape": "optional"
+        },
+        "suffix": {
+          "operand": "SuffixRef",
+          "shape": "optional"
+        }
+      },
+      "fieldOperands": {
+        "projections": [
+          "ProjectionListOp",
+          "ProjectionOnlyListOp"
+        ]
+      },
+      "requireDirectCaptures": [
+        "WithClause",
+        "ModifiersRef",
+        "ProjectionListOp",
+        "ProjectionOnlyListOp",
+        "FromRule",
+        "Joins",
+        "WhereRef",
+        "OrderListOp",
+        "SuffixRef"
+      ]
+    },
+    "SelectNested": {
+      "slot": "string(SelectKind)",
+      "kind": "SelectKind",
+      "choicePolicy": "longest",
+      "parameters": [
+        {
+          "name": "fromRule",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()"
+      ],
+      "fields": {
+        "modifiers": {
+          "operand": "ModifiersRef",
+          "shape": "optional"
+        },
+        "projections": {
+          "shape": "required"
+        },
+        "from": {
+          "operand": "FromRule",
+          "shape": "optional"
+        },
+        "joins": {
+          "operand": "Joins",
+          "shape": "optional"
+        },
+        "where": {
+          "operand": "WhereRef",
+          "shape": "optional"
+        },
+        "order": {
+          "operand": "OrderListOp",
+          "shape": "optional"
+        },
+        "suffix": {
+          "operand": "NestedSuffixRef",
+          "shape": "optional"
+        }
+      },
+      "fieldOperands": {
+        "projections": [
+          "ProjectionListOp",
+          "ProjectionOnlyListOp"
+        ]
+      },
+      "requireDirectCaptures": [
+        "ModifiersRef",
+        "ProjectionListOp",
+        "ProjectionOnlyListOp",
+        "FromRule",
+        "Joins",
+        "WhereRef",
+        "OrderListOp",
+        "NestedSuffixRef"
+      ]
+    },
+    "SelectSetOperand": {
+      "slot": "string(SelectKind)",
+      "kind": "SelectKind",
+      "choicePolicy": "longest",
+      "parameters": [
+        {
+          "name": "fromRule",
+          "type": "p.Rule"
+        },
+        {
+          "name": "endRule",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "p.Seq()",
+        "p.Seq()"
+      ],
+      "fields": {
+        "modifiers": {
+          "operand": "ModifiersRef",
+          "shape": "optional"
+        },
+        "projections": {
+          "shape": "required"
+        },
+        "from": {
+          "operand": "FromRule",
+          "shape": "optional"
+        },
+        "joins": {
+          "operand": "Joins",
+          "shape": "optional"
+        },
+        "where": {
+          "operand": "WhereRef",
+          "shape": "optional"
+        }
+      },
+      "fieldOperands": {
+        "projections": [
+          "ProjectionListOp",
+          "ProjectionOnlyListOp"
+        ]
+      },
+      "requireDirectCaptures": [
+        "ModifiersRef",
+        "ProjectionListOp",
+        "ProjectionOnlyListOp",
+        "FromRule",
+        "Joins",
+        "WhereRef"
+      ]
+    }
+  }
+}

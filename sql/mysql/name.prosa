@@ -1,0 +1,4 @@
+language MySQLName
+
+node QuotedName = BacktickName
+root Name = InheritedName | QuotedName

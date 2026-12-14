@@ -1,0 +1,59 @@
+{
+  "prefix": "prosa",
+  "imports": {
+    "sql": "github.com/xiam/leafkit-parsers/sql"
+  },
+  "operands": {
+    "InheritedJoin": {
+      "kind": "node",
+      "rule": "inherited"
+    },
+    "StraightJoinKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(StraightJoinToken)"
+    },
+    "OnKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(sql.Keyword(\"ON\"))"
+    },
+    "Table": {
+      "kind": "node",
+      "rule": "p.Ref(\"table\")"
+    },
+    "Comparison": {
+      "kind": "node",
+      "rule": "p.Ref(\"comparison\")"
+    }
+  },
+  "rules": {
+    "Join": {
+      "parameters": [
+        {
+          "name": "inherited",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "inherited"
+      ]
+    },
+    "StraightJoin": {
+      "slot": "\"straight-join\"",
+      "kind": "StraightJoinKind",
+      "fields": {
+        "table": {
+          "operand": "Table",
+          "shape": "required"
+        },
+        "condition": {
+          "operand": "Comparison",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "Table",
+        "Comparison"
+      ]
+    }
+  }
+}

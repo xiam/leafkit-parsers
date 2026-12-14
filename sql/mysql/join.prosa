@@ -1,0 +1,4 @@
+language MySQLJoin
+
+node StraightJoin = StraightJoinKeyword Table->table (OnKeyword Comparison->condition)?
+root Join = StraightJoin | InheritedJoin

@@ -1,0 +1,96 @@
+// Static ByteScan character classes and lexical rules shared by package python
+// and package python/prosaproof.
+// Generated with `prosa generate-go -lexical-only` so
+// python/internal/pylex/rules_gen.go contains pure ByteScan matchers covering
+// static Python 3.14 lexical rules including Unicode identifier classes.
+
+// Base character classes
+class AnyRune = ^"\x00" | "\x00"
+class HSpace = " " | "\t" | "\x0c"
+class LineEnd = "\r" | "\n"
+class NonNewline = ^(@LineEnd)
+
+// Unicode identifier character classes (Python 3 XID_Start / XID_Continue)
+class IdentStart = "_" | "A"-"Z" | "a"-"z" | \p{L} | \p{Nl} | \p{Other_ID_Start}
+class IdentContinue = @IdentStart | "0"-"9" | \p{Nd} | \p{Mn} | \p{Mc} | \p{Pc} | \p{Other_ID_Continue}
+
+// String and bytes body character classes
+class SingleSQBodyChar = ^("'" | "\\" | @LineEnd)
+class SingleDQBodyChar = ^("\"" | "\\" | @LineEnd)
+class TripleSQBodyChar = ^("'" | "\\")
+class TripleDQBodyChar = ^("\"" | "\\")
+
+// Numeric character classes
+class DecDigit = "0"-"9"
+class BinDigit = "0" | "1"
+class OctDigit = "0"-"7"
+class HexDigit = "0"-"9" | "a"-"f" | "A"-"F"
+class DecPart = @DecDigit | "_"
+class BinPart = @BinDigit | "_"
+class OctPart = @OctDigit | "_"
+class HexPart = @HexDigit | "_"
+
+// PEP 263 coding-cookie character classes
+class CodingBlank = " " | "\t"
+class CodingNameChar = "A"-"Z" | "a"-"z" | "0"-"9" | "-" | "_" | "."
+class NonCodingStart = ^"c"
+
+// Shared lexical tokens
+token Space = HSpace+
+token Newline = "\r\n" | "\n" | "\r"
+token Backslash = "\\"
+token Comment = "#" NonNewline*
+token Identifier = IdentStart IdentContinue*
+
+// PEP 263 coding cookie (scanned over eligible comment bytes)
+pattern CodingPrefix = "coding" (":" | "=") CodingBlank*
+token CodingCookie = CodingPrefix CodingNameChar+
+token CodingSkip = NonCodingStart+
+
+// String and bytes prefixes (Python 3.14, case-insensitive)
+pattern StrPrefix = "r" | "R" | "u" | "U"
+pattern BytesPrefix = "b" | "B" | "br" | "bR" | "Br" | "BR" | "rb" | "rB" | "Rb" | "RB"
+pattern InterpPrefix = "f" | "F" | "fr" | "fR" | "Fr" | "FR" | "rf" | "rF" | "Rf" | "RF" | "t" | "T" | "tr" | "tR" | "Tr" | "TR" | "rt" | "rT" | "Rt" | "RT"
+
+// Escaped newline (including CRLF) or any escaped rune inside string/bytes literals
+pattern EscapeSeq = "\\" ("\r\n" | AnyRune)
+
+// Single-quoted literal units
+pattern SingleSQUnit = SingleSQBodyChar | EscapeSeq
+pattern SingleDQUnit = SingleDQBodyChar | EscapeSeq
+
+// Triple-quoted literal bodies (stop at the first unescaped closing triple quote)
+pattern TripleSQUnit = TripleSQBodyChar | EscapeSeq
+pattern TripleDQUnit = TripleDQBodyChar | EscapeSeq
+pattern TripleSQBody = (TripleSQUnit | "'" TripleSQUnit | "''" TripleSQUnit)*
+pattern TripleDQBody = (TripleDQUnit | "\"" TripleDQUnit | "\"\"" TripleDQUnit)*
+
+// Non-interpolated string literals (terminated and unterminated)
+token StringSQ = StrPrefix? ("'''" TripleSQBody "'''" | "'" SingleSQUnit* "'")
+token StringDQ = StrPrefix? ("\"\"\"" TripleDQBody "\"\"\"" | "\"" SingleDQUnit* "\"")
+token UnterminatedStringSQ = StrPrefix? ("'''" TripleSQBody ("''" | "'")? "\\"? | "'" SingleSQUnit* "\\"?)
+token UnterminatedStringDQ = StrPrefix? ("\"\"\"" TripleDQBody ("\"\"" | "\"")? "\\"? | "\"" SingleDQUnit* "\\"?)
+
+// Non-interpolated bytes literals (terminated and unterminated)
+token BytesSQ = BytesPrefix ("'''" TripleSQBody "'''" | "'" SingleSQUnit* "'")
+token BytesDQ = BytesPrefix ("\"\"\"" TripleDQBody "\"\"\"" | "\"" SingleDQUnit* "\"")
+token UnterminatedBytesSQ = BytesPrefix ("'''" TripleSQBody ("''" | "'")? "\\"? | "'" SingleSQUnit* "\\"?)
+token UnterminatedBytesDQ = BytesPrefix ("\"\"\"" TripleDQBody ("\"\"" | "\"")? "\\"? | "\"" SingleDQUnit* "\\"?)
+
+// Interpolated string and template openers (unsupported; triggers opaque mode)
+token InterpOpener = InterpPrefix ("'''" | "\"\"\"" | "'" | "\"")
+
+// Numeric literals (valid and malformed shapes; semantic checks run in host)
+pattern BinNumber = "0" ("b" | "B") BinPart*
+pattern OctNumber = "0" ("o" | "O") OctPart*
+pattern HexNumber = "0" ("x" | "X") HexPart*
+pattern DecDigits = DecDigit DecPart*
+pattern Exponent = ("e" | "E") ("+" | "-")? DecPart*
+pattern DecNumber = (DecDigits ("." DecDigits?)? | "." DecDigits) Exponent? ("j" | "J")?
+token Number = BinNumber | OctNumber | HexNumber | DecNumber
+
+// Delimiters and operators (longest spelling selected by maximal munch)
+token OpenDelim = "(" | "[" | "{"
+token CloseDelim = ")" | "]" | "}"
+token Separator = "," | ";" | ":"
+token Operator = "**=" | "//=" | "<<=" | ">>=" | "..." | "**" | "//" | "<<" | ">>" | ":=" | "<=" | ">=" | "==" | "!=" | "+=" | "-=" | "*=" | "/=" | "%=" | "@=" | "&=" | "|=" | "^=" | "->" | "+" | "-" | "*" | "/" | "%" | "@" | "&" | "|" | "^" | "~" | "<" | ">" | "=" | "."
