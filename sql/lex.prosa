@@ -1,0 +1,50 @@
+// Static ByteScan character classes and scanner token rules for package sql.
+// Generated with `prosa generate-go -lexical-only` so sql/lex_gen.go contains
+// pure ByteScan matchers with zero LeafKit imports.
+//
+// Dynamic/stateful host rules remain explicitly bounded in Go:
+// - sql/quote.go: doubled-quote closed/unterminated delimiter state machines.
+// - sql/lexer.go: Unicode-fold keyword-continuation guards
+//   (lex.KeywordsIgnoreCaseWithGuard), intentionally host-owned to preserve
+//   SQL's Unicode simple-fold + continuation-guard keyword semantics rather
+//   than ASCII-only case folding.
+
+// Shared ASCII character classes
+class SpaceChar = " " | "\t" | "\r" | "\n"
+class LineBreak = "\r" | "\n"
+class LineCommentChar = ^@LineBreak
+class BlockCommentNotStar = ^"*"
+class BlockCommentNotStarSlash = ^("*" | "/")
+class ASCIILetter = "a"-"z" | "A"-"Z"
+class ASCIIDigit = "0"-"9"
+class ASCIIIdentifierStart = @ASCIILetter | "_"
+class ASCIIWord = @ASCIIIdentifierStart | @ASCIIDigit
+
+// Comment patterns
+pattern LineComment = "--" LineCommentChar*
+pattern BlockComment = "/*" BlockCommentNotStar* "*"+ (BlockCommentNotStarSlash BlockCommentNotStar* "*"+)* "/"
+
+// Shared static tokens
+token Space = SpaceChar+
+token Comment = LineComment | BlockComment
+token Name = ASCIIIdentifierStart ASCIIWord*
+token Number = ASCIIDigit+ ("." ASCIIDigit+)?
+
+// Arithmetic operator tokens
+token Plus = "+"
+token Minus = "-"
+
+// Core comparison and punctuation symbols
+token LessEqual = "<="
+token GreaterEqual = ">="
+token NotEqualAngle = "<>"
+token NotEqualBang = "!="
+token Equal = "="
+token Less = "<"
+token Greater = ">"
+token Dot = "."
+token Comma = ","
+token Star = "*"
+token Semicolon = ";"
+token LeftParen = "("
+token RightParen = ")"

@@ -1,0 +1,47 @@
+{
+  "prefix": "prosa",
+  "imports": {
+    "sql": "github.com/xiam/leafkit-parsers/sql"
+  },
+  "operands": {
+    "CallName": {
+      "kind": "node",
+      "rule": "functionCallName()"
+    },
+    "Scalar": {
+      "kind": "node",
+      "rule": "p.Ref(\"operand\")"
+    }
+  },
+  "literals": {
+    ")": "sql.Skip(sql.Symbol(\")\"))",
+    ",": "sql.Skip(sql.Symbol(\",\"))"
+  },
+  "rules": {
+    "FunctionCall": {
+      "slot": "\"function-call\"",
+      "kind": "FunctionCallKind",
+      "fields": {
+        "name": {
+          "operand": "CallName",
+          "shape": "required"
+        },
+        "arguments": {
+          "shape": "list"
+        }
+      },
+      "requireDirectCaptures": [
+        "CallName",
+        "FunctionCall",
+        "Scalar"
+      ],
+      "lookahead": 2,
+      "fieldOperands": {
+        "arguments": [
+          "FunctionCall",
+          "Scalar"
+        ]
+      }
+    }
+  }
+}

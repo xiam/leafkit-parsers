@@ -1,0 +1,768 @@
+{
+  "schema": "prosa-pg18-oracle-corpus/v1",
+  "pgVersion": "REL_18_0",
+  "gramYSha256": "7e548b673a1e03eb3a56c5eb9ad92d8e11095fac76e14cb258ca851f58274724",
+  "kwlistHSha256": "fdcdf3694513cba63b4016f63032472b686e381bb35f17c5d645bc2f6f1dac16",
+  "cases": [
+    {
+      "id": "quant-mixed-add-mul-array",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + 2 * ANY (ARRAY[3])",
+      "expected": "accept",
+      "grouping": "Add(1, AnyMul(2, ARRAY[3]))"
+    },
+    {
+      "id": "quant-mixed-add-mul-subselect",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + 2 * ANY (SELECT 3)",
+      "expected": "accept",
+      "grouping": "Add(1, AnyMul(2, SELECT 3))"
+    },
+    {
+      "id": "quant-mixed-mul-exp-array",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 * 2 ^ ANY (ARRAY[3])",
+      "expected": "accept",
+      "grouping": "Mul(1, AnyExp(2, ARRAY[3]))"
+    },
+    {
+      "id": "quant-mixed-paren-control",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT (1 + 2) * ANY (ARRAY[3])",
+      "expected": "accept",
+      "grouping": "AnyMul(Paren(Add(1, 2)), ARRAY[3])"
+    },
+    {
+      "id": "quant-mixed-reentry-exp",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + 2 * ANY (ARRAY[3]) ^ 4",
+      "expected": "accept",
+      "grouping": "Add(1, Exp(AnyMul(2, ARRAY[3]), 4))"
+    },
+    {
+      "id": "quant-mixed-reentry-add",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + 2 * ANY (ARRAY[3]) + 4",
+      "expected": "accept",
+      "grouping": "Add(Add(1, AnyMul(2, ARRAY[3])), 4)"
+    },
+    {
+      "id": "quant-mathop-add-array",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + ANY (ARRAY[2])",
+      "expected": "accept",
+      "grouping": "AnyAdd(1, ARRAY[2])"
+    },
+    {
+      "id": "quant-mathop-mul-subselect",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 * ANY (SELECT 2)",
+      "expected": "accept",
+      "grouping": "AnyMul(1, SELECT 2)"
+    },
+    {
+      "id": "quant-mathop-add-cont-mul",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + ANY (ARRAY[2]) * 3",
+      "expected": "accept",
+      "grouping": "Mul(AnyAdd(1, ARRAY[2]), 3)"
+    },
+    {
+      "id": "quant-qual-op-array-cont",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 OPERATOR(pg_catalog.=) ANY (ARRAY[1]) + 2",
+      "expected": "accept",
+      "grouping": "Add(AnyOp(pg_catalog.=, 1, ARRAY[1]), 2)"
+    },
+    {
+      "id": "quant-qual-op-subselect-cont",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 OPERATOR(pg_catalog.=) ANY (SELECT 1) + 2",
+      "expected": "accept",
+      "grouping": "Add(AnyOp(pg_catalog.=, 1, SELECT 1), 2)"
+    },
+    {
+      "id": "qual-op-eq-control",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 OPERATOR(pg_catalog.=) 2",
+      "expected": "accept",
+      "grouping": "Op(pg_catalog.=, 1, 2)"
+    },
+    {
+      "id": "quant-eq-array-cont",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 = ANY (ARRAY[1]) + 2",
+      "expected": "accept",
+      "grouping": "Add(AnyEqual(1, ARRAY[1]), 2)"
+    },
+    {
+      "id": "quant-eq-subselect-cont",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 = ANY (SELECT 1) + 2",
+      "expected": "accept",
+      "grouping": "Add(AnyEqual(1, SELECT 1), 2)"
+    },
+    {
+      "id": "quant-eq-array-standalone",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 = ANY (ARRAY[1])",
+      "expected": "accept",
+      "grouping": "AnyEqual(1, ARRAY[1])"
+    },
+    {
+      "id": "quant-eq-subselect-standalone",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 = ANY (SELECT 1)",
+      "expected": "accept",
+      "grouping": "AnyEqual(1, SELECT 1)"
+    },
+    {
+      "id": "quant-eq-array-paren-control",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT (1 = ANY (ARRAY[1])) + 2",
+      "expected": "accept",
+      "grouping": "Add(Paren(AnyEqual(1, ARRAY[1])), 2)"
+    },
+    {
+      "id": "quant-eq-subselect-paren-control",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT (1 = ANY (SELECT 1)) + 2",
+      "expected": "accept",
+      "grouping": "Add(Paren(AnyEqual(1, SELECT 1)), 2)"
+    },
+    {
+      "id": "in-cont-between",
+      "category": "closed-in",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IN (2) BETWEEN 0 AND 3",
+      "expected": "accept",
+      "grouping": "Between(In(1, [2]), 0, 3)"
+    },
+    {
+      "id": "not-in-cont-between",
+      "category": "closed-in",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 NOT IN (2) BETWEEN 0 AND 3",
+      "expected": "accept",
+      "grouping": "Between(NotIn(1, [2]), 0, 3)"
+    },
+    {
+      "id": "in-cont-in",
+      "category": "closed-in",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IN (2) IN (3)",
+      "expected": "accept",
+      "grouping": "In(In(1, [2]), [3])"
+    },
+    {
+      "id": "in-cont-add",
+      "category": "closed-in",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IN (2) + 3",
+      "expected": "accept",
+      "grouping": "Add(In(1, [2]), 3)"
+    },
+    {
+      "id": "qual-op-plus-mul",
+      "category": "qual-op",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 OPERATOR(pg_catalog.+) 2 * 3",
+      "expected": "accept",
+      "grouping": "Op(pg_catalog.+, 1, Mul(2, 3))"
+    },
+    {
+      "id": "bexpr-qual-op-between",
+      "category": "restricted-bexpr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 OPERATOR(pg_catalog.+) 1 AND 3",
+      "expected": "accept",
+      "grouping": "Between(1, Op(pg_catalog.+, 0, 1), 3)"
+    },
+    {
+      "id": "bexpr-is-distinct-between",
+      "category": "restricted-bexpr",
+      "root": "SelectStmt",
+      "sql": "SELECT true BETWEEN false IS DISTINCT FROM true AND true",
+      "expected": "accept",
+      "grouping": "Between(true, IsDistinctFrom(false, true), true)"
+    },
+    {
+      "id": "postfix-is-mul-prefix-op-add",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL * @ 2 + 3",
+      "expected": "accept",
+      "grouping": "Mul(NullTest(1), Prefix(@, Add(2, 3)))"
+    },
+    {
+      "id": "postfix-is-mul-add",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL * 2 + 3",
+      "expected": "accept",
+      "grouping": "Add(Mul(NullTest(1), 2), 3)"
+    },
+    {
+      "id": "postfix-is-sub-left-assoc",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL - 2 - 3",
+      "expected": "accept",
+      "grouping": "Sub(Sub(NullTest(1), 2), 3)"
+    },
+    {
+      "id": "postfix-is-at-tz-left-assoc",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL AT TIME ZONE 'a' AT TIME ZONE 'b'",
+      "expected": "accept",
+      "grouping": "TimeZone(TimeZone(NullTest(1), 'a'), 'b')"
+    },
+    {
+      "id": "postfix-is-at-tz-paren-right",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL AT TIME ZONE ('a' AT TIME ZONE 'b')",
+      "expected": "accept",
+      "grouping": "TimeZone(NullTest(1), Paren(TimeZone('a', 'b')))"
+    },
+    {
+      "id": "postfix-is-repeated-add",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL + 2 IS NULL + 3",
+      "expected": "accept",
+      "grouping": "Add(NullTest(Add(NullTest(1), 2)), 3)"
+    },
+    {
+      "id": "postfix-is-add-not",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL + NOT false",
+      "expected": "accept",
+      "grouping": "Add(NullTest(1), Not(false))"
+    },
+    {
+      "id": "postfix-is-repeated-add-not",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL + 2 IS NULL + NOT false",
+      "expected": "accept",
+      "grouping": "Add(NullTest(Add(NullTest(1), 2)), Not(false))"
+    },
+    {
+      "id": "postfix-is-eq-not",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL = NOT false",
+      "expected": "accept",
+      "grouping": "Equal(NullTest(1), Not(false))"
+    },
+    {
+      "id": "eq-before-is-null",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 = 2 IS NULL",
+      "expected": "accept",
+      "grouping": "NullTest(Equal(1, 2))"
+    },
+    {
+      "id": "between-before-is-null",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 AND 2 IS NULL",
+      "expected": "accept",
+      "grouping": "NullTest(Between(1, 0, 2))"
+    },
+    {
+      "id": "add-before-is-null",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + 2 IS NULL",
+      "expected": "accept",
+      "grouping": "NullTest(Add(1, 2))"
+    },
+    {
+      "id": "postfix-is-add",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL + 2",
+      "expected": "accept",
+      "grouping": "Add(NullTest(1), 2)"
+    },
+    {
+      "id": "postfix-is-typecast",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL :: integer",
+      "expected": "accept",
+      "grouping": "TypeCast(NullTest(1), integer)"
+    },
+    {
+      "id": "postfix-is-chained",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL IS NULL",
+      "expected": "accept",
+      "grouping": "NullTest(NullTest(1))"
+    },
+    {
+      "id": "postfix-is-eq-false",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL = false",
+      "expected": "accept",
+      "grouping": "Equal(NullTest(1), false)"
+    },
+    {
+      "id": "postfix-is-not-null-between",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NOT NULL BETWEEN false AND true",
+      "expected": "accept",
+      "grouping": "Between(NullTest(1), false, true)"
+    },
+    {
+      "id": "eq-between-rhs-not",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 = 2 BETWEEN 0 AND NOT false",
+      "expected": "accept",
+      "grouping": "Equal(1, Between(2, 0, Not(false)))"
+    },
+    {
+      "id": "is-distinct-eq-not",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS DISTINCT FROM 2 = NOT false",
+      "expected": "accept",
+      "grouping": "IsDistinctFrom(1, Equal(2, Not(false)))"
+    },
+    {
+      "id": "between-and-false",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 AND 2 AND false",
+      "expected": "accept",
+      "grouping": "And(Between(1, 0, 2), false)"
+    },
+    {
+      "id": "not-between-and-false",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 NOT BETWEEN 0 AND 2 AND false",
+      "expected": "accept",
+      "grouping": "And(NotBetween(1, 0, 2), false)"
+    },
+    {
+      "id": "between-not-and-true",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 AND NOT false AND true",
+      "expected": "accept",
+      "grouping": "And(Between(1, 0, Not(false)), true)"
+    },
+    {
+      "id": "not-between-not-and-true",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 NOT BETWEEN 0 AND NOT false AND true",
+      "expected": "accept",
+      "grouping": "And(NotBetween(1, 0, Not(false)), true)"
+    },
+    {
+      "id": "eq-not-false",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT true = NOT false",
+      "expected": "accept",
+      "grouping": "Equal(true, Not(false))"
+    },
+    {
+      "id": "not-la-column-between",
+      "category": "lookahead-la",
+      "root": "SelectStmt",
+      "sql": "SELECT NOT between FROM t",
+      "expected": "accept",
+      "grouping": "Not(between)"
+    },
+    {
+      "id": "not-la-comment-gap-column-between",
+      "category": "lookahead-la",
+      "root": "SelectStmt",
+      "sql": "SELECT true = NOT /* gap */ between FROM t",
+      "expected": "accept",
+      "grouping": "Equal(true, Not(between))"
+    },
+    {
+      "id": "add-not-and-true",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 + NOT false AND true",
+      "expected": "accept",
+      "grouping": "And(Add(1, Not(false)), true)"
+    },
+    {
+      "id": "like-escape-contextual-not",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 LIKE NOT false ESCAPE '!'",
+      "expected": "accept",
+      "grouping": "LikeEscape(1, Not(false), '!')"
+    },
+    {
+      "id": "postfix-is-like-escape-contextual-not",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS NULL LIKE NOT false ESCAPE '!'",
+      "expected": "accept",
+      "grouping": "LikeEscape(NullTest(1), Not(false), '!')"
+    },
+    {
+      "id": "reject-like-escape-chained-like",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 LIKE NOT false ESCAPE '!' LIKE 'a'",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "paren-not-between-between",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT (NOT 1 BETWEEN 0 AND 2) BETWEEN false AND true",
+      "expected": "accept",
+      "grouping": "Between(Paren(Not(Between(1, 0, 2))), false, true)"
+    },
+    {
+      "id": "paren-between-between",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT (1 BETWEEN 0 AND 2) BETWEEN false AND true",
+      "expected": "accept",
+      "grouping": "Between(Paren(Between(1, 0, 2)), false, true)"
+    },
+    {
+      "id": "bexpr-paren-not-accepted",
+      "category": "restricted-bexpr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN (2 = NOT false) AND 3",
+      "expected": "accept",
+      "grouping": "Between(1, Paren(Equal(2, Not(false))), 3)"
+    },
+    {
+      "id": "reject-chained-cmp-quant",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 = 2 = ANY (ARRAY[true])",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-between-quant-like",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 AND 2 LIKE ANY (ARRAY['a'])",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-like-quant-like",
+      "category": "quantified-expr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 LIKE 'a' LIKE ANY (ARRAY['b'])",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-is-distinct-is-null",
+      "category": "postfix-is",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 IS DISTINCT FROM 2 IS NULL",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-not-between-between",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT NOT 1 BETWEEN 0 AND 2 BETWEEN 0 AND 1",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-not-between-not-between",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT NOT 1 BETWEEN 0 AND 2 NOT BETWEEN 0 AND 1",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-between-in",
+      "category": "closed-in",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 AND 2 IN (3)",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-between-between",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 AND 2 BETWEEN 0 AND 1",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-between-not-between",
+      "category": "contextual-not",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 0 AND 2 NOT BETWEEN 0 AND 1",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-bexpr-unparenthesized-not",
+      "category": "restricted-bexpr",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 BETWEEN 2 = NOT false AND 3",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "update-no-alias",
+      "category": "update-prec",
+      "root": "UpdateStmt",
+      "sql": "UPDATE t SET x = 1",
+      "expected": "accept",
+      "grouping": "Update(table=t, alias=none)"
+    },
+    {
+      "id": "update-no-alias-col-set",
+      "category": "update-prec",
+      "root": "UpdateStmt",
+      "sql": "UPDATE t SET set = 1",
+      "expected": "accept",
+      "grouping": "Update(table=t, alias=none, col=set)"
+    },
+    {
+      "id": "update-explicit-alias-a",
+      "category": "update-prec",
+      "root": "UpdateStmt",
+      "sql": "UPDATE t AS a SET x = 1",
+      "expected": "accept",
+      "grouping": "Update(table=t, alias=a)"
+    },
+    {
+      "id": "update-implicit-alias-a",
+      "category": "update-prec",
+      "root": "UpdateStmt",
+      "sql": "UPDATE t a SET x = 1",
+      "expected": "accept",
+      "grouping": "Update(table=t, alias=a)"
+    },
+    {
+      "id": "update-explicit-alias-set",
+      "category": "update-prec",
+      "root": "UpdateStmt",
+      "sql": "UPDATE t AS set SET x = 1",
+      "expected": "accept",
+      "grouping": "Update(table=t, alias=set)"
+    },
+    {
+      "id": "reject-update-double-set",
+      "category": "update-prec",
+      "root": "UpdateStmt",
+      "sql": "UPDATE t SET SET x = 1",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "join-right-nested",
+      "category": "join",
+      "root": "SelectStmt",
+      "sql": "SELECT * FROM a JOIN b JOIN c ON b.x = c.x ON a.x = b.x",
+      "expected": "accept",
+      "grouping": "Join(a, Join(b, c))"
+    },
+    {
+      "id": "join-left-nested",
+      "category": "join",
+      "root": "SelectStmt",
+      "sql": "SELECT * FROM a JOIN b ON a.x = b.x JOIN c ON b.x = c.x",
+      "expected": "accept",
+      "grouping": "Join(Join(a, b), c)"
+    },
+    {
+      "id": "reject-join-missing-qual",
+      "category": "join",
+      "root": "SelectStmt",
+      "sql": "SELECT * FROM a JOIN b",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "reject-cross-join-extra-qual",
+      "category": "join",
+      "root": "SelectStmt",
+      "sql": "SELECT * FROM a CROSS JOIN b ON a.x = b.x",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "setop-union-intersect-prec",
+      "category": "set-op",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 UNION ALL SELECT 2 INTERSECT SELECT 3",
+      "expected": "accept",
+      "grouping": "UnionAll(SELECT 1, Intersect(SELECT 2, SELECT 3))"
+    },
+    {
+      "id": "setop-union-except-left",
+      "category": "set-op",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 UNION SELECT 2 EXCEPT SELECT 3",
+      "expected": "accept",
+      "grouping": "Except(Union(SELECT 1, SELECT 2), SELECT 3)"
+    },
+    {
+      "id": "setop-paren-override",
+      "category": "set-op",
+      "root": "SelectStmt",
+      "sql": "(SELECT 1 UNION SELECT 2) INTERSECT SELECT 3",
+      "expected": "accept",
+      "grouping": "Intersect(Paren(Union(SELECT 1, SELECT 2)), SELECT 3)"
+    },
+    {
+      "id": "reject-setop-malformed-rhs",
+      "category": "set-op",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 UNION",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    },
+    {
+      "id": "select-cast-order-limit",
+      "category": "dml-ddl-txn",
+      "root": "SelectStmt",
+      "sql": "SELECT 1::integer FROM t ORDER BY 1 NULLS FIRST LIMIT 5",
+      "expected": "accept",
+      "grouping": "SelectStmt"
+    },
+    {
+      "id": "select-utf8-literal",
+      "category": "dml-ddl-txn",
+      "root": "SelectStmt",
+      "sql": "SELECT 'héllo 世界' FROM t",
+      "expected": "accept",
+      "grouping": "SelectStmt"
+    },
+    {
+      "id": "insert-basic",
+      "category": "dml-ddl-txn",
+      "root": "InsertStmt",
+      "sql": "INSERT INTO t (a, b) VALUES (1, 'ok')",
+      "expected": "accept",
+      "grouping": "InsertStmt"
+    },
+    {
+      "id": "delete-basic",
+      "category": "dml-ddl-txn",
+      "root": "DeleteStmt",
+      "sql": "DELETE FROM t WHERE id = 1",
+      "expected": "accept",
+      "grouping": "DeleteStmt"
+    },
+    {
+      "id": "create-table-basic",
+      "category": "dml-ddl-txn",
+      "root": "CreateStmt",
+      "sql": "CREATE TABLE items (id integer NOT NULL, label text, ts timestamp WITH TIME ZONE, ts2 timestamp WITHOUT TIME ZONE)",
+      "expected": "accept",
+      "grouping": "CreateStmt"
+    },
+    {
+      "id": "txn-begin",
+      "category": "dml-ddl-txn",
+      "root": "TransactionStmtLegacy",
+      "sql": "BEGIN",
+      "expected": "accept",
+      "grouping": "TransactionStmtLegacy"
+    },
+    {
+      "id": "txn-commit",
+      "category": "dml-ddl-txn",
+      "root": "TransactionStmt",
+      "sql": "COMMIT",
+      "expected": "accept",
+      "grouping": "TransactionStmt"
+    },
+    {
+      "id": "txn-rollback",
+      "category": "dml-ddl-txn",
+      "root": "TransactionStmt",
+      "sql": "ROLLBACK",
+      "expected": "accept",
+      "grouping": "TransactionStmt"
+    },
+    {
+      "id": "out-of-slice-cte",
+      "category": "out-of-slice",
+      "root": "SelectStmt",
+      "sql": "WITH c AS (SELECT 1) SELECT * FROM c",
+      "expected": "out-of-slice",
+      "grouping": "excluded: with_clause"
+    },
+    {
+      "id": "out-of-slice-on-conflict",
+      "category": "out-of-slice",
+      "root": "InsertStmt",
+      "sql": "INSERT INTO t VALUES (1) ON CONFLICT DO NOTHING",
+      "expected": "out-of-slice",
+      "grouping": "excluded: opt_on_conflict"
+    },
+    {
+      "id": "out-of-slice-returning",
+      "category": "out-of-slice",
+      "root": "InsertStmt",
+      "sql": "INSERT INTO t VALUES (1) RETURNING id",
+      "expected": "out-of-slice",
+      "grouping": "excluded: returning_clause"
+    },
+    {
+      "id": "action-only-overlaps-arity",
+      "category": "action-only",
+      "root": "SelectStmt",
+      "sql": "SELECT (1, 2, 3) OVERLAPS (4, 5)",
+      "expected": "action-only",
+      "grouping": "grammar-accepted / C-action-rejected (OVERLAPS arity)"
+    },
+    {
+      "id": "reject-trailing-garbage",
+      "category": "dml-ddl-txn",
+      "root": "SelectStmt",
+      "sql": "SELECT 1 FROM t ???",
+      "expected": "reject",
+      "grouping": "SQLSTATE 42601"
+    }
+  ]
+}

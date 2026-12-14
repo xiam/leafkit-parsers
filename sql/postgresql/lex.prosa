@@ -1,0 +1,21 @@
+// Static ByteScan character classes and scanner token rules for package
+// postgresql. Generated with `prosa generate-go -lexical-only` so
+// sql/postgresql/lex_gen.go contains pure ByteScan matchers with zero
+// LeafKit imports.
+//
+// Dynamic/stateful host rules remain explicitly bounded in
+// sql/postgresql/lexer.go:
+// - dollarString: dynamic $tag$...$tag$ delimiter matching.
+// - lex.KeywordsIgnoreCaseWithGuard: Unicode-fold keyword-continuation guards
+//   using ProsaDollarWord(), intentionally host-owned to preserve SQL's
+//   Unicode simple-fold + PostgreSQL '$'-extended continuation-guard semantics.
+
+// PostgreSQL bare identifier character classes (dollars allowed after start)
+class ASCIILetter = "a"-"z" | "A"-"Z"
+class ASCIIDigit = "0"-"9"
+class ASCIIIdentifierStart = @ASCIILetter | "_"
+class ASCIIWord = @ASCIIIdentifierStart | @ASCIIDigit
+class DollarWord = @ASCIIWord | "$"
+
+// Static PostgreSQL identifier token containing at least one dollar sign
+token DollarName = ASCIIIdentifierStart ASCIIWord* "$" DollarWord*

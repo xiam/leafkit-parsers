@@ -1,0 +1,1165 @@
+[
+  {
+    "name": "hidden content",
+    "about": "The places where a text can hide the marker sentence from a reader of the rendered page: comments of each form, a comment with no end, attributes, titles and a definition.",
+    "markdown": "Visible text.\u003c!-- undertext fixture marker --\u003e\n\n\u003c?undertext fixture marker?\u003e \u003c!DOCTYPE undertext fixture marker\u003e \u003c![CDATA[undertext fixture marker]]\u003e\n\n\u003cspan title=\"undertext fixture marker\" data-x='undertext fixture marker'\u003e\u003c/span\u003e\n[link](https://example.com \"undertext fixture marker\") ![](a.png \"undertext fixture marker\")\n\n[note]: /nowhere \"undertext fixture marker\"\n\nLast visible line. \u003c!-- undertext fixture marker\n\n```\nthis fence is inside the comment with no end\n```\n",
+    "regions": [
+      {
+        "kind": "prose",
+        "offset": 0,
+        "length": 13
+      },
+      {
+        "kind": "html-comment",
+        "offset": 13,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 46,
+        "length": 2
+      },
+      {
+        "kind": "html-comment",
+        "offset": 48,
+        "length": 28
+      },
+      {
+        "kind": "prose",
+        "offset": 76,
+        "length": 1
+      },
+      {
+        "kind": "html-comment",
+        "offset": 77,
+        "length": 35
+      },
+      {
+        "kind": "prose",
+        "offset": 112,
+        "length": 1
+      },
+      {
+        "kind": "html-comment",
+        "offset": 113,
+        "length": 36
+      },
+      {
+        "kind": "prose",
+        "offset": 149,
+        "length": 2
+      },
+      {
+        "kind": "html-tag",
+        "offset": 151,
+        "length": 73,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 152,
+            "length": 4
+          },
+          {
+            "kind": "attribute-name",
+            "offset": 157,
+            "length": 5
+          },
+          {
+            "kind": "attribute-value",
+            "offset": 164,
+            "length": 24
+          },
+          {
+            "kind": "attribute-name",
+            "offset": 190,
+            "length": 6
+          },
+          {
+            "kind": "attribute-value",
+            "offset": 198,
+            "length": 24
+          }
+        ]
+      },
+      {
+        "kind": "html-tag",
+        "offset": 224,
+        "length": 7,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 226,
+            "length": 4
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 231,
+        "length": 1
+      },
+      {
+        "kind": "link",
+        "offset": 232,
+        "length": 54,
+        "parts": [
+          {
+            "kind": "text",
+            "offset": 233,
+            "length": 4
+          },
+          {
+            "kind": "destination",
+            "offset": 239,
+            "length": 19
+          },
+          {
+            "kind": "title",
+            "offset": 260,
+            "length": 24
+          }
+        ],
+        "inner": [
+          {
+            "kind": "prose",
+            "offset": 233,
+            "length": 4
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 286,
+        "length": 1
+      },
+      {
+        "kind": "image",
+        "offset": 287,
+        "length": 37,
+        "parts": [
+          {
+            "kind": "text",
+            "offset": 289,
+            "length": 0
+          },
+          {
+            "kind": "destination",
+            "offset": 291,
+            "length": 5
+          },
+          {
+            "kind": "title",
+            "offset": 298,
+            "length": 24
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 324,
+        "length": 2
+      },
+      {
+        "kind": "link-reference-definition",
+        "offset": 326,
+        "length": 43,
+        "parts": [
+          {
+            "kind": "label",
+            "offset": 327,
+            "length": 4
+          },
+          {
+            "kind": "destination",
+            "offset": 334,
+            "length": 8
+          },
+          {
+            "kind": "title",
+            "offset": 344,
+            "length": 24
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 369,
+        "length": 21
+      },
+      {
+        "kind": "html-comment",
+        "offset": 390,
+        "length": 84,
+        "unterminated": true
+      }
+    ]
+  },
+  {
+    "name": "html details",
+    "about": "HTML blocks: a details block with a fenced code block after a blank line, a block where Markdown is not read, and an image tag over several lines.",
+    "markdown": "\u003cdetails\u003e\n\u003csummary\u003eFull \u003cb\u003elog\u003c/b\u003e\u003c/summary\u003e\n\n```\nline 1 \u003c!-- code --\u003e\n```\n\n\u003c/details\u003e\n\n\u003cdiv align=\"center\"\u003e\n`\u003c!-- undertext fixture marker --\u003e`\n\u003cimg\n  src=\"logo.png\"\n  alt=\"undertext fixture marker\"\n  width=120 /\u003e\n\u003c/div\u003e\n\nAfter the block, `code` is code again.\n",
+    "regions": [
+      {
+        "kind": "html-tag",
+        "offset": 0,
+        "length": 9,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 1,
+            "length": 7
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 9,
+        "length": 1
+      },
+      {
+        "kind": "html-tag",
+        "offset": 10,
+        "length": 9,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 11,
+            "length": 7
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 19,
+        "length": 5
+      },
+      {
+        "kind": "html-tag",
+        "offset": 24,
+        "length": 3,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 25,
+            "length": 1
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 27,
+        "length": 3
+      },
+      {
+        "kind": "html-tag",
+        "offset": 30,
+        "length": 4,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 32,
+            "length": 1
+          }
+        ]
+      },
+      {
+        "kind": "html-tag",
+        "offset": 34,
+        "length": 10,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 36,
+            "length": 7
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 44,
+        "length": 2
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 46,
+        "length": 28
+      },
+      {
+        "kind": "prose",
+        "offset": 74,
+        "length": 2
+      },
+      {
+        "kind": "html-tag",
+        "offset": 76,
+        "length": 10,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 78,
+            "length": 7
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 86,
+        "length": 2
+      },
+      {
+        "kind": "html-tag",
+        "offset": 88,
+        "length": 20,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 89,
+            "length": 3
+          },
+          {
+            "kind": "attribute-name",
+            "offset": 93,
+            "length": 5
+          },
+          {
+            "kind": "attribute-value",
+            "offset": 100,
+            "length": 6
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 108,
+        "length": 2
+      },
+      {
+        "kind": "html-comment",
+        "offset": 110,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 143,
+        "length": 2
+      },
+      {
+        "kind": "html-tag",
+        "offset": 145,
+        "length": 69,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 146,
+            "length": 3
+          },
+          {
+            "kind": "attribute-name",
+            "offset": 152,
+            "length": 3
+          },
+          {
+            "kind": "attribute-value",
+            "offset": 157,
+            "length": 8
+          },
+          {
+            "kind": "attribute-name",
+            "offset": 169,
+            "length": 3
+          },
+          {
+            "kind": "attribute-value",
+            "offset": 174,
+            "length": 24
+          },
+          {
+            "kind": "attribute-name",
+            "offset": 202,
+            "length": 5
+          },
+          {
+            "kind": "attribute-value",
+            "offset": 208,
+            "length": 3
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 214,
+        "length": 1
+      },
+      {
+        "kind": "html-tag",
+        "offset": 215,
+        "length": 6,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 217,
+            "length": 3
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 221,
+        "length": 19
+      },
+      {
+        "kind": "inline-code",
+        "offset": 240,
+        "length": 6
+      },
+      {
+        "kind": "prose",
+        "offset": 246,
+        "length": 16
+      }
+    ],
+    "rejected": [
+      {
+        "kind": "inline-code",
+        "offset": 109,
+        "length": 1,
+        "reason": "raw-html"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 143,
+        "length": 1,
+        "reason": "raw-html"
+      }
+    ]
+  },
+  {
+    "name": "issue template",
+    "about": "An issue written from a template: the template comments are still in it, and the steps hold a fenced code block inside a list item.",
+    "markdown": "\u003c!-- Thanks for the report. Please fill in every section. --\u003e\n\n## What happened\n\nThe build fails on `main` since [the last release](https://example.com/releases/1.2 \"Release 1.2\").\n\n\u003c!--\n  Describe the steps.\n  undertext fixture marker\n--\u003e\n\n## Steps\n\n1. Run the build:\n   ```sh\n   make build\n   ```\n2. Read the log.\n\n## Log\n\n```text\nerror: \u003c!-- this comment is code --\u003e\nerror: [not a link](https://example.com)\n```\n",
+    "regions": [
+      {
+        "kind": "html-comment",
+        "offset": 0,
+        "length": 61
+      },
+      {
+        "kind": "prose",
+        "offset": 61,
+        "length": 39
+      },
+      {
+        "kind": "inline-code",
+        "offset": 100,
+        "length": 6
+      },
+      {
+        "kind": "prose",
+        "offset": 106,
+        "length": 7
+      },
+      {
+        "kind": "link",
+        "offset": 113,
+        "length": 66,
+        "parts": [
+          {
+            "kind": "text",
+            "offset": 114,
+            "length": 16
+          },
+          {
+            "kind": "destination",
+            "offset": 132,
+            "length": 32
+          },
+          {
+            "kind": "title",
+            "offset": 166,
+            "length": 11
+          }
+        ],
+        "inner": [
+          {
+            "kind": "prose",
+            "offset": 114,
+            "length": 16
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 179,
+        "length": 3
+      },
+      {
+        "kind": "html-comment",
+        "offset": 182,
+        "length": 57
+      },
+      {
+        "kind": "prose",
+        "offset": 239,
+        "length": 30
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 269,
+        "length": 29,
+        "parts": [
+          {
+            "kind": "info",
+            "offset": 275,
+            "length": 2
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 298,
+        "length": 27
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 325,
+        "length": 89,
+        "parts": [
+          {
+            "kind": "info",
+            "offset": 328,
+            "length": 4
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 414,
+        "length": 1
+      }
+    ]
+  },
+  {
+    "name": "links and definitions",
+    "about": "Links, images and link reference definitions, with the forms of destination and title, and a definition used as a comment.",
+    "markdown": "See [the guide][guide], [the site](\u003chttps://example.com/a b\u003e 'Site') and\n![the diagram](diagram.png \"undertext fixture marker\").\n\nA badge: [![build](https://example.com/badge.svg)](https://example.com/ci).\n\n[guide]: https://example.com/guide\n  \"The guide\"\n[unused]: \u003chttps://example.com/unused\u003e (undertext fixture marker)\n[//]: # (undertext fixture marker)\n\n- [ ] a task, not a link\n- [x] another task\n",
+    "regions": [
+      {
+        "kind": "prose",
+        "offset": 0,
+        "length": 24
+      },
+      {
+        "kind": "link",
+        "offset": 24,
+        "length": 44,
+        "parts": [
+          {
+            "kind": "text",
+            "offset": 25,
+            "length": 8
+          },
+          {
+            "kind": "destination",
+            "offset": 36,
+            "length": 23
+          },
+          {
+            "kind": "title",
+            "offset": 62,
+            "length": 4
+          }
+        ],
+        "inner": [
+          {
+            "kind": "prose",
+            "offset": 25,
+            "length": 8
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 68,
+        "length": 5
+      },
+      {
+        "kind": "image",
+        "offset": 73,
+        "length": 54,
+        "parts": [
+          {
+            "kind": "text",
+            "offset": 75,
+            "length": 11
+          },
+          {
+            "kind": "destination",
+            "offset": 88,
+            "length": 11
+          },
+          {
+            "kind": "title",
+            "offset": 101,
+            "length": 24
+          }
+        ],
+        "inner": [
+          {
+            "kind": "prose",
+            "offset": 75,
+            "length": 11
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 127,
+        "length": 12
+      },
+      {
+        "kind": "link",
+        "offset": 139,
+        "length": 65,
+        "parts": [
+          {
+            "kind": "text",
+            "offset": 140,
+            "length": 39
+          },
+          {
+            "kind": "destination",
+            "offset": 181,
+            "length": 22
+          }
+        ],
+        "inner": [
+          {
+            "kind": "image",
+            "offset": 140,
+            "length": 39,
+            "parts": [
+              {
+                "kind": "text",
+                "offset": 142,
+                "length": 5
+              },
+              {
+                "kind": "destination",
+                "offset": 149,
+                "length": 29
+              }
+            ],
+            "inner": [
+              {
+                "kind": "prose",
+                "offset": 142,
+                "length": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 204,
+        "length": 3
+      },
+      {
+        "kind": "link-reference-definition",
+        "offset": 207,
+        "length": 48,
+        "parts": [
+          {
+            "kind": "label",
+            "offset": 208,
+            "length": 5
+          },
+          {
+            "kind": "destination",
+            "offset": 216,
+            "length": 25
+          },
+          {
+            "kind": "title",
+            "offset": 245,
+            "length": 9
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 255,
+        "length": 1
+      },
+      {
+        "kind": "link-reference-definition",
+        "offset": 256,
+        "length": 65,
+        "parts": [
+          {
+            "kind": "label",
+            "offset": 257,
+            "length": 6
+          },
+          {
+            "kind": "destination",
+            "offset": 267,
+            "length": 26
+          },
+          {
+            "kind": "title",
+            "offset": 296,
+            "length": 24
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 321,
+        "length": 1
+      },
+      {
+        "kind": "link-reference-definition",
+        "offset": 322,
+        "length": 34,
+        "parts": [
+          {
+            "kind": "label",
+            "offset": 323,
+            "length": 2
+          },
+          {
+            "kind": "destination",
+            "offset": 328,
+            "length": 1
+          },
+          {
+            "kind": "title",
+            "offset": 331,
+            "length": 24
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 356,
+        "length": 46
+      }
+    ],
+    "rejected": [
+      {
+        "kind": "link",
+        "offset": 4,
+        "length": 1,
+        "reason": "no-destination"
+      },
+      {
+        "kind": "link",
+        "offset": 15,
+        "length": 1,
+        "reason": "no-destination"
+      },
+      {
+        "kind": "link",
+        "offset": 360,
+        "length": 1,
+        "reason": "no-destination"
+      },
+      {
+        "kind": "link",
+        "offset": 385,
+        "length": 1,
+        "reason": "no-destination"
+      }
+    ]
+  },
+  {
+    "name": "unsure structures",
+    "about": "Constructs that the lexer is not sure about. Each one is prose, and the marker comments in them are comments.",
+    "markdown": "    indented code\n    \u003c!-- undertext fixture marker --\u003e\n\n\u003e ```\n\u003e \u003c!-- undertext fixture marker --\u003e\n\u003e ```\n\n- item\n  ```\n\u003c!-- undertext fixture marker --\u003e\n  ```\n\nA `code span that\nruns over \u003c!-- undertext fixture marker --\u003e two lines` and an \u003ca href=\"unclosed tag.\n\n```\n\u003c!-- undertext fixture marker --\u003e\n```\n\n~~~\nan unclosed fence \u003c!-- undertext fixture marker --\u003e\n",
+    "regions": [
+      {
+        "kind": "prose",
+        "offset": 0,
+        "length": 22
+      },
+      {
+        "kind": "html-comment",
+        "offset": 22,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 55,
+        "length": 10
+      },
+      {
+        "kind": "html-comment",
+        "offset": 65,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 98,
+        "length": 21
+      },
+      {
+        "kind": "html-comment",
+        "offset": 119,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 152,
+        "length": 36
+      },
+      {
+        "kind": "html-comment",
+        "offset": 188,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 221,
+        "length": 47
+      },
+      {
+        "kind": "html-comment",
+        "offset": 268,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 301,
+        "length": 28
+      },
+      {
+        "kind": "html-comment",
+        "offset": 329,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 362,
+        "length": 1
+      }
+    ],
+    "rejected": [
+      {
+        "kind": "inline-code",
+        "offset": 59,
+        "length": 3,
+        "reason": "unclosed"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 101,
+        "length": 3,
+        "reason": "unclosed"
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 115,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 115,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 155,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 155,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 162,
+        "length": 1,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 231,
+        "length": 1,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "html-tag",
+        "offset": 240,
+        "length": 2,
+        "reason": "malformed"
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 264,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 264,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 302,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 302,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 307,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      }
+    ]
+  },
+  {
+    "name": "lasting doubt",
+    "about": "A raw text block that may be inside a list item. The lexer cannot tell where it ends, so from there to the end nothing is code, and the marker comments are comments.",
+    "markdown": "- item\n  \u003cpre\u003e\n  \n  ``\u003c!-- undertext fixture marker --\u003e``\n  \u003c/pre\u003e\n\nAfter the block, `\u003c!-- undertext fixture marker --\u003e` and a fence:\n\n```\n\u003c!-- undertext fixture marker --\u003e\n```\n",
+    "regions": [
+      {
+        "kind": "prose",
+        "offset": 0,
+        "length": 9
+      },
+      {
+        "kind": "html-tag",
+        "offset": 9,
+        "length": 5,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 10,
+            "length": 3
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 14,
+        "length": 8
+      },
+      {
+        "kind": "html-comment",
+        "offset": 22,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 55,
+        "length": 5
+      },
+      {
+        "kind": "html-tag",
+        "offset": 60,
+        "length": 6,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 62,
+            "length": 3
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 66,
+        "length": 20
+      },
+      {
+        "kind": "html-comment",
+        "offset": 86,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 119,
+        "length": 20
+      },
+      {
+        "kind": "html-comment",
+        "offset": 139,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 172,
+        "length": 5
+      }
+    ],
+    "rejected": [
+      {
+        "kind": "inline-code",
+        "offset": 20,
+        "length": 2,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 55,
+        "length": 2,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 85,
+        "length": 1,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 119,
+        "length": 1,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 135,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 135,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "fenced-code",
+        "offset": 173,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 173,
+        "length": 3,
+        "reason": "ambiguous-block-structure"
+      }
+    ]
+  },
+  {
+    "name": "tables and comment openers",
+    "about": "Places where a renderer ends a construct early, so that a comment inside it is a real comment: a table cell that ends in a code span or in a title, and a link title or an attribute value that holds the start of a comment.",
+    "markdown": "flag | meaning\n--|--\n`-a` | plain `code` in one cell\n`-b | \u003c!-- undertext fixture marker --\u003e` | a cell ends in the code span\n\n[link](https://example.com \"\u003c!-- undertext fixture marker --\u003e\") and \u003cspan title=\"\u003c!-- undertext fixture marker --\u003e\"\u003etext\u003c/span\u003e.\n",
+    "regions": [
+      {
+        "kind": "prose",
+        "offset": 0,
+        "length": 21
+      },
+      {
+        "kind": "inline-code",
+        "offset": 21,
+        "length": 4
+      },
+      {
+        "kind": "prose",
+        "offset": 25,
+        "length": 9
+      },
+      {
+        "kind": "inline-code",
+        "offset": 34,
+        "length": 6
+      },
+      {
+        "kind": "prose",
+        "offset": 40,
+        "length": 19
+      },
+      {
+        "kind": "html-comment",
+        "offset": 59,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 92,
+        "length": 62
+      },
+      {
+        "kind": "html-comment",
+        "offset": 154,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 187,
+        "length": 20
+      },
+      {
+        "kind": "html-comment",
+        "offset": 207,
+        "length": 33
+      },
+      {
+        "kind": "prose",
+        "offset": 240,
+        "length": 6
+      },
+      {
+        "kind": "html-tag",
+        "offset": 246,
+        "length": 7,
+        "parts": [
+          {
+            "kind": "name",
+            "offset": 248,
+            "length": 4
+          }
+        ]
+      },
+      {
+        "kind": "prose",
+        "offset": 253,
+        "length": 2
+      }
+    ],
+    "rejected": [
+      {
+        "kind": "inline-code",
+        "offset": 53,
+        "length": 1,
+        "reason": "table-cell"
+      },
+      {
+        "kind": "inline-code",
+        "offset": 92,
+        "length": 1,
+        "reason": "table-cell"
+      },
+      {
+        "kind": "link",
+        "offset": 126,
+        "length": 1,
+        "reason": "holds-comment"
+      },
+      {
+        "kind": "html-tag",
+        "offset": 194,
+        "length": 5,
+        "reason": "holds-comment"
+      }
+    ]
+  }
+]

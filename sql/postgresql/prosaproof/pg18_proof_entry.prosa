@@ -1,0 +1,3 @@
+import "pg18_proof_gen.prosa" as pg18
+
+node PG18Stmt = pg18.stmtmulti

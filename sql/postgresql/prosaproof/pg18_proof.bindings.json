@@ -1,0 +1,2570 @@
+{
+  "operands": {
+    "ABORT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ABORT_P\"))",
+      "pattern": "p.Kind(\"ABORT_P\")"
+    },
+    "ABSENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ABSENT\"))",
+      "pattern": "p.Kind(\"ABSENT\")"
+    },
+    "ABSOLUTE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ABSOLUTE_P\"))",
+      "pattern": "p.Kind(\"ABSOLUTE_P\")"
+    },
+    "ACCESS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ACCESS\"))",
+      "pattern": "p.Kind(\"ACCESS\")"
+    },
+    "ACTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ACTION\"))",
+      "pattern": "p.Kind(\"ACTION\")"
+    },
+    "ADD_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ADD_P\"))",
+      "pattern": "p.Kind(\"ADD_P\")"
+    },
+    "ADMIN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ADMIN\"))",
+      "pattern": "p.Kind(\"ADMIN\")"
+    },
+    "AFTER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AFTER\"))",
+      "pattern": "p.Kind(\"AFTER\")"
+    },
+    "AGGREGATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AGGREGATE\"))",
+      "pattern": "p.Kind(\"AGGREGATE\")"
+    },
+    "ALL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ALL\"))",
+      "pattern": "p.Kind(\"ALL\")"
+    },
+    "ALSO": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ALSO\"))",
+      "pattern": "p.Kind(\"ALSO\")"
+    },
+    "ALTER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ALTER\"))",
+      "pattern": "p.Kind(\"ALTER\")"
+    },
+    "ALWAYS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ALWAYS\"))",
+      "pattern": "p.Kind(\"ALWAYS\")"
+    },
+    "ANALYSE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ANALYSE\"))",
+      "pattern": "p.Kind(\"ANALYSE\")"
+    },
+    "ANALYZE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ANALYZE\"))",
+      "pattern": "p.Kind(\"ANALYZE\")"
+    },
+    "AND": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AND\"))",
+      "pattern": "p.Kind(\"AND\")"
+    },
+    "ANY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ANY\"))",
+      "pattern": "p.Kind(\"ANY\")"
+    },
+    "ARRAY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ARRAY\"))",
+      "pattern": "p.Kind(\"ARRAY\")"
+    },
+    "AS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AS\"))",
+      "pattern": "p.Kind(\"AS\")"
+    },
+    "ASC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASC\"))",
+      "pattern": "p.Kind(\"ASC\")"
+    },
+    "ASENSITIVE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASENSITIVE\"))",
+      "pattern": "p.Kind(\"ASENSITIVE\")"
+    },
+    "ASSERTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASSERTION\"))",
+      "pattern": "p.Kind(\"ASSERTION\")"
+    },
+    "ASSIGNMENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASSIGNMENT\"))",
+      "pattern": "p.Kind(\"ASSIGNMENT\")"
+    },
+    "ASYMMETRIC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASYMMETRIC\"))",
+      "pattern": "p.Kind(\"ASYMMETRIC\")"
+    },
+    "AT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AT\"))",
+      "pattern": "p.Kind(\"AT\")"
+    },
+    "ATOMIC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ATOMIC\"))",
+      "pattern": "p.Kind(\"ATOMIC\")"
+    },
+    "ATTACH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ATTACH\"))",
+      "pattern": "p.Kind(\"ATTACH\")"
+    },
+    "ATTRIBUTE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ATTRIBUTE\"))",
+      "pattern": "p.Kind(\"ATTRIBUTE\")"
+    },
+    "AUTHORIZATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AUTHORIZATION\"))",
+      "pattern": "p.Kind(\"AUTHORIZATION\")"
+    },
+    "BACKWARD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BACKWARD\"))",
+      "pattern": "p.Kind(\"BACKWARD\")"
+    },
+    "BCONST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BCONST\"))",
+      "pattern": "p.Kind(\"BCONST\")"
+    },
+    "BEFORE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BEFORE\"))",
+      "pattern": "p.Kind(\"BEFORE\")"
+    },
+    "BEGIN_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BEGIN_P\"))",
+      "pattern": "p.Kind(\"BEGIN_P\")"
+    },
+    "BETWEEN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BETWEEN\"))",
+      "pattern": "p.Kind(\"BETWEEN\")"
+    },
+    "BIGINT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIGINT\"))",
+      "pattern": "p.Kind(\"BIGINT\")"
+    },
+    "BINARY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BINARY\"))",
+      "pattern": "p.Kind(\"BINARY\")"
+    },
+    "BIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BIT\"))",
+      "pattern": "p.Kind(\"BIT\")"
+    },
+    "BOOLEAN_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BOOLEAN_P\"))",
+      "pattern": "p.Kind(\"BOOLEAN_P\")"
+    },
+    "BOTH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BOTH\"))",
+      "pattern": "p.Kind(\"BOTH\")"
+    },
+    "BREADTH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BREADTH\"))",
+      "pattern": "p.Kind(\"BREADTH\")"
+    },
+    "BY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"BY\"))",
+      "pattern": "p.Kind(\"BY\")"
+    },
+    "CACHE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CACHE\"))",
+      "pattern": "p.Kind(\"CACHE\")"
+    },
+    "CALL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CALL\"))",
+      "pattern": "p.Kind(\"CALL\")"
+    },
+    "CALLED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CALLED\"))",
+      "pattern": "p.Kind(\"CALLED\")"
+    },
+    "CASCADE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CASCADE\"))",
+      "pattern": "p.Kind(\"CASCADE\")"
+    },
+    "CASCADED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CASCADED\"))",
+      "pattern": "p.Kind(\"CASCADED\")"
+    },
+    "CASE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CASE\"))",
+      "pattern": "p.Kind(\"CASE\")"
+    },
+    "CAST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CAST\"))",
+      "pattern": "p.Kind(\"CAST\")"
+    },
+    "CATALOG_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CATALOG_P\"))",
+      "pattern": "p.Kind(\"CATALOG_P\")"
+    },
+    "CHAIN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHAIN\"))",
+      "pattern": "p.Kind(\"CHAIN\")"
+    },
+    "CHARACTER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHARACTER\"))",
+      "pattern": "p.Kind(\"CHARACTER\")"
+    },
+    "CHARACTERISTICS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHARACTERISTICS\"))",
+      "pattern": "p.Kind(\"CHARACTERISTICS\")"
+    },
+    "CHAR_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHAR_P\"))",
+      "pattern": "p.Kind(\"CHAR_P\")"
+    },
+    "CHECK": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHECK\"))",
+      "pattern": "p.Kind(\"CHECK\")"
+    },
+    "CHECKPOINT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CHECKPOINT\"))",
+      "pattern": "p.Kind(\"CHECKPOINT\")"
+    },
+    "CLASS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CLASS\"))",
+      "pattern": "p.Kind(\"CLASS\")"
+    },
+    "CLOSE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CLOSE\"))",
+      "pattern": "p.Kind(\"CLOSE\")"
+    },
+    "CLUSTER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CLUSTER\"))",
+      "pattern": "p.Kind(\"CLUSTER\")"
+    },
+    "COALESCE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COALESCE\"))",
+      "pattern": "p.Kind(\"COALESCE\")"
+    },
+    "COLLATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLLATE\"))",
+      "pattern": "p.Kind(\"COLLATE\")"
+    },
+    "COLLATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLLATION\"))",
+      "pattern": "p.Kind(\"COLLATION\")"
+    },
+    "COLON_EQUALS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLON_EQUALS\"))",
+      "pattern": "p.Kind(\"COLON_EQUALS\")"
+    },
+    "COLUMN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLUMN\"))",
+      "pattern": "p.Kind(\"COLUMN\")"
+    },
+    "COLUMNS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COLUMNS\"))",
+      "pattern": "p.Kind(\"COLUMNS\")"
+    },
+    "COMMENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMMENT\"))",
+      "pattern": "p.Kind(\"COMMENT\")"
+    },
+    "COMMENTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMMENTS\"))",
+      "pattern": "p.Kind(\"COMMENTS\")"
+    },
+    "COMMIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMMIT\"))",
+      "pattern": "p.Kind(\"COMMIT\")"
+    },
+    "COMMITTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMMITTED\"))",
+      "pattern": "p.Kind(\"COMMITTED\")"
+    },
+    "COMPRESSION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COMPRESSION\"))",
+      "pattern": "p.Kind(\"COMPRESSION\")"
+    },
+    "CONCURRENTLY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONCURRENTLY\"))",
+      "pattern": "p.Kind(\"CONCURRENTLY\")"
+    },
+    "CONDITIONAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONDITIONAL\"))",
+      "pattern": "p.Kind(\"CONDITIONAL\")"
+    },
+    "CONFIGURATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONFIGURATION\"))",
+      "pattern": "p.Kind(\"CONFIGURATION\")"
+    },
+    "CONFLICT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONFLICT\"))",
+      "pattern": "p.Kind(\"CONFLICT\")"
+    },
+    "CONNECTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONNECTION\"))",
+      "pattern": "p.Kind(\"CONNECTION\")"
+    },
+    "CONSTRAINT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONSTRAINT\"))",
+      "pattern": "p.Kind(\"CONSTRAINT\")"
+    },
+    "CONSTRAINTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONSTRAINTS\"))",
+      "pattern": "p.Kind(\"CONSTRAINTS\")"
+    },
+    "CONTENT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONTENT_P\"))",
+      "pattern": "p.Kind(\"CONTENT_P\")"
+    },
+    "CONTINUE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONTINUE_P\"))",
+      "pattern": "p.Kind(\"CONTINUE_P\")"
+    },
+    "CONVERSION_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CONVERSION_P\"))",
+      "pattern": "p.Kind(\"CONVERSION_P\")"
+    },
+    "COPY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COPY\"))",
+      "pattern": "p.Kind(\"COPY\")"
+    },
+    "COST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"COST\"))",
+      "pattern": "p.Kind(\"COST\")"
+    },
+    "CREATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CREATE\"))",
+      "pattern": "p.Kind(\"CREATE\")"
+    },
+    "CROSS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CROSS\"))",
+      "pattern": "p.Kind(\"CROSS\")"
+    },
+    "CSV": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CSV\"))",
+      "pattern": "p.Kind(\"CSV\")"
+    },
+    "CUBE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CUBE\"))",
+      "pattern": "p.Kind(\"CUBE\")"
+    },
+    "CURRENT_CATALOG": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_CATALOG\"))",
+      "pattern": "p.Kind(\"CURRENT_CATALOG\")"
+    },
+    "CURRENT_DATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_DATE\"))",
+      "pattern": "p.Kind(\"CURRENT_DATE\")"
+    },
+    "CURRENT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_P\"))",
+      "pattern": "p.Kind(\"CURRENT_P\")"
+    },
+    "CURRENT_ROLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_ROLE\"))",
+      "pattern": "p.Kind(\"CURRENT_ROLE\")"
+    },
+    "CURRENT_SCHEMA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_SCHEMA\"))",
+      "pattern": "p.Kind(\"CURRENT_SCHEMA\")"
+    },
+    "CURRENT_TIME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_TIME\"))",
+      "pattern": "p.Kind(\"CURRENT_TIME\")"
+    },
+    "CURRENT_TIMESTAMP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_TIMESTAMP\"))",
+      "pattern": "p.Kind(\"CURRENT_TIMESTAMP\")"
+    },
+    "CURRENT_USER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURRENT_USER\"))",
+      "pattern": "p.Kind(\"CURRENT_USER\")"
+    },
+    "CURSOR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CURSOR\"))",
+      "pattern": "p.Kind(\"CURSOR\")"
+    },
+    "CYCLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"CYCLE\"))",
+      "pattern": "p.Kind(\"CYCLE\")"
+    },
+    "DATABASE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATABASE\"))",
+      "pattern": "p.Kind(\"DATABASE\")"
+    },
+    "DATA_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DATA_P\"))",
+      "pattern": "p.Kind(\"DATA_P\")"
+    },
+    "DAY_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DAY_P\"))",
+      "pattern": "p.Kind(\"DAY_P\")"
+    },
+    "DEALLOCATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEALLOCATE\"))",
+      "pattern": "p.Kind(\"DEALLOCATE\")"
+    },
+    "DEC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEC\"))",
+      "pattern": "p.Kind(\"DEC\")"
+    },
+    "DECIMAL_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DECIMAL_P\"))",
+      "pattern": "p.Kind(\"DECIMAL_P\")"
+    },
+    "DECLARE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DECLARE\"))",
+      "pattern": "p.Kind(\"DECLARE\")"
+    },
+    "DEFAULT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFAULT\"))",
+      "pattern": "p.Kind(\"DEFAULT\")"
+    },
+    "DEFAULTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFAULTS\"))",
+      "pattern": "p.Kind(\"DEFAULTS\")"
+    },
+    "DEFERRABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFERRABLE\"))",
+      "pattern": "p.Kind(\"DEFERRABLE\")"
+    },
+    "DEFERRED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFERRED\"))",
+      "pattern": "p.Kind(\"DEFERRED\")"
+    },
+    "DEFINER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEFINER\"))",
+      "pattern": "p.Kind(\"DEFINER\")"
+    },
+    "DELETE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DELETE_P\"))",
+      "pattern": "p.Kind(\"DELETE_P\")"
+    },
+    "DELIMITER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DELIMITER\"))",
+      "pattern": "p.Kind(\"DELIMITER\")"
+    },
+    "DELIMITERS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DELIMITERS\"))",
+      "pattern": "p.Kind(\"DELIMITERS\")"
+    },
+    "DEPENDS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEPENDS\"))",
+      "pattern": "p.Kind(\"DEPENDS\")"
+    },
+    "DEPTH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEPTH\"))",
+      "pattern": "p.Kind(\"DEPTH\")"
+    },
+    "DESC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DESC\"))",
+      "pattern": "p.Kind(\"DESC\")"
+    },
+    "DETACH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DETACH\"))",
+      "pattern": "p.Kind(\"DETACH\")"
+    },
+    "DICTIONARY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DICTIONARY\"))",
+      "pattern": "p.Kind(\"DICTIONARY\")"
+    },
+    "DISABLE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DISABLE_P\"))",
+      "pattern": "p.Kind(\"DISABLE_P\")"
+    },
+    "DISCARD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DISCARD\"))",
+      "pattern": "p.Kind(\"DISCARD\")"
+    },
+    "DISTINCT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DISTINCT\"))",
+      "pattern": "p.Kind(\"DISTINCT\")"
+    },
+    "DO": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DO\"))",
+      "pattern": "p.Kind(\"DO\")"
+    },
+    "DOCUMENT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DOCUMENT_P\"))",
+      "pattern": "p.Kind(\"DOCUMENT_P\")"
+    },
+    "DOMAIN_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DOMAIN_P\"))",
+      "pattern": "p.Kind(\"DOMAIN_P\")"
+    },
+    "DOUBLE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DOUBLE_P\"))",
+      "pattern": "p.Kind(\"DOUBLE_P\")"
+    },
+    "DROP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DROP\"))",
+      "pattern": "p.Kind(\"DROP\")"
+    },
+    "EACH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EACH\"))",
+      "pattern": "p.Kind(\"EACH\")"
+    },
+    "ELSE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ELSE\"))",
+      "pattern": "p.Kind(\"ELSE\")"
+    },
+    "EMPTY_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EMPTY_P\"))",
+      "pattern": "p.Kind(\"EMPTY_P\")"
+    },
+    "ENABLE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENABLE_P\"))",
+      "pattern": "p.Kind(\"ENABLE_P\")"
+    },
+    "ENCODING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENCODING\"))",
+      "pattern": "p.Kind(\"ENCODING\")"
+    },
+    "ENCRYPTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENCRYPTED\"))",
+      "pattern": "p.Kind(\"ENCRYPTED\")"
+    },
+    "END_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"END_P\"))",
+      "pattern": "p.Kind(\"END_P\")"
+    },
+    "ENFORCED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENFORCED\"))",
+      "pattern": "p.Kind(\"ENFORCED\")"
+    },
+    "ENUM_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENUM_P\"))",
+      "pattern": "p.Kind(\"ENUM_P\")"
+    },
+    "EQUALS_GREATER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EQUALS_GREATER\"))",
+      "pattern": "p.Kind(\"EQUALS_GREATER\")"
+    },
+    "ERROR_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ERROR_P\"))",
+      "pattern": "p.Kind(\"ERROR_P\")"
+    },
+    "ESCAPE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ESCAPE\"))",
+      "pattern": "p.Kind(\"ESCAPE\")"
+    },
+    "EVENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EVENT\"))",
+      "pattern": "p.Kind(\"EVENT\")"
+    },
+    "EXCEPT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXCEPT\"))",
+      "pattern": "p.Kind(\"EXCEPT\")"
+    },
+    "EXCLUDE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXCLUDE\"))",
+      "pattern": "p.Kind(\"EXCLUDE\")"
+    },
+    "EXCLUDING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXCLUDING\"))",
+      "pattern": "p.Kind(\"EXCLUDING\")"
+    },
+    "EXCLUSIVE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXCLUSIVE\"))",
+      "pattern": "p.Kind(\"EXCLUSIVE\")"
+    },
+    "EXECUTE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXECUTE\"))",
+      "pattern": "p.Kind(\"EXECUTE\")"
+    },
+    "EXISTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXISTS\"))",
+      "pattern": "p.Kind(\"EXISTS\")"
+    },
+    "EXPLAIN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXPLAIN\"))",
+      "pattern": "p.Kind(\"EXPLAIN\")"
+    },
+    "EXPRESSION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXPRESSION\"))",
+      "pattern": "p.Kind(\"EXPRESSION\")"
+    },
+    "EXTENSION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXTENSION\"))",
+      "pattern": "p.Kind(\"EXTENSION\")"
+    },
+    "EXTERNAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXTERNAL\"))",
+      "pattern": "p.Kind(\"EXTERNAL\")"
+    },
+    "EXTRACT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"EXTRACT\"))",
+      "pattern": "p.Kind(\"EXTRACT\")"
+    },
+    "FALSE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FALSE_P\"))",
+      "pattern": "p.Kind(\"FALSE_P\")"
+    },
+    "FAMILY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FAMILY\"))",
+      "pattern": "p.Kind(\"FAMILY\")"
+    },
+    "FCONST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FCONST\"))",
+      "pattern": "p.Kind(\"FCONST\")"
+    },
+    "FETCH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FETCH\"))",
+      "pattern": "p.Kind(\"FETCH\")"
+    },
+    "FILTER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FILTER\"))",
+      "pattern": "p.Kind(\"FILTER\")"
+    },
+    "FINALIZE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FINALIZE\"))",
+      "pattern": "p.Kind(\"FINALIZE\")"
+    },
+    "FIRST_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FIRST_P\"))",
+      "pattern": "p.Kind(\"FIRST_P\")"
+    },
+    "FLOAT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FLOAT_P\"))",
+      "pattern": "p.Kind(\"FLOAT_P\")"
+    },
+    "FOLLOWING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOLLOWING\"))",
+      "pattern": "p.Kind(\"FOLLOWING\")"
+    },
+    "FOR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOR\"))",
+      "pattern": "p.Kind(\"FOR\")"
+    },
+    "FORCE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FORCE\"))",
+      "pattern": "p.Kind(\"FORCE\")"
+    },
+    "FOREIGN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FOREIGN\"))",
+      "pattern": "p.Kind(\"FOREIGN\")"
+    },
+    "FORMAT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FORMAT\"))",
+      "pattern": "p.Kind(\"FORMAT\")"
+    },
+    "FORMAT_LA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FORMAT_LA\"))",
+      "pattern": "p.Kind(\"FORMAT_LA\")"
+    },
+    "FORWARD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FORWARD\"))",
+      "pattern": "p.Kind(\"FORWARD\")"
+    },
+    "FREEZE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FREEZE\"))",
+      "pattern": "p.Kind(\"FREEZE\")"
+    },
+    "FROM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FROM\"))",
+      "pattern": "p.Kind(\"FROM\")"
+    },
+    "FULL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FULL\"))",
+      "pattern": "p.Kind(\"FULL\")"
+    },
+    "FUNCTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FUNCTION\"))",
+      "pattern": "p.Kind(\"FUNCTION\")"
+    },
+    "FUNCTIONS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FUNCTIONS\"))",
+      "pattern": "p.Kind(\"FUNCTIONS\")"
+    },
+    "GENERATED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GENERATED\"))",
+      "pattern": "p.Kind(\"GENERATED\")"
+    },
+    "GLOBAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GLOBAL\"))",
+      "pattern": "p.Kind(\"GLOBAL\")"
+    },
+    "GRANT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GRANT\"))",
+      "pattern": "p.Kind(\"GRANT\")"
+    },
+    "GRANTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GRANTED\"))",
+      "pattern": "p.Kind(\"GRANTED\")"
+    },
+    "GREATER_EQUALS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GREATER_EQUALS\"))",
+      "pattern": "p.Kind(\"GREATER_EQUALS\")"
+    },
+    "GREATEST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GREATEST\"))",
+      "pattern": "p.Kind(\"GREATEST\")"
+    },
+    "GROUPING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUPING\"))",
+      "pattern": "p.Kind(\"GROUPING\")"
+    },
+    "GROUPS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUPS\"))",
+      "pattern": "p.Kind(\"GROUPS\")"
+    },
+    "GROUP_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"GROUP_P\"))",
+      "pattern": "p.Kind(\"GROUP_P\")"
+    },
+    "HANDLER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HANDLER\"))",
+      "pattern": "p.Kind(\"HANDLER\")"
+    },
+    "HAVING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HAVING\"))",
+      "pattern": "p.Kind(\"HAVING\")"
+    },
+    "HEADER_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HEADER_P\"))",
+      "pattern": "p.Kind(\"HEADER_P\")"
+    },
+    "HOLD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOLD\"))",
+      "pattern": "p.Kind(\"HOLD\")"
+    },
+    "HOUR_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"HOUR_P\"))",
+      "pattern": "p.Kind(\"HOUR_P\")"
+    },
+    "ICONST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ICONST\"))",
+      "pattern": "p.Kind(\"ICONST\")"
+    },
+    "IDENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IDENT\"))",
+      "pattern": "p.Kind(\"IDENT\")"
+    },
+    "IDENTITY_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IDENTITY_P\"))",
+      "pattern": "p.Kind(\"IDENTITY_P\")"
+    },
+    "IF_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IF_P\"))",
+      "pattern": "p.Kind(\"IF_P\")"
+    },
+    "ILIKE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ILIKE\"))",
+      "pattern": "p.Kind(\"ILIKE\")"
+    },
+    "IMMEDIATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IMMEDIATE\"))",
+      "pattern": "p.Kind(\"IMMEDIATE\")"
+    },
+    "IMMUTABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IMMUTABLE\"))",
+      "pattern": "p.Kind(\"IMMUTABLE\")"
+    },
+    "IMPLICIT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IMPLICIT_P\"))",
+      "pattern": "p.Kind(\"IMPLICIT_P\")"
+    },
+    "IMPORT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IMPORT_P\"))",
+      "pattern": "p.Kind(\"IMPORT_P\")"
+    },
+    "INCLUDE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INCLUDE\"))",
+      "pattern": "p.Kind(\"INCLUDE\")"
+    },
+    "INCLUDING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INCLUDING\"))",
+      "pattern": "p.Kind(\"INCLUDING\")"
+    },
+    "INCREMENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INCREMENT\"))",
+      "pattern": "p.Kind(\"INCREMENT\")"
+    },
+    "INDENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INDENT\"))",
+      "pattern": "p.Kind(\"INDENT\")"
+    },
+    "INDEX": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INDEX\"))",
+      "pattern": "p.Kind(\"INDEX\")"
+    },
+    "INDEXES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INDEXES\"))",
+      "pattern": "p.Kind(\"INDEXES\")"
+    },
+    "INHERIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INHERIT\"))",
+      "pattern": "p.Kind(\"INHERIT\")"
+    },
+    "INHERITS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INHERITS\"))",
+      "pattern": "p.Kind(\"INHERITS\")"
+    },
+    "INITIALLY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INITIALLY\"))",
+      "pattern": "p.Kind(\"INITIALLY\")"
+    },
+    "INLINE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INLINE_P\"))",
+      "pattern": "p.Kind(\"INLINE_P\")"
+    },
+    "INNER_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INNER_P\"))",
+      "pattern": "p.Kind(\"INNER_P\")"
+    },
+    "INOUT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INOUT\"))",
+      "pattern": "p.Kind(\"INOUT\")"
+    },
+    "INPUT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INPUT_P\"))",
+      "pattern": "p.Kind(\"INPUT_P\")"
+    },
+    "INSENSITIVE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INSENSITIVE\"))",
+      "pattern": "p.Kind(\"INSENSITIVE\")"
+    },
+    "INSERT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INSERT\"))",
+      "pattern": "p.Kind(\"INSERT\")"
+    },
+    "INSTEAD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INSTEAD\"))",
+      "pattern": "p.Kind(\"INSTEAD\")"
+    },
+    "INTEGER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INTEGER\"))",
+      "pattern": "p.Kind(\"INTEGER\")"
+    },
+    "INTERSECT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INTERSECT\"))",
+      "pattern": "p.Kind(\"INTERSECT\")"
+    },
+    "INTERVAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INTERVAL\"))",
+      "pattern": "p.Kind(\"INTERVAL\")"
+    },
+    "INTO": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INTO\"))",
+      "pattern": "p.Kind(\"INTO\")"
+    },
+    "INT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INT_P\"))",
+      "pattern": "p.Kind(\"INT_P\")"
+    },
+    "INVOKER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INVOKER\"))",
+      "pattern": "p.Kind(\"INVOKER\")"
+    },
+    "IN_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IN_P\"))",
+      "pattern": "p.Kind(\"IN_P\")"
+    },
+    "IS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"IS\"))",
+      "pattern": "p.Kind(\"IS\")"
+    },
+    "ISNULL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ISNULL\"))",
+      "pattern": "p.Kind(\"ISNULL\")"
+    },
+    "ISOLATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ISOLATION\"))",
+      "pattern": "p.Kind(\"ISOLATION\")"
+    },
+    "JOIN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JOIN\"))",
+      "pattern": "p.Kind(\"JOIN\")"
+    },
+    "JSON": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON\"))",
+      "pattern": "p.Kind(\"JSON\")"
+    },
+    "JSON_ARRAY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_ARRAY\"))",
+      "pattern": "p.Kind(\"JSON_ARRAY\")"
+    },
+    "JSON_ARRAYAGG": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_ARRAYAGG\"))",
+      "pattern": "p.Kind(\"JSON_ARRAYAGG\")"
+    },
+    "JSON_EXISTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_EXISTS\"))",
+      "pattern": "p.Kind(\"JSON_EXISTS\")"
+    },
+    "JSON_OBJECT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_OBJECT\"))",
+      "pattern": "p.Kind(\"JSON_OBJECT\")"
+    },
+    "JSON_OBJECTAGG": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_OBJECTAGG\"))",
+      "pattern": "p.Kind(\"JSON_OBJECTAGG\")"
+    },
+    "JSON_QUERY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_QUERY\"))",
+      "pattern": "p.Kind(\"JSON_QUERY\")"
+    },
+    "JSON_SCALAR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_SCALAR\"))",
+      "pattern": "p.Kind(\"JSON_SCALAR\")"
+    },
+    "JSON_SERIALIZE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_SERIALIZE\"))",
+      "pattern": "p.Kind(\"JSON_SERIALIZE\")"
+    },
+    "JSON_TABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_TABLE\"))",
+      "pattern": "p.Kind(\"JSON_TABLE\")"
+    },
+    "JSON_VALUE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"JSON_VALUE\"))",
+      "pattern": "p.Kind(\"JSON_VALUE\")"
+    },
+    "KEEP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"KEEP\"))",
+      "pattern": "p.Kind(\"KEEP\")"
+    },
+    "KEY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"KEY\"))",
+      "pattern": "p.Kind(\"KEY\")"
+    },
+    "KEYS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"KEYS\"))",
+      "pattern": "p.Kind(\"KEYS\")"
+    },
+    "LABEL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LABEL\"))",
+      "pattern": "p.Kind(\"LABEL\")"
+    },
+    "LANGUAGE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LANGUAGE\"))",
+      "pattern": "p.Kind(\"LANGUAGE\")"
+    },
+    "LARGE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LARGE_P\"))",
+      "pattern": "p.Kind(\"LARGE_P\")"
+    },
+    "LAST_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LAST_P\"))",
+      "pattern": "p.Kind(\"LAST_P\")"
+    },
+    "LATERAL_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LATERAL_P\"))",
+      "pattern": "p.Kind(\"LATERAL_P\")"
+    },
+    "LEADING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEADING\"))",
+      "pattern": "p.Kind(\"LEADING\")"
+    },
+    "LEAKPROOF": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEAKPROOF\"))",
+      "pattern": "p.Kind(\"LEAKPROOF\")"
+    },
+    "LEAST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEAST\"))",
+      "pattern": "p.Kind(\"LEAST\")"
+    },
+    "LEFT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEFT\"))",
+      "pattern": "p.Kind(\"LEFT\")"
+    },
+    "LESS_EQUALS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LESS_EQUALS\"))",
+      "pattern": "p.Kind(\"LESS_EQUALS\")"
+    },
+    "LEVEL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LEVEL\"))",
+      "pattern": "p.Kind(\"LEVEL\")"
+    },
+    "LIKE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LIKE\"))",
+      "pattern": "p.Kind(\"LIKE\")"
+    },
+    "LIMIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LIMIT\"))",
+      "pattern": "p.Kind(\"LIMIT\")"
+    },
+    "LISTEN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LISTEN\"))",
+      "pattern": "p.Kind(\"LISTEN\")"
+    },
+    "LOAD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOAD\"))",
+      "pattern": "p.Kind(\"LOAD\")"
+    },
+    "LOCAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCAL\"))",
+      "pattern": "p.Kind(\"LOCAL\")"
+    },
+    "LOCALTIME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCALTIME\"))",
+      "pattern": "p.Kind(\"LOCALTIME\")"
+    },
+    "LOCALTIMESTAMP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCALTIMESTAMP\"))",
+      "pattern": "p.Kind(\"LOCALTIMESTAMP\")"
+    },
+    "LOCATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCATION\"))",
+      "pattern": "p.Kind(\"LOCATION\")"
+    },
+    "LOCKED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCKED\"))",
+      "pattern": "p.Kind(\"LOCKED\")"
+    },
+    "LOCK_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOCK_P\"))",
+      "pattern": "p.Kind(\"LOCK_P\")"
+    },
+    "LOGGED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"LOGGED\"))",
+      "pattern": "p.Kind(\"LOGGED\")"
+    },
+    "MAPPING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAPPING\"))",
+      "pattern": "p.Kind(\"MAPPING\")"
+    },
+    "MATCH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MATCH\"))",
+      "pattern": "p.Kind(\"MATCH\")"
+    },
+    "MATCHED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MATCHED\"))",
+      "pattern": "p.Kind(\"MATCHED\")"
+    },
+    "MATERIALIZED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MATERIALIZED\"))",
+      "pattern": "p.Kind(\"MATERIALIZED\")"
+    },
+    "MAXVALUE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MAXVALUE\"))",
+      "pattern": "p.Kind(\"MAXVALUE\")"
+    },
+    "MERGE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MERGE\"))",
+      "pattern": "p.Kind(\"MERGE\")"
+    },
+    "MERGE_ACTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MERGE_ACTION\"))",
+      "pattern": "p.Kind(\"MERGE_ACTION\")"
+    },
+    "METHOD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"METHOD\"))",
+      "pattern": "p.Kind(\"METHOD\")"
+    },
+    "MINUTE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MINUTE_P\"))",
+      "pattern": "p.Kind(\"MINUTE_P\")"
+    },
+    "MINVALUE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MINVALUE\"))",
+      "pattern": "p.Kind(\"MINVALUE\")"
+    },
+    "MODE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MODE\"))",
+      "pattern": "p.Kind(\"MODE\")"
+    },
+    "MONTH_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MONTH_P\"))",
+      "pattern": "p.Kind(\"MONTH_P\")"
+    },
+    "MOVE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"MOVE\"))",
+      "pattern": "p.Kind(\"MOVE\")"
+    },
+    "NAMES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NAMES\"))",
+      "pattern": "p.Kind(\"NAMES\")"
+    },
+    "NAME_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NAME_P\"))",
+      "pattern": "p.Kind(\"NAME_P\")"
+    },
+    "NATIONAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NATIONAL\"))",
+      "pattern": "p.Kind(\"NATIONAL\")"
+    },
+    "NATURAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NATURAL\"))",
+      "pattern": "p.Kind(\"NATURAL\")"
+    },
+    "NCHAR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NCHAR\"))",
+      "pattern": "p.Kind(\"NCHAR\")"
+    },
+    "NESTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NESTED\"))",
+      "pattern": "p.Kind(\"NESTED\")"
+    },
+    "NEW": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NEW\"))",
+      "pattern": "p.Kind(\"NEW\")"
+    },
+    "NEXT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NEXT\"))",
+      "pattern": "p.Kind(\"NEXT\")"
+    },
+    "NFC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NFC\"))",
+      "pattern": "p.Kind(\"NFC\")"
+    },
+    "NFD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NFD\"))",
+      "pattern": "p.Kind(\"NFD\")"
+    },
+    "NFKC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NFKC\"))",
+      "pattern": "p.Kind(\"NFKC\")"
+    },
+    "NFKD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NFKD\"))",
+      "pattern": "p.Kind(\"NFKD\")"
+    },
+    "NO": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NO\"))",
+      "pattern": "p.Kind(\"NO\")"
+    },
+    "NONE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NONE\"))",
+      "pattern": "p.Kind(\"NONE\")"
+    },
+    "NORMALIZE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NORMALIZE\"))",
+      "pattern": "p.Kind(\"NORMALIZE\")"
+    },
+    "NORMALIZED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NORMALIZED\"))",
+      "pattern": "p.Kind(\"NORMALIZED\")"
+    },
+    "NOT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOT\"))",
+      "pattern": "p.Kind(\"NOT\")"
+    },
+    "NOTHING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOTHING\"))",
+      "pattern": "p.Kind(\"NOTHING\")"
+    },
+    "NOTIFY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOTIFY\"))",
+      "pattern": "p.Kind(\"NOTIFY\")"
+    },
+    "NOTNULL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOTNULL\"))",
+      "pattern": "p.Kind(\"NOTNULL\")"
+    },
+    "NOT_EQUALS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOT_EQUALS\"))",
+      "pattern": "p.Kind(\"NOT_EQUALS\")"
+    },
+    "NOT_LA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOT_LA\"))",
+      "pattern": "p.Kind(\"NOT_LA\")"
+    },
+    "NOWAIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NOWAIT\"))",
+      "pattern": "p.Kind(\"NOWAIT\")"
+    },
+    "NULLIF": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NULLIF\"))",
+      "pattern": "p.Kind(\"NULLIF\")"
+    },
+    "NULLS_LA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NULLS_LA\"))",
+      "pattern": "p.Kind(\"NULLS_LA\")"
+    },
+    "NULLS_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NULLS_P\"))",
+      "pattern": "p.Kind(\"NULLS_P\")"
+    },
+    "NULL_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NULL_P\"))",
+      "pattern": "p.Kind(\"NULL_P\")"
+    },
+    "NUMERIC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NUMERIC\"))",
+      "pattern": "p.Kind(\"NUMERIC\")"
+    },
+    "OBJECTS_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OBJECTS_P\"))",
+      "pattern": "p.Kind(\"OBJECTS_P\")"
+    },
+    "OBJECT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OBJECT_P\"))",
+      "pattern": "p.Kind(\"OBJECT_P\")"
+    },
+    "OF": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OF\"))",
+      "pattern": "p.Kind(\"OF\")"
+    },
+    "OFF": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OFF\"))",
+      "pattern": "p.Kind(\"OFF\")"
+    },
+    "OFFSET": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OFFSET\"))",
+      "pattern": "p.Kind(\"OFFSET\")"
+    },
+    "OIDS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OIDS\"))",
+      "pattern": "p.Kind(\"OIDS\")"
+    },
+    "OLD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OLD\"))",
+      "pattern": "p.Kind(\"OLD\")"
+    },
+    "OMIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OMIT\"))",
+      "pattern": "p.Kind(\"OMIT\")"
+    },
+    "ON": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ON\"))",
+      "pattern": "p.Kind(\"ON\")"
+    },
+    "ONLY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ONLY\"))",
+      "pattern": "p.Kind(\"ONLY\")"
+    },
+    "OPERATOR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OPERATOR\"))",
+      "pattern": "p.Kind(\"OPERATOR\")"
+    },
+    "OPTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OPTION\"))",
+      "pattern": "p.Kind(\"OPTION\")"
+    },
+    "OPTIONS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OPTIONS\"))",
+      "pattern": "p.Kind(\"OPTIONS\")"
+    },
+    "OR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OR\"))",
+      "pattern": "p.Kind(\"OR\")"
+    },
+    "ORDER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ORDER\"))",
+      "pattern": "p.Kind(\"ORDER\")"
+    },
+    "ORDINALITY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ORDINALITY\"))",
+      "pattern": "p.Kind(\"ORDINALITY\")"
+    },
+    "OTHERS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OTHERS\"))",
+      "pattern": "p.Kind(\"OTHERS\")"
+    },
+    "OUTER_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OUTER_P\"))",
+      "pattern": "p.Kind(\"OUTER_P\")"
+    },
+    "OUT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OUT_P\"))",
+      "pattern": "p.Kind(\"OUT_P\")"
+    },
+    "OVER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OVER\"))",
+      "pattern": "p.Kind(\"OVER\")"
+    },
+    "OVERLAPS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OVERLAPS\"))",
+      "pattern": "p.Kind(\"OVERLAPS\")"
+    },
+    "OVERLAY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OVERLAY\"))",
+      "pattern": "p.Kind(\"OVERLAY\")"
+    },
+    "OVERRIDING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OVERRIDING\"))",
+      "pattern": "p.Kind(\"OVERRIDING\")"
+    },
+    "OWNED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OWNED\"))",
+      "pattern": "p.Kind(\"OWNED\")"
+    },
+    "OWNER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"OWNER\"))",
+      "pattern": "p.Kind(\"OWNER\")"
+    },
+    "Op": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"Op\"))",
+      "pattern": "p.Kind(\"Op\")"
+    },
+    "PARALLEL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARALLEL\"))",
+      "pattern": "p.Kind(\"PARALLEL\")"
+    },
+    "PARAM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARAM\"))",
+      "pattern": "p.Kind(\"PARAM\")"
+    },
+    "PARAMETER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARAMETER\"))",
+      "pattern": "p.Kind(\"PARAMETER\")"
+    },
+    "PARSER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARSER\"))",
+      "pattern": "p.Kind(\"PARSER\")"
+    },
+    "PARTIAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARTIAL\"))",
+      "pattern": "p.Kind(\"PARTIAL\")"
+    },
+    "PARTITION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PARTITION\"))",
+      "pattern": "p.Kind(\"PARTITION\")"
+    },
+    "PASSING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PASSING\"))",
+      "pattern": "p.Kind(\"PASSING\")"
+    },
+    "PASSWORD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PASSWORD\"))",
+      "pattern": "p.Kind(\"PASSWORD\")"
+    },
+    "PATH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PATH\"))",
+      "pattern": "p.Kind(\"PATH\")"
+    },
+    "PERIOD": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PERIOD\"))",
+      "pattern": "p.Kind(\"PERIOD\")"
+    },
+    "PLACING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PLACING\"))",
+      "pattern": "p.Kind(\"PLACING\")"
+    },
+    "PLAN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PLAN\"))",
+      "pattern": "p.Kind(\"PLAN\")"
+    },
+    "PLANS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PLANS\"))",
+      "pattern": "p.Kind(\"PLANS\")"
+    },
+    "POLICY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"POLICY\"))",
+      "pattern": "p.Kind(\"POLICY\")"
+    },
+    "POSITION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"POSITION\"))",
+      "pattern": "p.Kind(\"POSITION\")"
+    },
+    "PRECEDING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRECEDING\"))",
+      "pattern": "p.Kind(\"PRECEDING\")"
+    },
+    "PRECISION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRECISION\"))",
+      "pattern": "p.Kind(\"PRECISION\")"
+    },
+    "PREPARE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PREPARE\"))",
+      "pattern": "p.Kind(\"PREPARE\")"
+    },
+    "PREPARED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PREPARED\"))",
+      "pattern": "p.Kind(\"PREPARED\")"
+    },
+    "PRESERVE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRESERVE\"))",
+      "pattern": "p.Kind(\"PRESERVE\")"
+    },
+    "PRIMARY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRIMARY\"))",
+      "pattern": "p.Kind(\"PRIMARY\")"
+    },
+    "PRIOR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRIOR\"))",
+      "pattern": "p.Kind(\"PRIOR\")"
+    },
+    "PRIVILEGES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PRIVILEGES\"))",
+      "pattern": "p.Kind(\"PRIVILEGES\")"
+    },
+    "PROCEDURAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROCEDURAL\"))",
+      "pattern": "p.Kind(\"PROCEDURAL\")"
+    },
+    "PROCEDURE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROCEDURE\"))",
+      "pattern": "p.Kind(\"PROCEDURE\")"
+    },
+    "PROCEDURES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROCEDURES\"))",
+      "pattern": "p.Kind(\"PROCEDURES\")"
+    },
+    "PROGRAM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PROGRAM\"))",
+      "pattern": "p.Kind(\"PROGRAM\")"
+    },
+    "PUBLICATION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"PUBLICATION\"))",
+      "pattern": "p.Kind(\"PUBLICATION\")"
+    },
+    "QUOTE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"QUOTE\"))",
+      "pattern": "p.Kind(\"QUOTE\")"
+    },
+    "QUOTES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"QUOTES\"))",
+      "pattern": "p.Kind(\"QUOTES\")"
+    },
+    "RANGE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RANGE\"))",
+      "pattern": "p.Kind(\"RANGE\")"
+    },
+    "READ": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"READ\"))",
+      "pattern": "p.Kind(\"READ\")"
+    },
+    "REAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REAL\"))",
+      "pattern": "p.Kind(\"REAL\")"
+    },
+    "REASSIGN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REASSIGN\"))",
+      "pattern": "p.Kind(\"REASSIGN\")"
+    },
+    "RECURSIVE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RECURSIVE\"))",
+      "pattern": "p.Kind(\"RECURSIVE\")"
+    },
+    "REFERENCES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REFERENCES\"))",
+      "pattern": "p.Kind(\"REFERENCES\")"
+    },
+    "REFERENCING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REFERENCING\"))",
+      "pattern": "p.Kind(\"REFERENCING\")"
+    },
+    "REFRESH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REFRESH\"))",
+      "pattern": "p.Kind(\"REFRESH\")"
+    },
+    "REF_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REF_P\"))",
+      "pattern": "p.Kind(\"REF_P\")"
+    },
+    "REINDEX": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REINDEX\"))",
+      "pattern": "p.Kind(\"REINDEX\")"
+    },
+    "RELATIVE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELATIVE_P\"))",
+      "pattern": "p.Kind(\"RELATIVE_P\")"
+    },
+    "RELEASE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RELEASE\"))",
+      "pattern": "p.Kind(\"RELEASE\")"
+    },
+    "RENAME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RENAME\"))",
+      "pattern": "p.Kind(\"RENAME\")"
+    },
+    "REPEATABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPEATABLE\"))",
+      "pattern": "p.Kind(\"REPEATABLE\")"
+    },
+    "REPLACE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLACE\"))",
+      "pattern": "p.Kind(\"REPLACE\")"
+    },
+    "REPLICA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REPLICA\"))",
+      "pattern": "p.Kind(\"REPLICA\")"
+    },
+    "RESET": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESET\"))",
+      "pattern": "p.Kind(\"RESET\")"
+    },
+    "RESTART": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESTART\"))",
+      "pattern": "p.Kind(\"RESTART\")"
+    },
+    "RESTRICT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RESTRICT\"))",
+      "pattern": "p.Kind(\"RESTRICT\")"
+    },
+    "RETURN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RETURN\"))",
+      "pattern": "p.Kind(\"RETURN\")"
+    },
+    "RETURNING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RETURNING\"))",
+      "pattern": "p.Kind(\"RETURNING\")"
+    },
+    "RETURNS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RETURNS\"))",
+      "pattern": "p.Kind(\"RETURNS\")"
+    },
+    "REVOKE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"REVOKE\"))",
+      "pattern": "p.Kind(\"REVOKE\")"
+    },
+    "RIGHT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RIGHT\"))",
+      "pattern": "p.Kind(\"RIGHT\")"
+    },
+    "ROLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROLE\"))",
+      "pattern": "p.Kind(\"ROLE\")"
+    },
+    "ROLLBACK": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROLLBACK\"))",
+      "pattern": "p.Kind(\"ROLLBACK\")"
+    },
+    "ROLLUP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROLLUP\"))",
+      "pattern": "p.Kind(\"ROLLUP\")"
+    },
+    "ROUTINE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROUTINE\"))",
+      "pattern": "p.Kind(\"ROUTINE\")"
+    },
+    "ROUTINES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROUTINES\"))",
+      "pattern": "p.Kind(\"ROUTINES\")"
+    },
+    "ROW": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROW\"))",
+      "pattern": "p.Kind(\"ROW\")"
+    },
+    "ROWS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ROWS\"))",
+      "pattern": "p.Kind(\"ROWS\")"
+    },
+    "RULE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"RULE\"))",
+      "pattern": "p.Kind(\"RULE\")"
+    },
+    "SAVEPOINT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SAVEPOINT\"))",
+      "pattern": "p.Kind(\"SAVEPOINT\")"
+    },
+    "SCALAR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SCALAR\"))",
+      "pattern": "p.Kind(\"SCALAR\")"
+    },
+    "SCHEMA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SCHEMA\"))",
+      "pattern": "p.Kind(\"SCHEMA\")"
+    },
+    "SCHEMAS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SCHEMAS\"))",
+      "pattern": "p.Kind(\"SCHEMAS\")"
+    },
+    "SCONST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SCONST\"))",
+      "pattern": "p.Kind(\"SCONST\")"
+    },
+    "SCROLL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SCROLL\"))",
+      "pattern": "p.Kind(\"SCROLL\")"
+    },
+    "SEARCH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SEARCH\"))",
+      "pattern": "p.Kind(\"SEARCH\")"
+    },
+    "SECOND_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECOND_P\"))",
+      "pattern": "p.Kind(\"SECOND_P\")"
+    },
+    "SECURITY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SECURITY\"))",
+      "pattern": "p.Kind(\"SECURITY\")"
+    },
+    "SELECT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SELECT\"))",
+      "pattern": "p.Kind(\"SELECT\")"
+    },
+    "SEQUENCE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SEQUENCE\"))",
+      "pattern": "p.Kind(\"SEQUENCE\")"
+    },
+    "SEQUENCES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SEQUENCES\"))",
+      "pattern": "p.Kind(\"SEQUENCES\")"
+    },
+    "SERIALIZABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SERIALIZABLE\"))",
+      "pattern": "p.Kind(\"SERIALIZABLE\")"
+    },
+    "SERVER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SERVER\"))",
+      "pattern": "p.Kind(\"SERVER\")"
+    },
+    "SESSION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SESSION\"))",
+      "pattern": "p.Kind(\"SESSION\")"
+    },
+    "SESSION_USER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SESSION_USER\"))",
+      "pattern": "p.Kind(\"SESSION_USER\")"
+    },
+    "SET": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SET\"))",
+      "pattern": "p.Kind(\"SET\")"
+    },
+    "SETOF": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SETOF\"))",
+      "pattern": "p.Kind(\"SETOF\")"
+    },
+    "SETS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SETS\"))",
+      "pattern": "p.Kind(\"SETS\")"
+    },
+    "SHARE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SHARE\"))",
+      "pattern": "p.Kind(\"SHARE\")"
+    },
+    "SHOW": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SHOW\"))",
+      "pattern": "p.Kind(\"SHOW\")"
+    },
+    "SIMILAR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SIMILAR\"))",
+      "pattern": "p.Kind(\"SIMILAR\")"
+    },
+    "SIMPLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SIMPLE\"))",
+      "pattern": "p.Kind(\"SIMPLE\")"
+    },
+    "SKIP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SKIP\"))",
+      "pattern": "p.Kind(\"SKIP\")"
+    },
+    "SMALLINT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SMALLINT\"))",
+      "pattern": "p.Kind(\"SMALLINT\")"
+    },
+    "SNAPSHOT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SNAPSHOT\"))",
+      "pattern": "p.Kind(\"SNAPSHOT\")"
+    },
+    "SOME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOME\"))",
+      "pattern": "p.Kind(\"SOME\")"
+    },
+    "SOURCE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SOURCE\"))",
+      "pattern": "p.Kind(\"SOURCE\")"
+    },
+    "SQL_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQL_P\"))",
+      "pattern": "p.Kind(\"SQL_P\")"
+    },
+    "STABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STABLE\"))",
+      "pattern": "p.Kind(\"STABLE\")"
+    },
+    "STANDALONE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STANDALONE_P\"))",
+      "pattern": "p.Kind(\"STANDALONE_P\")"
+    },
+    "START": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"START\"))",
+      "pattern": "p.Kind(\"START\")"
+    },
+    "STATEMENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STATEMENT\"))",
+      "pattern": "p.Kind(\"STATEMENT\")"
+    },
+    "STATISTICS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STATISTICS\"))",
+      "pattern": "p.Kind(\"STATISTICS\")"
+    },
+    "STDIN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STDIN\"))",
+      "pattern": "p.Kind(\"STDIN\")"
+    },
+    "STDOUT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STDOUT\"))",
+      "pattern": "p.Kind(\"STDOUT\")"
+    },
+    "STORAGE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STORAGE\"))",
+      "pattern": "p.Kind(\"STORAGE\")"
+    },
+    "STORED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STORED\"))",
+      "pattern": "p.Kind(\"STORED\")"
+    },
+    "STRICT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STRICT_P\"))",
+      "pattern": "p.Kind(\"STRICT_P\")"
+    },
+    "STRING_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STRING_P\"))",
+      "pattern": "p.Kind(\"STRING_P\")"
+    },
+    "STRIP_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STRIP_P\"))",
+      "pattern": "p.Kind(\"STRIP_P\")"
+    },
+    "SUBSCRIPTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBSCRIPTION\"))",
+      "pattern": "p.Kind(\"SUBSCRIPTION\")"
+    },
+    "SUBSTRING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUBSTRING\"))",
+      "pattern": "p.Kind(\"SUBSTRING\")"
+    },
+    "SUPPORT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SUPPORT\"))",
+      "pattern": "p.Kind(\"SUPPORT\")"
+    },
+    "SYMMETRIC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SYMMETRIC\"))",
+      "pattern": "p.Kind(\"SYMMETRIC\")"
+    },
+    "SYSID": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SYSID\"))",
+      "pattern": "p.Kind(\"SYSID\")"
+    },
+    "SYSTEM_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SYSTEM_P\"))",
+      "pattern": "p.Kind(\"SYSTEM_P\")"
+    },
+    "SYSTEM_USER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SYSTEM_USER\"))",
+      "pattern": "p.Kind(\"SYSTEM_USER\")"
+    },
+    "TABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLE\"))",
+      "pattern": "p.Kind(\"TABLE\")"
+    },
+    "TABLES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLES\"))",
+      "pattern": "p.Kind(\"TABLES\")"
+    },
+    "TABLESAMPLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLESAMPLE\"))",
+      "pattern": "p.Kind(\"TABLESAMPLE\")"
+    },
+    "TABLESPACE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TABLESPACE\"))",
+      "pattern": "p.Kind(\"TABLESPACE\")"
+    },
+    "TARGET": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TARGET\"))",
+      "pattern": "p.Kind(\"TARGET\")"
+    },
+    "TEMP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEMP\"))",
+      "pattern": "p.Kind(\"TEMP\")"
+    },
+    "TEMPLATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEMPLATE\"))",
+      "pattern": "p.Kind(\"TEMPLATE\")"
+    },
+    "TEMPORARY": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEMPORARY\"))",
+      "pattern": "p.Kind(\"TEMPORARY\")"
+    },
+    "TEXT_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TEXT_P\"))",
+      "pattern": "p.Kind(\"TEXT_P\")"
+    },
+    "THEN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"THEN\"))",
+      "pattern": "p.Kind(\"THEN\")"
+    },
+    "TIES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIES\"))",
+      "pattern": "p.Kind(\"TIES\")"
+    },
+    "TIME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIME\"))",
+      "pattern": "p.Kind(\"TIME\")"
+    },
+    "TIMESTAMP": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TIMESTAMP\"))",
+      "pattern": "p.Kind(\"TIMESTAMP\")"
+    },
+    "TO": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TO\"))",
+      "pattern": "p.Kind(\"TO\")"
+    },
+    "TRAILING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRAILING\"))",
+      "pattern": "p.Kind(\"TRAILING\")"
+    },
+    "TRANSACTION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRANSACTION\"))",
+      "pattern": "p.Kind(\"TRANSACTION\")"
+    },
+    "TRANSFORM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRANSFORM\"))",
+      "pattern": "p.Kind(\"TRANSFORM\")"
+    },
+    "TREAT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TREAT\"))",
+      "pattern": "p.Kind(\"TREAT\")"
+    },
+    "TRIGGER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRIGGER\"))",
+      "pattern": "p.Kind(\"TRIGGER\")"
+    },
+    "TRIM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRIM\"))",
+      "pattern": "p.Kind(\"TRIM\")"
+    },
+    "TRUE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRUE_P\"))",
+      "pattern": "p.Kind(\"TRUE_P\")"
+    },
+    "TRUNCATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRUNCATE\"))",
+      "pattern": "p.Kind(\"TRUNCATE\")"
+    },
+    "TRUSTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TRUSTED\"))",
+      "pattern": "p.Kind(\"TRUSTED\")"
+    },
+    "TYPECAST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TYPECAST\"))",
+      "pattern": "p.Kind(\"TYPECAST\")"
+    },
+    "TYPES_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TYPES_P\"))",
+      "pattern": "p.Kind(\"TYPES_P\")"
+    },
+    "TYPE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TYPE_P\"))",
+      "pattern": "p.Kind(\"TYPE_P\")"
+    },
+    "UESCAPE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UESCAPE\"))",
+      "pattern": "p.Kind(\"UESCAPE\")"
+    },
+    "UNBOUNDED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNBOUNDED\"))",
+      "pattern": "p.Kind(\"UNBOUNDED\")"
+    },
+    "UNCOMMITTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNCOMMITTED\"))",
+      "pattern": "p.Kind(\"UNCOMMITTED\")"
+    },
+    "UNCONDITIONAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNCONDITIONAL\"))",
+      "pattern": "p.Kind(\"UNCONDITIONAL\")"
+    },
+    "UNENCRYPTED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNENCRYPTED\"))",
+      "pattern": "p.Kind(\"UNENCRYPTED\")"
+    },
+    "UNION": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNION\"))",
+      "pattern": "p.Kind(\"UNION\")"
+    },
+    "UNIQUE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNIQUE\"))",
+      "pattern": "p.Kind(\"UNIQUE\")"
+    },
+    "UNKNOWN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNKNOWN\"))",
+      "pattern": "p.Kind(\"UNKNOWN\")"
+    },
+    "UNLISTEN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNLISTEN\"))",
+      "pattern": "p.Kind(\"UNLISTEN\")"
+    },
+    "UNLOGGED": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNLOGGED\"))",
+      "pattern": "p.Kind(\"UNLOGGED\")"
+    },
+    "UNTIL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UNTIL\"))",
+      "pattern": "p.Kind(\"UNTIL\")"
+    },
+    "UPDATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"UPDATE\"))",
+      "pattern": "p.Kind(\"UPDATE\")"
+    },
+    "USER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"USER\"))",
+      "pattern": "p.Kind(\"USER\")"
+    },
+    "USING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"USING\"))",
+      "pattern": "p.Kind(\"USING\")"
+    },
+    "VACUUM": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VACUUM\"))",
+      "pattern": "p.Kind(\"VACUUM\")"
+    },
+    "VALID": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALID\"))",
+      "pattern": "p.Kind(\"VALID\")"
+    },
+    "VALIDATE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALIDATE\"))",
+      "pattern": "p.Kind(\"VALIDATE\")"
+    },
+    "VALIDATOR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALIDATOR\"))",
+      "pattern": "p.Kind(\"VALIDATOR\")"
+    },
+    "VALUES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALUES\"))",
+      "pattern": "p.Kind(\"VALUES\")"
+    },
+    "VALUE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VALUE_P\"))",
+      "pattern": "p.Kind(\"VALUE_P\")"
+    },
+    "VARCHAR": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARCHAR\"))",
+      "pattern": "p.Kind(\"VARCHAR\")"
+    },
+    "VARIADIC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARIADIC\"))",
+      "pattern": "p.Kind(\"VARIADIC\")"
+    },
+    "VARYING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VARYING\"))",
+      "pattern": "p.Kind(\"VARYING\")"
+    },
+    "VERBOSE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VERBOSE\"))",
+      "pattern": "p.Kind(\"VERBOSE\")"
+    },
+    "VERSION_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VERSION_P\"))",
+      "pattern": "p.Kind(\"VERSION_P\")"
+    },
+    "VIEW": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VIEW\"))",
+      "pattern": "p.Kind(\"VIEW\")"
+    },
+    "VIEWS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VIEWS\"))",
+      "pattern": "p.Kind(\"VIEWS\")"
+    },
+    "VIRTUAL": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VIRTUAL\"))",
+      "pattern": "p.Kind(\"VIRTUAL\")"
+    },
+    "VOLATILE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"VOLATILE\"))",
+      "pattern": "p.Kind(\"VOLATILE\")"
+    },
+    "WHEN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WHEN\"))",
+      "pattern": "p.Kind(\"WHEN\")"
+    },
+    "WHERE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WHERE\"))",
+      "pattern": "p.Kind(\"WHERE\")"
+    },
+    "WHITESPACE_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WHITESPACE_P\"))",
+      "pattern": "p.Kind(\"WHITESPACE_P\")"
+    },
+    "WINDOW": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WINDOW\"))",
+      "pattern": "p.Kind(\"WINDOW\")"
+    },
+    "WITH": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITH\"))",
+      "pattern": "p.Kind(\"WITH\")"
+    },
+    "WITHIN": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITHIN\"))",
+      "pattern": "p.Kind(\"WITHIN\")"
+    },
+    "WITHOUT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITHOUT\"))",
+      "pattern": "p.Kind(\"WITHOUT\")"
+    },
+    "WITHOUT_LA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITHOUT_LA\"))",
+      "pattern": "p.Kind(\"WITHOUT_LA\")"
+    },
+    "WITH_LA": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WITH_LA\"))",
+      "pattern": "p.Kind(\"WITH_LA\")"
+    },
+    "WORK": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WORK\"))",
+      "pattern": "p.Kind(\"WORK\")"
+    },
+    "WRAPPER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WRAPPER\"))",
+      "pattern": "p.Kind(\"WRAPPER\")"
+    },
+    "WRITE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"WRITE\"))",
+      "pattern": "p.Kind(\"WRITE\")"
+    },
+    "XCONST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XCONST\"))",
+      "pattern": "p.Kind(\"XCONST\")"
+    },
+    "XMLATTRIBUTES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLATTRIBUTES\"))",
+      "pattern": "p.Kind(\"XMLATTRIBUTES\")"
+    },
+    "XMLCONCAT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLCONCAT\"))",
+      "pattern": "p.Kind(\"XMLCONCAT\")"
+    },
+    "XMLELEMENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLELEMENT\"))",
+      "pattern": "p.Kind(\"XMLELEMENT\")"
+    },
+    "XMLEXISTS": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLEXISTS\"))",
+      "pattern": "p.Kind(\"XMLEXISTS\")"
+    },
+    "XMLFOREST": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLFOREST\"))",
+      "pattern": "p.Kind(\"XMLFOREST\")"
+    },
+    "XMLNAMESPACES": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLNAMESPACES\"))",
+      "pattern": "p.Kind(\"XMLNAMESPACES\")"
+    },
+    "XMLPARSE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLPARSE\"))",
+      "pattern": "p.Kind(\"XMLPARSE\")"
+    },
+    "XMLPI": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLPI\"))",
+      "pattern": "p.Kind(\"XMLPI\")"
+    },
+    "XMLROOT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLROOT\"))",
+      "pattern": "p.Kind(\"XMLROOT\")"
+    },
+    "XMLSERIALIZE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLSERIALIZE\"))",
+      "pattern": "p.Kind(\"XMLSERIALIZE\")"
+    },
+    "XMLTABLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XMLTABLE\"))",
+      "pattern": "p.Kind(\"XMLTABLE\")"
+    },
+    "XML_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"XML_P\"))",
+      "pattern": "p.Kind(\"XML_P\")"
+    },
+    "YEAR_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"YEAR_P\"))",
+      "pattern": "p.Kind(\"YEAR_P\")"
+    },
+    "YES_P": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"YES_P\"))",
+      "pattern": "p.Kind(\"YES_P\")"
+    },
+    "ZONE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ZONE\"))",
+      "pattern": "p.Kind(\"ZONE\")"
+    }
+  },
+  "defaultRules": {}
+}

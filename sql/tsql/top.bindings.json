@@ -1,0 +1,61 @@
+{
+  "prefix": "prosa",
+  "imports": {
+    "sql": "github.com/xiam/leafkit-parsers/sql"
+  },
+  "operands": {
+    "Number": {
+      "kind": "token",
+      "rule": "sql.Token(sql.NumberToken)"
+    },
+    "TopKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(TopToken)"
+    },
+    "WithKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(WithToken)"
+    },
+    "TiesKeyword": {
+      "kind": "token",
+      "rule": "sql.Skip(TiesToken)"
+    }
+  },
+  "rules": {
+    "Count": {
+      "slot": "\"count\"",
+      "kind": "sql.NumberKind",
+      "exactToken": "Number",
+      "guard": "validTopCount"
+    },
+    "WithTies": {
+      "slot": "\"ties\"",
+      "kind": "WithTiesKind",
+      "requiredTokens": [
+        "TiesKeyword"
+      ]
+    },
+    "Top": {
+      "slot": "\"top\"",
+      "kind": "TopKind",
+      "fields": {
+        "count": {
+          "operand": "Count",
+          "shape": "required"
+        },
+        "ties": {
+          "operand": "WithTies",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "../shared/count.prosa#Count",
+        "WithTies"
+      ]
+    }
+  },
+  "literals": {
+    "(": "sql.Skip(sql.Symbol(\"(\"))",
+    ")": "sql.Skip(sql.Symbol(\")\"))"
+  }
+}

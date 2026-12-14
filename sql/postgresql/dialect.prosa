@@ -1,0 +1,51 @@
+// PostgreSQL dialect clauses over the shared SQL core.
+// Generated with `prosa generate-go -select Dialect` into dialect_gen.go.
+// Recursive function-call rules remain separately generated in function_call_gen.go.
+
+import "../shared/count"
+
+// Bounded BETWEEN predicate over arithmetic operands.
+node NotOperator = NotKeyword
+node BetweenOperator = BetweenKeyword
+node AndSeparator = AndKeyword
+node Between = Arithmetic->value (NotOperator->not)? BetweenOperator->operator Arithmetic->lower AndSeparator->separator Arithmetic->upper
+
+// DISTINCT ON (...) modifier, disambiguated from ordinary DISTINCT via lookahead 2.
+// Capture-free comma-separated list helper bound once as expressions for raw builder parity.
+node ExpressionList = Expression ("," Expression)*
+node DistinctOn = DistinctKeyword OnKeyword "(" ExpressionListOp->expressions ")"
+node Modifiers = DistinctOn | InheritedModifiers
+
+// PostgreSQL string literals ($tag$...$tag$ and single-quoted strings).
+node PostgresString = DollarString | QuotedString
+node Operand = PostgresString | InheritedOperand
+
+// Function-call projection with optional AS alias, disambiguated via lookahead 2.
+node FunctionProjection = FunctionCall->expression ("AS" Name->alias)?
+node Projection = FunctionProjection | InheritedProjection
+
+// Dollar-containing unquoted identifier names.
+node DollarName = DollarNameTok
+node NameRule = DollarName | InheritedName
+
+// Bounded uint63 LIMIT, standalone OFFSET, and FETCH FIRST/NEXT clauses sharing ../shared/count.prosa.
+node OffsetCount = Number
+node StandaloneOffset = OffsetKeyword OffsetCount->value (RowKeyword | RowsKeyword)?
+node LimitCountOnly = LimitKeyword count.Count->count
+node NestedSuffix = LimitCountOnly?
+node Limit = LimitKeyword count.Count->count (OffsetKeyword OffsetCount->offset)?
+node FetchOption = FirstKeyword | NextKeyword
+node Fetch = FetchKeyword FetchOption->option count.Count->count (RowKeyword | RowsKeyword) OnlyKeyword
+node Suffix = (Fetch | StandaloneOffset | Limit)?
+
+// Umbrella selection root for single-file generation (dialect_gen.go).
+node Dialect = {
+    Between
+    | ExpressionList
+    | Modifiers
+    | Operand
+    | Projection
+    | NameRule
+    | NestedSuffix
+    | Suffix
+}

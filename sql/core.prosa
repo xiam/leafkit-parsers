@@ -1,0 +1,175 @@
+// Shared declarative SQL core productions for github.com/xiam/leafkit-parsers/sql.
+// Recovery (recoverAt, script), p.Program helpers (statementEnd, selectEnd,
+// contextualKeyword, notProgram), p.Not/p.At lookahead guards, and p.Expr
+// wiring over opaque p.Ref composition slots remain explicitly host-owned in
+// sql/grammar.go.
+//
+// Capture-preserving split: every rule declaring ->field captures carries its
+// own concrete slot and tree.Kind in core.bindings.json so captured fields land
+// directly on the existing builder without transparent capture helpers or
+// intermediate wrapper nodes.
+
+// Lexical-level shared SQL nodes
+node Name = NameTok | QuotedNameTok
+node Identifier = NameRef ("." NameRef)*
+node StringLiteral = StringTok
+node NumberLiteral = NumberTok
+node Operand = IdentifierRef | StringLiteral | NumberLiteral
+
+// SELECT modifiers, projections, FROM/JOIN, WHERE comparison, and ORDER BY
+node Distinct = "DISTINCT"
+node Modifiers = Distinct?
+node Star = "*"
+node ProjectionOnly = ProjValue->expression ("AS" NameRef->alias)?
+node Projection = Star->expression | ProjValue->expression ("AS" NameRef->alias)?
+node Table = IdentifierRef->name ("AS" NameRef->alias)?
+node ComparisonOp = "=" | "<>" | "!=" | "<=" | ">=" | "<" | ">"
+node Comparison = SelectValue->left ComparisonOp->operator RightValue->right
+node Join = "INNER" "JOIN" TableRef->table "ON" ComparisonRef->condition
+node Direction = "ASC" | "DESC"
+node Order = ExpressionRef->expression (Direction->direction)?
+node Group = "(" SelectValue->expression ")"
+
+// Capture-free comma-separated list helpers (bound once in each owning concrete rule)
+node NameList = NameRef ("," NameRef)*
+node CTEList = CTE ("," CTE)*
+node ProjectionList = ProjectionRef ("," ProjectionRef)*
+node ProjectionOnlyList = ProjectionOnlyRef ("," ProjectionOnlyRef)*
+node OrderList = OrderRef ("," OrderRef)*
+
+// Subqueries, derived tables, and CTEs
+node ScalarSubquery = "(" NestedSelectRef->query ")"
+node DerivedTable = "(" NestedSelectRef->query ")" "AS" NameRef->alias
+node CTE = {
+    NameRef->name
+    ("(" NameListOp->columns ")")?
+    "AS" "(" NestedSelectRef->query ")"
+}
+node WithClause = WithKw CTEListOp->entries
+
+// Compound WHERE predicate helpers
+node PredicateGroup = "(" WhereRef->predicate ")"
+node IsOp = IsKw
+node NotOp = NotKw
+node NullOp = NullKw
+node NullTest = NotLParen ArithmeticRef->operand IsOp->operator (NotOp->not)? NullOp->null
+node ParenthesizedNullTest = ArithmeticRef->operand IsOp->operator (NotOp->not)? NullOp->null
+
+// Set-operation building blocks
+node SetModifier = AllKw | DistinctTok
+node SetOpenDelimiter = LParenTok
+node SetCloseDelimiter = RParenTok
+node SetGroup = SetOpenDelimiter->open SetGroupQueryRef->query SetCloseDelimiter->close
+
+// Concrete SelectKind variants (all fields captured directly on sql:select)
+node SelectStatement = {
+    "SELECT" ModifiersRef->modifiers
+    ProjectionListOp->projections
+    "FROM" FromRule->from
+    Joins->joins
+    ("WHERE" WhereRef->where)?
+    ("ORDER" "BY" OrderListOp->order)?
+    SuffixRef->suffix
+}
+
+node SelectProjectionOnly = {
+    (
+        "SELECT" ModifiersRef->modifiers
+        ProjectionListOp->projections
+        "FROM" FromRule->from
+        Joins->joins
+        ("WHERE" WhereRef->where)?
+        ("ORDER" "BY" OrderListOp->order)?
+        SuffixRef->suffix
+    )
+    | (
+        "SELECT"
+        ProjectionOnlyListOp->projections
+        EndRule
+    )
+}
+
+node SelectWithCTE = {
+    (WithClause->with | AtSelect)
+    (
+        (
+            "SELECT" ModifiersRef->modifiers
+            ProjectionListOp->projections
+            "FROM" FromRule->from
+            Joins->joins
+            ("WHERE" WhereRef->where)?
+            ("ORDER" "BY" OrderListOp->order)?
+            SuffixRef->suffix
+        )
+        | (
+            "SELECT"
+            ProjectionOnlyListOp->projections
+            EndRule
+        )
+    )
+}
+
+node SelectNested = {
+    (
+        "SELECT" ModifiersRef->modifiers
+        ProjectionListOp->projections
+        "FROM" FromRule->from
+        Joins->joins
+        ("WHERE" WhereRef->where)?
+        ("ORDER" "BY" OrderListOp->order)?
+        NestedSuffixRef->suffix
+    )
+    | (
+        "SELECT"
+        ProjectionOnlyListOp->projections
+        AtRParen
+    )
+}
+
+node SelectSetOperand = {
+    (
+        "SELECT" ModifiersRef->modifiers
+        ProjectionListOp->projections
+        "FROM" FromRule->from
+        Joins->joins
+        ("WHERE" WhereRef->where)?
+    )
+    | (
+        "SELECT"
+        ProjectionOnlyListOp->projections
+        EndRule
+    )
+}
+
+// Rootless compilation entry exporting all shared SQL core rule constructors.
+node Core = {
+    Name
+    | Identifier
+    | Operand
+    | Modifiers
+    | ProjectionOnly
+    | Projection
+    | Table
+    | Comparison
+    | Join
+    | Order
+    | Group
+    | NameList
+    | CTEList
+    | ProjectionList
+    | ProjectionOnlyList
+    | OrderList
+    | ScalarSubquery
+    | DerivedTable
+    | WithClause
+    | PredicateGroup
+    | NullTest
+    | ParenthesizedNullTest
+    | SetModifier
+    | SetGroup
+    | SelectStatement
+    | SelectProjectionOnly
+    | SelectWithCTE
+    | SelectNested
+    | SelectSetOperand
+}

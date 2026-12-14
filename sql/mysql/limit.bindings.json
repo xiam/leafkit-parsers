@@ -1,0 +1,56 @@
+{
+  "prefix": "prosa",
+  "imports": {
+    "sql": "github.com/xiam/leafkit-parsers/sql"
+  },
+  "operands": {
+    "Number": {
+      "kind": "token",
+      "rule": "sql.Token(sql.NumberToken)"
+    },
+    "LimitKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"LIMIT\")"
+    },
+    "OffsetKeyword": {
+      "kind": "token",
+      "rule": "sql.ContextualKeyword(\"OFFSET\")"
+    }
+  },
+  "rules": {
+    "Count": {
+      "slot": "\"limit-count\"",
+      "kind": "sql.NumberKind",
+      "exactToken": "Number",
+      "guard": "validLimitInteger"
+    },
+    "Offset": {
+      "slot": "\"limit-offset\"",
+      "kind": "sql.NumberKind",
+      "exactToken": "Number",
+      "guard": "validLimitInteger"
+    },
+    "Limit": {
+      "slot": "\"limit\"",
+      "kind": "LimitKind",
+      "lookahead": 2,
+      "fields": {
+        "count": {
+          "operand": "Count",
+          "shape": "required"
+        },
+        "offset": {
+          "operand": "Offset",
+          "shape": "optional"
+        }
+      },
+      "requireDirectCaptures": [
+        "../shared/count.prosa#Count",
+        "Offset"
+      ]
+    }
+  },
+  "literals": {
+    ",": "sql.Skip(sql.Symbol(\",\"))"
+  }
+}

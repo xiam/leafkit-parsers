@@ -1,0 +1,34 @@
+{
+  "prefix": "prosa",
+  "imports": {
+    "sql": "github.com/xiam/leafkit-parsers/sql"
+  },
+  "operands": {
+    "InheritedName": {
+      "kind": "node",
+      "rule": "inherited"
+    },
+    "BacktickName": {
+      "kind": "token",
+      "rule": "sql.Token(BacktickNameToken)"
+    }
+  },
+  "rules": {
+    "Name": {
+      "parameters": [
+        {
+          "name": "inherited",
+          "type": "p.Rule"
+        }
+      ],
+      "arguments": [
+        "inherited"
+      ]
+    },
+    "QuotedName": {
+      "slot": "string(sql.NameKind)",
+      "kind": "sql.NameKind",
+      "exactToken": "BacktickName"
+    }
+  }
+}

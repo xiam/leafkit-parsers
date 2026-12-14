@@ -1,0 +1,493 @@
+{
+  "defaultRules": {
+    "choicePolicy": "first",
+    "unboundedLookahead": true
+  },
+  "operands": {
+    "ASYNC": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ASYNC\"))",
+      "pattern": "p.Kind(\"ASYNC\")"
+    },
+    "AWAIT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"AWAIT\"))",
+      "pattern": "p.Kind(\"AWAIT\")"
+    },
+    "DEDENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"DEDENT\"))",
+      "pattern": "p.Kind(\"DEDENT\")"
+    },
+    "DQ_case": {
+      "kind": "token",
+      "rule": "p.Tok(p.Word(\"case\"))",
+      "pattern": "p.Word(\"case\")"
+    },
+    "DQ_match": {
+      "kind": "token",
+      "rule": "p.Tok(p.Word(\"match\"))",
+      "pattern": "p.Word(\"match\")"
+    },
+    "DQ_type": {
+      "kind": "token",
+      "rule": "p.Tok(p.Word(\"type\"))",
+      "pattern": "p.Word(\"type\")"
+    },
+    "DQ_u_5f": {
+      "kind": "token",
+      "rule": "p.Tok(p.Word(\"_\"))",
+      "pattern": "p.Word(\"_\")"
+    },
+    "ENDMARKER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"ENDMARKER\"))",
+      "pattern": "p.Kind(\"ENDMARKER\")"
+    },
+    "FSTRING_END": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FSTRING_END\"))",
+      "pattern": "p.Kind(\"FSTRING_END\")"
+    },
+    "FSTRING_MIDDLE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FSTRING_MIDDLE\"))",
+      "pattern": "p.Kind(\"FSTRING_MIDDLE\")"
+    },
+    "FSTRING_START": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"FSTRING_START\"))",
+      "pattern": "p.Kind(\"FSTRING_START\")"
+    },
+    "INDENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"INDENT\"))",
+      "pattern": "p.Kind(\"INDENT\")"
+    },
+    "NAME": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NAME\"))",
+      "pattern": "p.Kind(\"NAME\")"
+    },
+    "NEWLINE": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NEWLINE\"))",
+      "pattern": "p.Kind(\"NEWLINE\")"
+    },
+    "NUMBER": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"NUMBER\"))",
+      "pattern": "p.Kind(\"NUMBER\")"
+    },
+    "SQ_False": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_False\"))",
+      "pattern": "p.Kind(\"SQ_False\")"
+    },
+    "SQ_None": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_None\"))",
+      "pattern": "p.Kind(\"SQ_None\")"
+    },
+    "SQ_True": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_True\"))",
+      "pattern": "p.Kind(\"SQ_True\")"
+    },
+    "SQ_and": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_and\"))",
+      "pattern": "p.Kind(\"SQ_and\")"
+    },
+    "SQ_as": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_as\"))",
+      "pattern": "p.Kind(\"SQ_as\")"
+    },
+    "SQ_assert": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_assert\"))",
+      "pattern": "p.Kind(\"SQ_assert\")"
+    },
+    "SQ_break": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_break\"))",
+      "pattern": "p.Kind(\"SQ_break\")"
+    },
+    "SQ_class": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_class\"))",
+      "pattern": "p.Kind(\"SQ_class\")"
+    },
+    "SQ_continue": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_continue\"))",
+      "pattern": "p.Kind(\"SQ_continue\")"
+    },
+    "SQ_def": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_def\"))",
+      "pattern": "p.Kind(\"SQ_def\")"
+    },
+    "SQ_del": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_del\"))",
+      "pattern": "p.Kind(\"SQ_del\")"
+    },
+    "SQ_elif": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_elif\"))",
+      "pattern": "p.Kind(\"SQ_elif\")"
+    },
+    "SQ_else": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_else\"))",
+      "pattern": "p.Kind(\"SQ_else\")"
+    },
+    "SQ_except": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_except\"))",
+      "pattern": "p.Kind(\"SQ_except\")"
+    },
+    "SQ_finally": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_finally\"))",
+      "pattern": "p.Kind(\"SQ_finally\")"
+    },
+    "SQ_for": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_for\"))",
+      "pattern": "p.Kind(\"SQ_for\")"
+    },
+    "SQ_from": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_from\"))",
+      "pattern": "p.Kind(\"SQ_from\")"
+    },
+    "SQ_global": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_global\"))",
+      "pattern": "p.Kind(\"SQ_global\")"
+    },
+    "SQ_if": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_if\"))",
+      "pattern": "p.Kind(\"SQ_if\")"
+    },
+    "SQ_import": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_import\"))",
+      "pattern": "p.Kind(\"SQ_import\")"
+    },
+    "SQ_in": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_in\"))",
+      "pattern": "p.Kind(\"SQ_in\")"
+    },
+    "SQ_is": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_is\"))",
+      "pattern": "p.Kind(\"SQ_is\")"
+    },
+    "SQ_lambda": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_lambda\"))",
+      "pattern": "p.Kind(\"SQ_lambda\")"
+    },
+    "SQ_nonlocal": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_nonlocal\"))",
+      "pattern": "p.Kind(\"SQ_nonlocal\")"
+    },
+    "SQ_not": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_not\"))",
+      "pattern": "p.Kind(\"SQ_not\")"
+    },
+    "SQ_or": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_or\"))",
+      "pattern": "p.Kind(\"SQ_or\")"
+    },
+    "SQ_pass": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_pass\"))",
+      "pattern": "p.Kind(\"SQ_pass\")"
+    },
+    "SQ_raise": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_raise\"))",
+      "pattern": "p.Kind(\"SQ_raise\")"
+    },
+    "SQ_return": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_return\"))",
+      "pattern": "p.Kind(\"SQ_return\")"
+    },
+    "SQ_try": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_try\"))",
+      "pattern": "p.Kind(\"SQ_try\")"
+    },
+    "SQ_u_213d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_213d\"))",
+      "pattern": "p.Kind(\"SQ_u_213d\")"
+    },
+    "SQ_u_25": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_25\"))",
+      "pattern": "p.Kind(\"SQ_u_25\")"
+    },
+    "SQ_u_253d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_253d\"))",
+      "pattern": "p.Kind(\"SQ_u_253d\")"
+    },
+    "SQ_u_26": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_26\"))",
+      "pattern": "p.Kind(\"SQ_u_26\")"
+    },
+    "SQ_u_263d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_263d\"))",
+      "pattern": "p.Kind(\"SQ_u_263d\")"
+    },
+    "SQ_u_28": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_28\"))",
+      "pattern": "p.Kind(\"SQ_u_28\")"
+    },
+    "SQ_u_29": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_29\"))",
+      "pattern": "p.Kind(\"SQ_u_29\")"
+    },
+    "SQ_u_2a": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2a\"))",
+      "pattern": "p.Kind(\"SQ_u_2a\")"
+    },
+    "SQ_u_2a2a": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2a2a\"))",
+      "pattern": "p.Kind(\"SQ_u_2a2a\")"
+    },
+    "SQ_u_2a2a3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2a2a3d\"))",
+      "pattern": "p.Kind(\"SQ_u_2a2a3d\")"
+    },
+    "SQ_u_2a3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2a3d\"))",
+      "pattern": "p.Kind(\"SQ_u_2a3d\")"
+    },
+    "SQ_u_2b": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2b\"))",
+      "pattern": "p.Kind(\"SQ_u_2b\")"
+    },
+    "SQ_u_2b3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2b3d\"))",
+      "pattern": "p.Kind(\"SQ_u_2b3d\")"
+    },
+    "SQ_u_2c": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2c\"))",
+      "pattern": "p.Kind(\"SQ_u_2c\")"
+    },
+    "SQ_u_2d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2d\"))",
+      "pattern": "p.Kind(\"SQ_u_2d\")"
+    },
+    "SQ_u_2d3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2d3d\"))",
+      "pattern": "p.Kind(\"SQ_u_2d3d\")"
+    },
+    "SQ_u_2d3e": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2d3e\"))",
+      "pattern": "p.Kind(\"SQ_u_2d3e\")"
+    },
+    "SQ_u_2e": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2e\"))",
+      "pattern": "p.Kind(\"SQ_u_2e\")"
+    },
+    "SQ_u_2e2e2e": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2e2e2e\"))",
+      "pattern": "p.Kind(\"SQ_u_2e2e2e\")"
+    },
+    "SQ_u_2f": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2f\"))",
+      "pattern": "p.Kind(\"SQ_u_2f\")"
+    },
+    "SQ_u_2f2f": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2f2f\"))",
+      "pattern": "p.Kind(\"SQ_u_2f2f\")"
+    },
+    "SQ_u_2f2f3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2f2f3d\"))",
+      "pattern": "p.Kind(\"SQ_u_2f2f3d\")"
+    },
+    "SQ_u_2f3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_2f3d\"))",
+      "pattern": "p.Kind(\"SQ_u_2f3d\")"
+    },
+    "SQ_u_3a": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3a\"))",
+      "pattern": "p.Kind(\"SQ_u_3a\")"
+    },
+    "SQ_u_3a3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3a3d\"))",
+      "pattern": "p.Kind(\"SQ_u_3a3d\")"
+    },
+    "SQ_u_3b": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3b\"))",
+      "pattern": "p.Kind(\"SQ_u_3b\")"
+    },
+    "SQ_u_3c": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3c\"))",
+      "pattern": "p.Kind(\"SQ_u_3c\")"
+    },
+    "SQ_u_3c3c": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3c3c\"))",
+      "pattern": "p.Kind(\"SQ_u_3c3c\")"
+    },
+    "SQ_u_3c3c3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3c3c3d\"))",
+      "pattern": "p.Kind(\"SQ_u_3c3c3d\")"
+    },
+    "SQ_u_3c3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3c3d\"))",
+      "pattern": "p.Kind(\"SQ_u_3c3d\")"
+    },
+    "SQ_u_3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3d\"))",
+      "pattern": "p.Kind(\"SQ_u_3d\")"
+    },
+    "SQ_u_3d3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3d3d\"))",
+      "pattern": "p.Kind(\"SQ_u_3d3d\")"
+    },
+    "SQ_u_3e": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3e\"))",
+      "pattern": "p.Kind(\"SQ_u_3e\")"
+    },
+    "SQ_u_3e3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3e3d\"))",
+      "pattern": "p.Kind(\"SQ_u_3e3d\")"
+    },
+    "SQ_u_3e3e": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3e3e\"))",
+      "pattern": "p.Kind(\"SQ_u_3e3e\")"
+    },
+    "SQ_u_3e3e3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_3e3e3d\"))",
+      "pattern": "p.Kind(\"SQ_u_3e3e3d\")"
+    },
+    "SQ_u_40": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_40\"))",
+      "pattern": "p.Kind(\"SQ_u_40\")"
+    },
+    "SQ_u_403d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_403d\"))",
+      "pattern": "p.Kind(\"SQ_u_403d\")"
+    },
+    "SQ_u_5b": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_5b\"))",
+      "pattern": "p.Kind(\"SQ_u_5b\")"
+    },
+    "SQ_u_5d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_5d\"))",
+      "pattern": "p.Kind(\"SQ_u_5d\")"
+    },
+    "SQ_u_5e": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_5e\"))",
+      "pattern": "p.Kind(\"SQ_u_5e\")"
+    },
+    "SQ_u_5e3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_5e3d\"))",
+      "pattern": "p.Kind(\"SQ_u_5e3d\")"
+    },
+    "SQ_u_7b": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_7b\"))",
+      "pattern": "p.Kind(\"SQ_u_7b\")"
+    },
+    "SQ_u_7c": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_7c\"))",
+      "pattern": "p.Kind(\"SQ_u_7c\")"
+    },
+    "SQ_u_7c3d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_7c3d\"))",
+      "pattern": "p.Kind(\"SQ_u_7c3d\")"
+    },
+    "SQ_u_7d": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_7d\"))",
+      "pattern": "p.Kind(\"SQ_u_7d\")"
+    },
+    "SQ_u_7e": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_u_7e\"))",
+      "pattern": "p.Kind(\"SQ_u_7e\")"
+    },
+    "SQ_while": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_while\"))",
+      "pattern": "p.Kind(\"SQ_while\")"
+    },
+    "SQ_with": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_with\"))",
+      "pattern": "p.Kind(\"SQ_with\")"
+    },
+    "SQ_yield": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"SQ_yield\"))",
+      "pattern": "p.Kind(\"SQ_yield\")"
+    },
+    "STRING": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"STRING\"))",
+      "pattern": "p.Kind(\"STRING\")"
+    },
+    "TYPE_COMMENT": {
+      "kind": "token",
+      "rule": "p.Tok(p.Kind(\"TYPE_COMMENT\"))",
+      "pattern": "p.Kind(\"TYPE_COMMENT\")"
+    }
+  }
+}

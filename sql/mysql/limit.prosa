@@ -1,0 +1,5 @@
+language MySQLLimit
+
+import "../shared/count"
+node Offset = Number
+root Limit = LimitKeyword (Offset->offset "," count.Count->count | count.Count->count (OffsetKeyword Offset->offset)?)

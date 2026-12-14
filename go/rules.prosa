@@ -1,0 +1,55 @@
+// Static ByteScan character classes and scanner token rules for package goparser.
+// Generated with `prosa generate-go -lexical-only` so go/rules_gen.go contains
+// pure ByteScan matchers with zero LeafKit imports.
+
+// Base character classes
+class GoSpace = " " | "\t" | "\r" | "\n"
+// GoLetter is [\p{L}_], the letters of the Go specification.
+class GoLetter = \p{L} | "_"
+// GoLetterOrDigit is [\p{L}_\p{Nd}].
+class GoLetterOrDigit = @GoLetter | \p{Nd}
+class ASCIIDigit = "0"-"9"
+// DecimalOrSeparator is [0-9_]. A literal of base 2, 8 or 10 reads every
+// decimal digit, so that a digit outside its base is a diagnostic, not a
+// new token, as go/scanner does.
+class DecimalOrSeparator = @ASCIIDigit | "_"
+class HexOrSeparator = @ASCIIDigit | "a"-"f" | "A"-"F" | "_"
+class HexPrefix = "x" | "X"
+class OctBinPrefix = "o" | "O" | "b" | "B"
+class HexExponentMark = "p" | "P"
+class DecimalExponentMark = "e" | "E" | "p" | "P"
+class Sign = "+" | "-"
+
+// Negated character classes for comments and string/rune literals
+class NotNewline = ^"\n"
+class StringRune = ^("\"" | "\\" | "\n")
+class RuneRune = ^("'" | "\\" | "\n")
+class NotBacktick = ^"`"
+class NotStar = ^"*"
+class NotStarOrSlash = ^("*" | "/")
+
+// Number helper patterns
+pattern HexExponent = HexExponentMark Sign? DecimalOrSeparator*
+pattern DecimalExponent = DecimalExponentMark Sign? DecimalOrSeparator*
+pattern HexNumber = "0" HexPrefix HexOrSeparator* ("." HexOrSeparator*)? HexExponent? "i"?
+pattern BaseNumber = ("0" OctBinPrefix DecimalOrSeparator* | ASCIIDigit DecimalOrSeparator*) ("." DecimalOrSeparator*)? DecimalExponent? "i"?
+pattern DotFloat = "." ASCIIDigit DecimalOrSeparator* DecimalExponent? "i"?
+
+// Scanner token rules
+// Every rule below that can read a long run accepts each prefix of it, so the
+// scanner never reads a long run and then commits a shorter token. Only the
+// operator rule and a number's leading "." read ahead without accepting, by
+// at most two runes.
+token Space = GoSpace+
+token Identifier = GoLetter GoLetterOrDigit*
+token LineComment = "//" NotNewline*
+token GeneralComment = "/*" (NotStar | "*"+ NotStarOrSlash)* ("*"+ "/"?)?
+token RawString = "`" NotBacktick* "`"?
+token String = "\"" (StringRune | "\\" NotNewline)* ("\"" | "\\")?
+token Rune = "'" (RuneRune | "\\" NotNewline)* ("'" | "\\")?
+token Number = HexNumber | BaseNumber | DotFloat
+
+// Operator matches the 48 operators and punctuation tokens of the Go
+// specification, ordered longest-first so PEG ordered choice always prefers
+// the longest match (e.g. &^= before &^ before &, ... before .).
+token Operator = "<<=" | ">>=" | "&^=" | "..." | "+=" | "&=" | "&&" | "==" | "!=" | "-=" | "|=" | "||" | "<=" | "*=" | "^=" | "<-" | ">=" | "<<" | "/=" | "++" | ":=" | ">>" | "%=" | "--" | "&^" | "+" | "&" | "(" | ")" | "-" | "|" | "<" | "[" | "]" | "*" | "^" | ">" | "{" | "}" | "/" | "=" | "," | ";" | "%" | "!" | "." | ":" | "~"

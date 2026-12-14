@@ -1,0 +1,118 @@
+// Static ByteScan character classes and scanner token rules for package markdown.
+// Generated with `prosa generate-go -lexical-only` so markdown/rules_gen.go
+// contains pure ByteScan matchers with zero LeafKit imports and zero Go
+// toolchain Unicode table reads.
+//
+// Dynamic terminator rules (untilRules) and region-mode state remain explicitly
+// host-owned in markdown/rules.go and markdown/lexer.go.
+
+// Base character classes
+class Blank = " " | "\t"
+// Inside an HTML tag, CommonMark also counts vertical tab and form feed as blanks.
+class TagBlank = " " | "\t" | "\x0b" | "\x0c"
+class LineEnd = "\r" | "\n"
+class Tick = "`"
+class Tilde = "~"
+class AnyByte = ^"\x00" | "\x00"
+class ASCIILetter = "a"-"z" | "A"-"Z"
+class ASCIIDigit = "0"-"9"
+// All 32 ASCII punctuation code points: !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+class Punctuation = "!"-"/" | ":"-"@" | "["-"`" | "{"-"~"
+// Escapable leaves out '<' (0x3C): the lexer never lets a backslash hide the
+// start of a comment or of a tag.
+class Escapable = "!"-"/" | ":"-";" | "="-"@" | "["-"`" | "{"-"~"
+class Control = "\x00"-"\x1f" | "\x7f"
+class NameStart = @ASCIILetter | "_" | ":"
+class NameRest = @ASCIILetter | @ASCIIDigit | "_" | "." | ":" | "-"
+class TagRest = @ASCIILetter | @ASCIIDigit | "-"
+
+// Negated character classes for scanner runs and quoted/escaped bodies
+class InlineTextChar = ^(@Blank | @LineEnd | "`" | "\\" | "<" | "[" | "]" | "!")
+class CodeTextChar = ^("`" | @LineEnd)
+class FenceTextChar = ^(@Blank | @LineEnd | "`" | "~")
+class NonDQ = ^"\""
+class NonSQ = ^"'"
+class UnquotedValueChar = ^(@TagBlank | @LineEnd | "\"" | "'" | "=" | "<" | ">" | "`")
+class DestAngleBodyChar = ^("<" | ">" | @LineEnd | "\\")
+class DestRawChar = ^(@Control | " " | "(" | ")" | "\\")
+class TitleDQBodyChar = ^("\"" | "\\")
+class TitleSQBodyChar = ^("'" | "\\")
+class TitleParenBodyChar = ^("(" | ")" | "\\")
+class LinePrefix = " " | "\t" | ">" | "-" | "+" | "*" | "0"-"9" | "." | ")"
+class RefLabelChar = ^("[" | "]" | "\\")
+class NonLineEnd = ^@LineEnd
+
+// Shared lexical patterns
+pattern NL = "\r\n" | "\n" | "\r"
+pattern SP = Blank+
+pattern TagSP = TagBlank+
+pattern Other = AnyByte
+pattern Ticks = Tick+
+pattern Tildes = Tilde+
+
+// Inline scanner rules
+token InlineEscape = "\\" Escapable
+token InlineComment = "<!--"
+token InlinePI = "<?"
+token InlineCDATA = "<![CDATA["
+token InlineDecl = "<!" ASCIILetter
+token InlineTag = "<" "/"? ASCIILetter TagRest*
+token InlineImage = "!["
+token InlineLBrack = "["
+token InlineLinkMid = "]("
+token InlineRBrack = "]"
+token InlineText = InlineTextChar+
+
+// Code span and fence scanner rules
+token CodeText = CodeTextChar+
+token FenceText = FenceTextChar+
+
+// HTML tag scanner rules
+token TagName = NameStart NameRest*
+token TagEq = "="
+token TagGT = ">"
+token TagSlashGT = "/>"
+
+// HTML attribute value scanner rules
+token ValueDQ = "\"" NonDQ* "\""
+token ValueSQ = "'" NonSQ* "'"
+token ValueUnquoted = UnquotedValueChar+
+
+// Link destination scanner rules
+pattern DestAngleBody = (DestAngleBodyChar+ | "\\" AnyByte)*
+token DestAngle = "<" DestAngleBody ">"
+token DestEscape = "\\" Punctuation
+token DestLP = "("
+token DestRP = ")"
+token DestRaw = DestRawChar+
+
+// Link title scanner rules
+pattern TitleDQBody = (TitleDQBodyChar+ | "\\" AnyByte)*
+pattern TitleSQBody = (TitleSQBodyChar+ | "\\" AnyByte)*
+pattern TitleParenBody = (TitleParenBodyChar+ | "\\" AnyByte)*
+token TitleDQ = "\"" TitleDQBody "\""
+token TitleSQ = "'" TitleSQBody "'"
+token TitleParen = "(" TitleParenBody ")"
+
+// Line scanner rules (HTML block tag names use ASCII-only case folding)
+pattern HTMLBlockTagName = {
+	ascii:"address" | ascii:"article" | ascii:"aside" | ascii:"basefont" | ascii:"base" |
+	ascii:"blockquote" | ascii:"body" | ascii:"caption" | ascii:"center" | ascii:"colgroup" |
+	ascii:"col" | ascii:"dd" | ascii:"details" | ascii:"dialog" | ascii:"dir" | ascii:"div" |
+	ascii:"dl" | ascii:"dt" | ascii:"fieldset" | ascii:"figcaption" | ascii:"figure" |
+	ascii:"footer" | ascii:"form" | ascii:"frameset" | ascii:"frame" | ascii:"h1" |
+	ascii:"h2" | ascii:"h3" | ascii:"h4" | ascii:"h5" | ascii:"h6" | ascii:"header" |
+	ascii:"head" | ascii:"hr" | ascii:"html" | ascii:"iframe" | ascii:"legend" |
+	ascii:"link" | ascii:"li" | ascii:"main" | ascii:"menuitem" | ascii:"menu" |
+	ascii:"nav" | ascii:"noframes" | ascii:"ol" | ascii:"optgroup" | ascii:"option" |
+	ascii:"param" | ascii:"pre" | ascii:"p" | ascii:"script" | ascii:"search" |
+	ascii:"section" | ascii:"source" | ascii:"style" | ascii:"summary" | ascii:"table" |
+	ascii:"tbody" | ascii:"td" | ascii:"textarea" | ascii:"tfoot" | ascii:"thead" |
+	ascii:"th" | ascii:"title" | ascii:"track" | ascii:"tr" | ascii:"ul"
+}
+token LineFenceStart = " "? " "? " "? (Tick+ | Tilde+)
+token LineHTMLStart = LinePrefix* "<" "/"? HTMLBlockTagName
+token LineRefStart = LinePrefix* "[" (RefLabelChar+ | "\\" AnyByte)+ "]:"
+
+// Raw-text block closing tag scanner rule (ASCII-only case folding)
+token RawEnd = NonLineEnd* (ascii:"</pre>" | ascii:"</script>" | ascii:"</style>" | ascii:"</textarea>")
